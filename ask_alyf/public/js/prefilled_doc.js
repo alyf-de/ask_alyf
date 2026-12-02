@@ -59,11 +59,7 @@ export class PrefilledDoc {
 		// `frappe.model.add_child` does not run `<table>_add`, but the grid does.
 		await this.frm.script_manager.trigger(`${tableDf.fieldname}_add`, child.doctype, child.name);
 		await waitForRequests();
-		await this.fillDocument(
-			child,
-			row,
-			`${__(tableDf.label || tableDf.fieldname)} #${child.idx}: `,
-		);
+		await this.fillDocument(child, row, `${__(tableDf.label || tableDf.fieldname)} #${child.idx}: `);
 	}
 
 	async setField(target, source, df, value) {
@@ -137,7 +133,7 @@ async function waitForRequests() {
 
 function tableFieldsOf(doctype) {
 	return (frappe.get_meta(doctype)?.fields || []).filter(
-		(df) => frappe.model.table_fields.includes(df.fieldtype) && df.fieldname && df.options,
+		(df) => frappe.model.table_fields.includes(df.fieldtype) && df.fieldname && df.options
 	);
 }
 
