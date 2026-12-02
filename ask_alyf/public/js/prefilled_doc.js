@@ -116,10 +116,10 @@ async function setFetchedValues(target, fetchMap, response) {
 async function validateLink(doctype, name, fieldsToFetch) {
 	if (!doctype || !hasValue(name)) return null;
 	try {
-		const response = await frappe.xcall("frappe.client.validate_link_and_fetch", {
+		const response = await frappe.xcall("frappe.client.validate_link", {
 			doctype,
 			docname: name,
-			fields_to_fetch: [...new Set(fieldsToFetch)],
+			fields: [...new Set(fieldsToFetch)],
 		});
 		return response?.name ? response : null;
 	} catch {
