@@ -703,6 +703,11 @@ msgstr "संदेश भेजने में विफल।"
 msgid "Failed to stop the run."
 msgstr "रन को रोका नहीं जा सका।"
 
+#: ask_alyf/ask_alyf/tools.py:1720
+#, python-brace-format
+msgid "Field '{0}' does not exist in {1}."
+msgstr "{1} में फ़ील्ड '{0}' मौजूद नहीं है।"
+
 #: ask_alyf/ask_alyf/tools.py:1765
 #, python-brace-format
 msgid "Field '{0}' in {1} is a child table ({2}) and must be a list of row objects."
@@ -789,6 +794,18 @@ msgstr "फ्रंटएंड क्रिया 'new_doc' का फ़ी�
 #: ask_alyf/ask_alyf/tools.py:1700
 msgid "Frontend action 'new_doc' requires a DocType."
 msgstr "फ्रंटएंड क्रिया 'new_doc' के लिए एक DocType आवश्यक है।"
+
+#: ask_alyf/ask_alyf/tools.py:1634
+msgid "Frontend action 'open_prefilled_doc' doc DocType must match."
+msgstr "फ्रंटएंड क्रिया 'open_prefilled_doc' का दस्तावेज़ DocType मेल खाना चाहिए।"
+
+#: ask_alyf/ask_alyf/tools.py:1632
+msgid "Frontend action 'open_prefilled_doc' field 'doc' must be an object."
+msgstr "फ्रंटएंड क्रिया 'open_prefilled_doc' का फ़ील्ड 'doc' एक ऑब्जेक्ट होना चाहिए।"
+
+#: ask_alyf/ask_alyf/tools.py:1629
+msgid "Frontend action 'open_prefilled_doc' requires a DocType."
+msgstr "फ्रंटएंड क्रिया 'open_prefilled_doc' के लिए एक DocType आवश्यक है।"
 
 #: ask_alyf/ask_alyf/tools.py:1709
 msgid "Frontend action 'scroll_to_field' requires a fieldname."
@@ -1038,6 +1055,11 @@ msgstr "कोई मान्य फ़ाइल प्रदान नही�
 msgid "No version was found for app '{0}'."
 msgstr "ऐप '{0}' के लिए कोई संस्करण नहीं मिला।"
 
+#: ask_alyf/ask_alyf/api.py:977
+#, python-brace-format
+msgid "Not set: {0}"
+msgstr "लागू नहीं किया गया: {0}"
+
 #. Description of the 'Excluded DocTypes' (Table MultiSelect) field in DocType
 #. 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
@@ -1078,10 +1100,19 @@ msgstr "केवल read-only SQL statements की अनुमति है�
 msgid "Open Ask ALYF"
 msgstr "Ask ALYF खोलें"
 
+#: ask_alyf/ask_alyf/toolset.py:1153
+msgid "Open document action needs correction."
+msgstr "दस्तावेज़ खोलने की क्रिया में सुधार की आवश्यकता है।"
+
 #: ask_alyf/ask_alyf/toolset.py:1130
 #, python-brace-format
 msgid "Open new {0}"
 msgstr "नया {0} खोलें"
+
+#: ask_alyf/ask_alyf/toolset.py:1151
+#, python-brace-format
+msgid "Open unsaved {0}"
+msgstr "बिना सहेजा गया {0} खोलें"
 
 #. Option for the 'LLM Provider' (Select) field in DocType 'Ask ALYF Settings'
 #. Option for the 'Vision LLM Provider' (Select) field in DocType 'Ask ALYF
@@ -1105,6 +1136,11 @@ msgstr "एक नया {0} खोला जा रहा है"
 #: ask_alyf/ask_alyf/agent.py:157
 msgid "Opening a page"
 msgstr "एक पेज खोला जा रहा है"
+
+#: ask_alyf/ask_alyf/agent.py:166
+#, python-brace-format
+msgid "Opening an unsaved {0}"
+msgstr "एक बिना सहेजा गया {0} खोला जा रहा है"
 
 #. Description of the 'Base URL' (Data) field in DocType 'Ask ALYF Settings'
 #. Description of the 'Vision Base URL' (Data) field in DocType 'Ask ALYF
@@ -1225,6 +1261,10 @@ msgstr "स्किल प्रस्ताव तैयार किया �
 #: ask_alyf/ask_alyf/toolset.py:932
 msgid "Prepared submit proposal."
 msgstr "सबमिट प्रस्ताव तैयार किया गया।"
+
+#: ask_alyf/ask_alyf/toolset.py:1154
+msgid "Prepared unsaved document."
+msgstr "बिना सहेजा गया दस्तावेज़ तैयार किया गया।"
 
 #: ask_alyf/ask_alyf/toolset.py:878
 msgid "Prepared update proposal."

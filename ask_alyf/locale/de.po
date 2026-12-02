@@ -703,6 +703,11 @@ msgstr "Nachricht konnte nicht gesendet werden."
 msgid "Failed to stop the run."
 msgstr "Der Lauf konnte nicht angehalten werden."
 
+#: ask_alyf/ask_alyf/tools.py:1720
+#, python-brace-format
+msgid "Field '{0}' does not exist in {1}."
+msgstr "Feld '{0}' existiert nicht in {1}."
+
 #: ask_alyf/ask_alyf/tools.py:1765
 #, python-brace-format
 msgid "Field '{0}' in {1} is a child table ({2}) and must be a list of row objects."
@@ -789,6 +794,18 @@ msgstr "Frontend-Aktion 'new_doc' Feld 'route_options' muss ein Objekt sein."
 #: ask_alyf/ask_alyf/tools.py:1700
 msgid "Frontend action 'new_doc' requires a DocType."
 msgstr "Frontend-Aktion 'new_doc' erfordert einen DocType."
+
+#: ask_alyf/ask_alyf/tools.py:1634
+msgid "Frontend action 'open_prefilled_doc' doc DocType must match."
+msgstr "Frontend-Aktion 'open_prefilled_doc': DocType des Dokuments muss übereinstimmen."
+
+#: ask_alyf/ask_alyf/tools.py:1632
+msgid "Frontend action 'open_prefilled_doc' field 'doc' must be an object."
+msgstr "Frontend-Aktion 'open_prefilled_doc' Feld 'doc' muss ein Objekt sein."
+
+#: ask_alyf/ask_alyf/tools.py:1629
+msgid "Frontend action 'open_prefilled_doc' requires a DocType."
+msgstr "Frontend-Aktion 'open_prefilled_doc' erfordert einen DocType."
 
 #: ask_alyf/ask_alyf/tools.py:1709
 msgid "Frontend action 'scroll_to_field' requires a fieldname."
@@ -1038,6 +1055,11 @@ msgstr "Keine gültige Datei angegeben."
 msgid "No version was found for app '{0}'."
 msgstr "Für App '{0}' wurde keine Version gefunden."
 
+#: ask_alyf/ask_alyf/api.py:977
+#, python-brace-format
+msgid "Not set: {0}"
+msgstr "Nicht übernommen: {0}"
+
 #. Description of the 'Excluded DocTypes' (Table MultiSelect) field in DocType
 #. 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
@@ -1078,10 +1100,19 @@ msgstr "Nur lesende SQL-Anweisungen sind erlaubt."
 msgid "Open Ask ALYF"
 msgstr "Ask ALYF öffnen"
 
+#: ask_alyf/ask_alyf/toolset.py:1153
+msgid "Open document action needs correction."
+msgstr "Aktion zum Öffnen eines Dokuments benötigt Korrektur."
+
 #: ask_alyf/ask_alyf/toolset.py:1130
 #, python-brace-format
 msgid "Open new {0}"
 msgstr "Neues {0} öffnen"
+
+#: ask_alyf/ask_alyf/toolset.py:1151
+#, python-brace-format
+msgid "Open unsaved {0}"
+msgstr "Nicht gespeichertes {0} öffnen"
 
 #. Option for the 'LLM Provider' (Select) field in DocType 'Ask ALYF Settings'
 #. Option for the 'Vision LLM Provider' (Select) field in DocType 'Ask ALYF
@@ -1105,6 +1136,11 @@ msgstr "Neues {0} wird geöffnet"
 #: ask_alyf/ask_alyf/agent.py:157
 msgid "Opening a page"
 msgstr "Eine Seite wird geöffnet"
+
+#: ask_alyf/ask_alyf/agent.py:166
+#, python-brace-format
+msgid "Opening an unsaved {0}"
+msgstr "Nicht gespeichertes {0} wird geöffnet"
 
 #. Description of the 'Base URL' (Data) field in DocType 'Ask ALYF Settings'
 #. Description of the 'Vision Base URL' (Data) field in DocType 'Ask ALYF
@@ -1225,6 +1261,10 @@ msgstr "Skill-Vorschlag vorbereitet."
 #: ask_alyf/ask_alyf/toolset.py:932
 msgid "Prepared submit proposal."
 msgstr "Buchungs-Vorschlag vorbereitet."
+
+#: ask_alyf/ask_alyf/toolset.py:1154
+msgid "Prepared unsaved document."
+msgstr "Nicht gespeichertes Dokument vorbereitet."
 
 #: ask_alyf/ask_alyf/toolset.py:878
 msgid "Prepared update proposal."
