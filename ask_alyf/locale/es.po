@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ask ALYF VERSION\n"
 "Report-Msgid-Bugs-To: hallo@alyf.de\n"
-"POT-Creation-Date: 2026-11-26 19:46+0053\n"
+"POT-Creation-Date: 2026-12-04 22:30+0053\n"
 "PO-Revision-Date: 2026-05-02 19:04+0053\n"
 "Last-Translator: hallo@alyf.de\n"
 "Language: es\n"
@@ -16,9 +16,9 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.16.0\n"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:356
+#: ask_alyf/public/js/ask_alyf.bundle.js:357
 msgid "1 step"
 msgstr "1 paso"
 
@@ -26,46 +26,46 @@ msgstr "1 paso"
 msgid "Access to hidden paths is not allowed"
 msgstr "No se permite el acceso a rutas ocultas"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1712
+#: ask_alyf/public/js/ask_alyf.bundle.js:1770
 msgid "Accounts"
 msgstr "Cuentas"
 
-#: ask_alyf/ask_alyf/tools.py:1520
+#: ask_alyf/ask_alyf/tools.py:1719
 msgid "Action field 'args' must be an object."
 msgstr "El campo de acción 'args' debe ser un objeto."
 
-#: ask_alyf/ask_alyf/tools.py:1486 ask_alyf/ask_alyf/tools.py:1497
+#: ask_alyf/ask_alyf/tools.py:1685 ask_alyf/ask_alyf/tools.py:1696
 msgid "Action field 'doctype' is required."
 msgstr "El campo de acción 'doctype' es obligatorio."
 
-#: ask_alyf/ask_alyf/tools.py:1515
+#: ask_alyf/ask_alyf/tools.py:1714
 msgid "Action field 'file_id' is required."
 msgstr "El campo de acción 'file_id' es obligatorio."
 
-#: ask_alyf/ask_alyf/tools.py:1501
+#: ask_alyf/ask_alyf/tools.py:1700
 msgid "Action field 'records' must be a non-empty list."
 msgstr "El campo de acción 'records' debe ser una lista no vacía."
 
-#: ask_alyf/ask_alyf/tools.py:1505
+#: ask_alyf/ask_alyf/tools.py:1704
 #, python-brace-format
 msgid "Action field 'records' row #{0} must be an object."
 msgstr "La fila #{0} del campo de acción 'records' debe ser un objeto."
 
-#: ask_alyf/ask_alyf/tools.py:1490
+#: ask_alyf/ask_alyf/tools.py:1689
 msgid "Action field 'values' must be an object."
 msgstr "El campo de acción 'values' debe ser un objeto."
 
-#: ask_alyf/ask_alyf/tools.py:1430
+#: ask_alyf/ask_alyf/tools.py:1629
 #, python-brace-format
 msgid "Action field '{0}' must be an object."
 msgstr "El campo de acción '{0}' debe ser un objeto."
 
-#: ask_alyf/ask_alyf/toolset.py:1269
+#: ask_alyf/ask_alyf/toolset.py:1406
 #, python-brace-format
 msgid "Add a row to {0} on current form"
 msgstr "Añadir una fila a {0} en el formulario actual"
 
-#: ask_alyf/ask_alyf/toolset.py:1271
+#: ask_alyf/ask_alyf/toolset.py:1408
 msgid "Add child row action needs correction."
 msgstr "La acción de añadir fila secundaria necesita corrección."
 
@@ -99,11 +99,11 @@ msgstr "Permitir agente de campo"
 msgid "Allow File Upload"
 msgstr "Permitir carga de archivos"
 
-#: ask_alyf/ask_alyf/toolset.py:1001
+#: ask_alyf/ask_alyf/toolset.py:1003
 msgid "Amend proposal needs correction."
 msgstr "La propuesta de enmienda necesita corrección."
 
-#: ask_alyf/ask_alyf/toolset.py:999
+#: ask_alyf/ask_alyf/toolset.py:1001
 #, python-brace-format
 msgid "Amend {0} {1}"
 msgstr "Enmendar {0} {1}"
@@ -113,18 +113,18 @@ msgstr "Enmendar {0} {1}"
 msgid "Amending {0}"
 msgstr "Corrigiendo {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1478
+#: ask_alyf/ask_alyf/tools.py:1677
 #, python-brace-format
 msgid "And {0} more."
 msgstr "Y {0} más."
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:100 ask_alyf/ask_alyf/tools.py:151
-#: ask_alyf/ask_alyf/tools.py:1098
+#: ask_alyf/ask_alyf/deep_agent_backend.py:100 ask_alyf/ask_alyf/tools.py:159
+#: ask_alyf/ask_alyf/tools.py:1106
 #, python-brace-format
 msgid "App '{0}' is not installed."
 msgstr "La aplicación '{0}' no está instalada."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2743
+#: ask_alyf/public/js/ask_alyf.bundle.js:2900
 msgid "Applying action..."
 msgstr "Aplicando acción..."
 
@@ -155,6 +155,21 @@ msgstr "Conversación de Ask ALYF"
 msgid "Ask ALYF Excluded DocType"
 msgstr "DocType excluido de Ask ALYF"
 
+#. Name of a DocType
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_credential/ask_alyf_mcp_credential.json:73
+msgid "Ask ALYF MCP Credential"
+msgstr "Credencial MCP de Ask ALYF"
+
+#. Name of a DocType
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_server/ask_alyf_mcp_server.json:110
+msgid "Ask ALYF MCP Server"
+msgstr "Servidor MCP de Ask ALYF"
+
+#. Name of a DocType
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_settings/ask_alyf_mcp_settings.json:31
+msgid "Ask ALYF MCP Settings"
+msgstr "Configuración MCP de Ask ALYF"
+
 #. Title of the Module Onboarding 'Ask ALYF Onboarding'
 #: ask_alyf/ask_alyf/module_onboarding/ask_alyf_onboarding/ask_alyf_onboarding.json:22
 msgid "Ask ALYF Onboarding"
@@ -174,38 +189,39 @@ msgstr "Habilidad de Ask ALYF"
 
 #. Name of a role
 #: ask_alyf/ask_alyf/doctype/ask_alyf_conversation/ask_alyf_conversation.json:79
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_settings/ask_alyf_mcp_settings.json:56
 msgid "Ask ALYF User"
 msgstr "Usuario de Ask ALYF"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1410
+#: ask_alyf/public/js/ask_alyf.bundle.js:1460
 msgid "Ask ALYF could not finish processing this message. Please try again."
 msgstr "Ask ALYF no pudo terminar de procesar este mensaje. Inténtelo de nuevo."
 
-#: ask_alyf/ask_alyf/api.py:436
+#: ask_alyf/ask_alyf/api.py:527
 msgid "Ask ALYF is still working on a message in this conversation. Stop it or wait for it to finish before deleting."
 msgstr "Ask ALYF todavía está trabajando en un mensaje en esta conversación. Deténgalo o espere a que termine antes de eliminar."
 
-#: ask_alyf/ask_alyf/api.py:466
+#: ask_alyf/ask_alyf/api.py:558
 msgid "Ask ALYF is still working on the previous message in this conversation."
 msgstr "Ask ALYF todavía está trabajando en el mensaje anterior de esta conversación."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1213
+#: ask_alyf/public/js/ask_alyf.bundle.js:1263
 msgid "Ask ALYF is visible, but no API key/model is configured yet in Ask ALYF Settings."
 msgstr "Ask ALYF está visible, pero aún no se ha configurado ninguna clave de API/modelo en la Configuración de Ask ALYF."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1018
+#: ask_alyf/public/js/ask_alyf.bundle.js:1047
 msgid "Ask ALYF sections"
 msgstr "Secciones de Ask ALYF"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1411
+#: ask_alyf/public/js/ask_alyf.bundle.js:1461
 msgid "Ask ALYF stopped processing this message. Please try again."
 msgstr "Ask ALYF detuvo el procesamiento de este mensaje. Inténtelo de nuevo."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1068
+#: ask_alyf/public/js/ask_alyf.bundle.js:1102
 msgid "Ask ALYF uses AI and can make mistakes, including with numbers and information about people."
 msgstr "Ask ALYF utiliza IA y puede cometer errores, incluso en números e información sobre personas."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1036
+#: ask_alyf/public/js/ask_alyf.bundle.js:1070
 msgid "Ask about this ERPNext instance"
 msgstr "Pregunte sobre esta instancia de ERPNext"
 
@@ -214,20 +230,20 @@ msgstr "Pregunte sobre esta instancia de ERPNext"
 msgid "Asking the {0} specialist"
 msgstr "Consultando al especialista en {0}"
 
-#: ask_alyf/ask_alyf/toolset.py:820
+#: ask_alyf/ask_alyf/toolset.py:822
 msgid "At least one role is required."
 msgstr "Se requiere al menos un rol."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1054
-#: ask_alyf/public/js/ask_alyf.bundle.js:1056
+#: ask_alyf/public/js/ask_alyf.bundle.js:1088
+#: ask_alyf/public/js/ask_alyf.bundle.js:1090
 msgid "Attach file"
 msgstr "Adjuntar archivo"
 
-#: ask_alyf/ask_alyf/toolset.py:1087
+#: ask_alyf/ask_alyf/toolset.py:1089
 msgid "Attach file proposal needs correction."
 msgstr "La propuesta para adjuntar archivo necesita corrección."
 
-#: ask_alyf/ask_alyf/toolset.py:1081
+#: ask_alyf/ask_alyf/toolset.py:1083
 #, python-brace-format
 msgid "Attach file {0} to {1} {2}"
 msgstr "Adjuntar archivo {0} a {1} {2}"
@@ -245,103 +261,127 @@ msgstr "El nombre del adjunto es obligatorio"
 msgid "Attachments are read-only"
 msgstr "Los adjuntos son de solo lectura"
 
-#: ask_alyf/ask_alyf/toolset.py:876
+#. Label of the auth_header_name (Data) field in DocType 'Ask ALYF MCP Server'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_server/ask_alyf_mcp_server.json:51
+msgid "Auth Header Name"
+msgstr "Nombre del encabezado de autenticación"
+
+#. Label of the auth_header_template (Data) field in DocType 'Ask ALYF MCP
+#. Server'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_server/ask_alyf_mcp_server.json:78
+msgid "Auth Header Template"
+msgstr "Plantilla del encabezado de autenticación"
+
+#. Label of the auth_type (Select) field in DocType 'Ask ALYF MCP Credential'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_credential/ask_alyf_mcp_credential.json:38
+msgid "Auth Type"
+msgstr "Tipo de autenticación"
+
+#: ask_alyf/ask_alyf/toolset.py:878
 msgid "Batch create proposal needs correction."
 msgstr "La propuesta de creación por lotes necesita corrección."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1703
+#: ask_alyf/public/js/ask_alyf.bundle.js:1761
 msgid "Buying"
 msgstr "Compras"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1009
-#: ask_alyf/public/js/ask_alyf.bundle.js:1011
-#: ask_alyf/public/js/ask_alyf.bundle.js:1581
+#: ask_alyf/public/js/ask_alyf.bundle.js:1038
+#: ask_alyf/public/js/ask_alyf.bundle.js:1040
+#: ask_alyf/public/js/ask_alyf.bundle.js:1639
 msgid "Call support"
 msgstr "Llamar a soporte"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1580
+#: ask_alyf/public/js/ask_alyf.bundle.js:1638
 #, python-brace-format
 msgid "Call support: {0}"
 msgstr "Llamar a soporte: {0}"
 
-#: ask_alyf/ask_alyf/toolset.py:1112
+#: ask_alyf/ask_alyf/toolset.py:1114
 #, python-brace-format
 msgid "Call {0}"
 msgstr "Llamar a {0}"
 
-#: ask_alyf/ask_alyf/toolset.py:980
+#: ask_alyf/ask_alyf/toolset.py:1159
+msgid "Call {0} on {1}"
+msgstr "Llamar a {0} en {1}"
+
+#: ask_alyf/ask_alyf/agent.py:165
+msgid "Calling {0} on {1}"
+msgstr "Llamando a {0} en {1}"
+
+#: ask_alyf/ask_alyf/toolset.py:982
 msgid "Cancel proposal needs correction."
 msgstr "La propuesta de cancelación necesita corrección."
 
-#: ask_alyf/ask_alyf/toolset.py:978
+#: ask_alyf/ask_alyf/toolset.py:980
 #, python-brace-format
 msgid "Cancel {0} {1}"
 msgstr "Cancelar {0} {1}"
 
-#: ask_alyf/ask_alyf/api.py:980
+#: ask_alyf/ask_alyf/api.py:1075
 #, python-brace-format
 msgid "Cancelled frontend action: {0}"
 msgstr "Acción del frontend cancelada: {0}"
 
-#: ask_alyf/ask_alyf/api.py:868
+#: ask_alyf/ask_alyf/api.py:963
 #, python-brace-format
 msgid "Cancelled showing chart: {0}."
 msgstr "Se canceló la visualización del gráfico: {0}."
 
-#: ask_alyf/ask_alyf/api.py:829
+#: ask_alyf/ask_alyf/api.py:924
 #, python-brace-format
 msgid "Cancelled the pending operation: {0}."
 msgstr "Se canceló la operación pendiente: {0}."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2455
+#: ask_alyf/public/js/ask_alyf.bundle.js:2612
 msgid "Changes preview"
 msgstr "Vista previa de cambios"
 
-#: ask_alyf/ask_alyf/toolset.py:1307
+#: ask_alyf/ask_alyf/toolset.py:1444
 msgid "Chart action needs correction."
 msgstr "La acción del gráfico necesita corrección."
 
-#: ask_alyf/ask_alyf/tools.py:1652
+#: ask_alyf/ask_alyf/tools.py:1851
 msgid "Chart data must be an object."
 msgstr "Los datos del gráfico deben ser un objeto."
 
-#: ask_alyf/ask_alyf/tools.py:1578
+#: ask_alyf/ask_alyf/tools.py:1777
 msgid "Chart data requires a non-empty datasets array."
 msgstr "Los datos del gráfico requieren una matriz de conjuntos de datos no vacía."
 
-#: ask_alyf/ask_alyf/tools.py:1559
+#: ask_alyf/ask_alyf/tools.py:1758
 msgid "Chart data requires a non-empty labels array."
 msgstr "Los datos del gráfico requieren una matriz de etiquetas no vacía."
 
-#: ask_alyf/ask_alyf/tools.py:1638
+#: ask_alyf/ask_alyf/tools.py:1837
 msgid "Chart height is out of range."
 msgstr "La altura del gráfico está fuera de rango."
 
-#: ask_alyf/ask_alyf/tools.py:1568
+#: ask_alyf/ask_alyf/tools.py:1767
 msgid "Chart labels must be numbers or strings."
 msgstr "Las etiquetas del gráfico deben ser números o cadenas."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1714
+#: ask_alyf/public/js/ask_alyf.bundle.js:1772
 msgid "Chart monthly expenses by cost center"
 msgstr "Graficar gastos mensuales por centro de costo"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1696
+#: ask_alyf/public/js/ask_alyf.bundle.js:1754
 msgid "Chart my monthly sales revenue for the last 6 months"
 msgstr "Graficar mis ingresos mensuales por ventas de los últimos 6 meses"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1759
+#: ask_alyf/public/js/ask_alyf.bundle.js:1817
 msgid "Chart open issues by priority"
 msgstr "Graficar incidencias abiertas por prioridad"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1741
+#: ask_alyf/public/js/ask_alyf.bundle.js:1799
 msgid "Chart production output by item this week"
 msgstr "Graficar la producción de esta semana por artículo"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1705
+#: ask_alyf/public/js/ask_alyf.bundle.js:1763
 msgid "Chart spending by supplier for this quarter"
 msgstr "Graficar el gasto por proveedor para este trimestre"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1732
+#: ask_alyf/public/js/ask_alyf.bundle.js:1790
 msgid "Chart stock value by warehouse"
 msgstr "Graficar el valor del stock por almacén"
 
@@ -393,19 +433,27 @@ msgstr "Espacio de nombres del punto de control"
 msgid "Checkpoint Type"
 msgstr "Tipo de punto de control"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:104 ask_alyf/ask_alyf/tools.py:180
+#: ask_alyf/public/js/ask_alyf.bundle.js:1111
+msgid "Choose which MCP servers Ask ALYF may use in Agent mode."
+msgstr "Elija qué servidores MCP puede usar Ask ALYF en el modo Agente."
+
+#: ask_alyf/install.py:19
+msgid "Click Connect and sign in with your Google account."
+msgstr "Haga clic en \"Conectar\" e inicie sesión con su cuenta de Google."
+
+#: ask_alyf/ask_alyf/deep_agent_backend.py:104 ask_alyf/ask_alyf/tools.py:188
 msgid "Code access is restricted to installed app directories."
 msgstr "El acceso al código está restringido a los directorios de aplicaciones instaladas."
 
-#: ask_alyf/ask_alyf/tools.py:122
+#: ask_alyf/ask_alyf/tools.py:130
 msgid "Code search is disabled in Ask ALYF Settings."
 msgstr "La búsqueda de código está deshabilitada en la configuración de Ask ALYF."
 
-#: ask_alyf/ask_alyf/agent.py:328
+#: ask_alyf/ask_alyf/agent.py:334
 msgid "Configure a model in Ask ALYF Settings before sending messages."
 msgstr "Configure un modelo en la configuración de Ask ALYF antes de enviar mensajes."
 
-#: ask_alyf/ask_alyf/tools.py:871
+#: ask_alyf/ask_alyf/tools.py:879
 msgid "Configure a vision model in Ask ALYF Settings."
 msgstr "Configure un modelo de visión en la configuración de Ask ALYF."
 
@@ -413,48 +461,48 @@ msgstr "Configure un modelo de visión en la configuración de Ask ALYF."
 msgid "Configure an API key in Ask ALYF Settings before sending messages."
 msgstr "Configure una clave de API en la configuración de Ask ALYF antes de enviar mensajes."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:951
+#: ask_alyf/public/js/ask_alyf.bundle.js:980
 msgid "Confirm all"
 msgstr "Confirmar todo"
 
-#: ask_alyf/ask_alyf/api.py:746 ask_alyf/public/js/ask_alyf.bundle.js:2743
+#: ask_alyf/ask_alyf/api.py:840 ask_alyf/public/js/ask_alyf.bundle.js:2900
 msgid "Confirming action..."
 msgstr "Confirmando acción..."
 
-#: ask_alyf/ask_alyf/api.py:429
+#: ask_alyf/ask_alyf/api.py:521
 msgid "Conversation deletion is not allowed."
 msgstr "No se permite eliminar conversaciones."
 
-#: ask_alyf/ask_alyf/tools.py:1038
+#: ask_alyf/ask_alyf/tools.py:1046
 msgid "Conversation name is required."
 msgstr "El nombre de la conversación es obligatorio."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1398
+#: ask_alyf/public/js/ask_alyf.bundle.js:1448
 msgid "Conversation not found. Please start a new conversation."
 msgstr "Conversación no encontrada. Inicie una nueva conversación."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:686
+#: ask_alyf/public/js/ask_alyf.bundle.js:687
 msgid "Copy as Markdown"
 msgstr "Copiar como Markdown"
 
-#: ask_alyf/ask_alyf/api.py:862
+#: ask_alyf/ask_alyf/api.py:957
 msgid "Could not attach charts to the assistant message."
 msgstr "No se pudieron adjuntar los gráficos al mensaje del asistente."
 
-#: ask_alyf/ask_alyf/api.py:776
+#: ask_alyf/ask_alyf/api.py:871
 #, python-brace-format
 msgid "Could not complete the operation: {0}."
 msgstr "No se pudo completar la operación: {0}."
 
-#: ask_alyf/ask_alyf/api.py:870
+#: ask_alyf/ask_alyf/api.py:965
 msgid "Could not display chart."
 msgstr "No se pudo mostrar el gráfico."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2962
+#: ask_alyf/public/js/ask_alyf.bundle.js:3120
 msgid "Could not download chart."
 msgstr "No se pudo descargar el gráfico."
 
-#: ask_alyf/ask_alyf/tools.py:785
+#: ask_alyf/ask_alyf/tools.py:793
 msgid "Could not extract visual content from the file."
 msgstr "No se pudo extraer el contenido visual del archivo."
 
@@ -462,11 +510,11 @@ msgstr "No se pudo extraer el contenido visual del archivo."
 msgid "Could not generate content."
 msgstr "No se pudo generar el contenido."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:3033
+#: ask_alyf/public/js/ask_alyf.bundle.js:3191
 msgid "Could not render chart."
 msgstr "No se pudo mostrar el gráfico."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:761
+#: ask_alyf/public/js/ask_alyf.bundle.js:762
 msgid "Could not render diagram."
 msgstr "No se pudo mostrar el diagrama."
 
@@ -475,26 +523,34 @@ msgstr "No se pudo mostrar el diagrama."
 msgid "Counting {0}"
 msgstr "Contando {0}"
 
-#: ask_alyf/ask_alyf/toolset.py:852
+#: ask_alyf/install.py:8
+msgid "Create a personal access token at https://github.com/settings/personal-access-tokens and paste it here."
+msgstr "Cree un token de acceso personal en https://github.com/settings/personal-access-tokens y péguelo aquí."
+
+#: ask_alyf/install.py:42
+msgid "Create a restricted key with agent access in the Stripe Dashboard under Developers, API keys, and paste it here."
+msgstr "Cree una clave restringida con acceso de agente en el Dashboard de Stripe, en Desarrolladores, Claves de API, y péguela aquí."
+
+#: ask_alyf/ask_alyf/toolset.py:854
 msgid "Create proposal needs correction."
 msgstr "La propuesta de creación necesita corrección."
 
-#: ask_alyf/ask_alyf/toolset.py:824
+#: ask_alyf/ask_alyf/toolset.py:826
 #, python-brace-format
 msgid "Create skill '{0}'"
 msgstr "Crear habilidad '{0}'"
 
-#: ask_alyf/ask_alyf/toolset.py:850
+#: ask_alyf/ask_alyf/toolset.py:852
 #, python-brace-format
 msgid "Create {0}"
 msgstr "Crear {0}"
 
-#: ask_alyf/ask_alyf/toolset.py:874
+#: ask_alyf/ask_alyf/toolset.py:876
 #, python-brace-format
 msgid "Create {0} {1} records"
 msgstr "Crear {0} registros de {1}"
 
-#: ask_alyf/ask_alyf/tools.py:1442
+#: ask_alyf/ask_alyf/tools.py:1641
 #, python-brace-format
 msgid "Created {0} of {1} {2} records."
 msgstr "Se crearon {0} de {1} registros de {2}."
@@ -504,45 +560,49 @@ msgstr "Se crearon {0} de {1} registros de {2}."
 msgid "Creating several {0} records"
 msgstr "Creando varios registros de {0}"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2603
+#: ask_alyf/public/js/ask_alyf.bundle.js:2760
 #, python-brace-format
 msgid "Current document is {0}, expected {1}."
 msgstr "El documento actual es {0}, se esperaba {1}."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2596
+#: ask_alyf/public/js/ask_alyf.bundle.js:2753
 #, python-brace-format
 msgid "Current form is {0}, expected {1}."
 msgstr "El formulario actual es {0}, se esperaba {1}."
 
-#: ask_alyf/ask_alyf/tools.py:1596 ask_alyf/ask_alyf/tools.py:1599
-#: ask_alyf/ask_alyf/tools.py:1602
+#: ask_alyf/install.py:41
+msgid "Customers, payments, invoices and subscriptions."
+msgstr "Clientes, pagos, facturas y suscripciones."
+
+#: ask_alyf/ask_alyf/tools.py:1795 ask_alyf/ask_alyf/tools.py:1798
+#: ask_alyf/ask_alyf/tools.py:1801
 msgid "Dataset values must be numeric."
 msgstr "Los valores del conjunto de datos deben ser numéricos."
 
-#: ask_alyf/ask_alyf/tools.py:1591
+#: ask_alyf/ask_alyf/tools.py:1790
 msgid "Dataset values must match labels length."
 msgstr "Los valores del conjunto de datos deben coincidir con la longitud de las etiquetas."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1939
-#: ask_alyf/public/js/ask_alyf.bundle.js:1940
+#: ask_alyf/public/js/ask_alyf.bundle.js:1997
+#: ask_alyf/public/js/ask_alyf.bundle.js:1998
 msgid "Delete conversation"
 msgstr "Eliminar conversación"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1467
+#: ask_alyf/public/js/ask_alyf.bundle.js:1525
 #, python-brace-format
 msgid "Delete conversation '{0}'?"
 msgstr "¿Eliminar la conversación '{0}'?"
 
-#: ask_alyf/ask_alyf/toolset.py:1022
+#: ask_alyf/ask_alyf/toolset.py:1024
 msgid "Delete proposal needs correction."
 msgstr "La propuesta de eliminación necesita corrección."
 
-#: ask_alyf/ask_alyf/toolset.py:1020
+#: ask_alyf/ask_alyf/toolset.py:1022
 #, python-brace-format
 msgid "Delete {0} {1}"
 msgstr "Eliminar {0} {1}"
 
-#: ask_alyf/ask_alyf/tools.py:1376
+#: ask_alyf/ask_alyf/tools.py:1570
 #, python-brace-format
 msgid "Deleted {0} {1}"
 msgstr "Se eliminó {0} {1}"
@@ -551,7 +611,7 @@ msgstr "Se eliminó {0} {1}"
 msgid "Describe what you want..."
 msgstr "Describa lo que desea..."
 
-#: ask_alyf/ask_alyf/tools.py:299
+#: ask_alyf/ask_alyf/tools.py:307
 #, python-brace-format
 msgid "DocType '{0}' is excluded from Agent mode."
 msgstr "Doctype '{0}' está excluido del modo Agente."
@@ -561,27 +621,27 @@ msgstr "Doctype '{0}' está excluido del modo Agente."
 msgid "DocType is excluded"
 msgstr "El Doctype está excluido"
 
-#: ask_alyf/ask_alyf/tools.py:1034
+#: ask_alyf/ask_alyf/tools.py:1042
 msgid "DocType is required."
 msgstr "Doctype es obligatorio."
 
-#: ask_alyf/ask_alyf/tools.py:951
+#: ask_alyf/ask_alyf/tools.py:959
 msgid "Document extraction did not return text."
 msgstr "La extracción del documento no devolvió texto."
 
-#: ask_alyf/ask_alyf/tools.py:975
+#: ask_alyf/ask_alyf/tools.py:983
 msgid "Document extraction did not return valid JSON."
 msgstr "La extracción del documento no devolvió un JSON válido."
 
-#: ask_alyf/ask_alyf/tools.py:955
+#: ask_alyf/ask_alyf/tools.py:963
 msgid "Document extraction returned an empty response."
 msgstr "La extracción del documento devolvió una respuesta vacía."
 
-#: ask_alyf/ask_alyf/tools.py:1036
+#: ask_alyf/ask_alyf/tools.py:1044
 msgid "Document name is required."
 msgstr "El nombre del documento es obligatorio."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2947
+#: ask_alyf/public/js/ask_alyf.bundle.js:3105
 msgid "Download chart as SVG"
 msgstr "Descargar gráfico como SVG"
 
@@ -589,32 +649,40 @@ msgstr "Descargar gráfico como SVG"
 msgid "Drafting..."
 msgstr "Redactando..."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1003
+#: ask_alyf/public/js/ask_alyf.bundle.js:1032
 msgid "ERPNext assistant"
 msgstr "Asistente de ERPNext"
 
-#: ask_alyf/ask_alyf/tools.py:1618
+#: ask_alyf/ask_alyf/tools.py:1817
 msgid "Each chart must be an object."
 msgstr "Cada gráfico debe ser un objeto."
 
-#: ask_alyf/ask_alyf/tools.py:1586
+#: ask_alyf/ask_alyf/tools.py:1785
 msgid "Each dataset must be an object."
 msgstr "Cada conjunto de datos debe ser un objeto."
 
-#: ask_alyf/ask_alyf/tools.py:1589
+#: ask_alyf/ask_alyf/tools.py:1788
 msgid "Each dataset needs a values array."
 msgstr "Cada conjunto de datos necesita un arreglo de valores."
 
-#: ask_alyf/ask_alyf/tools.py:562
+#: ask_alyf/ask_alyf/tools.py:570
 msgid "Each label must be a string."
 msgstr "Cada etiqueta debe ser una cadena."
+
+#: ask_alyf/install.py:18
+msgid "Emails, drafts, labels and filters."
+msgstr "Correos, borradores, etiquetas y filtros."
 
 #. Label of the enable_tracing (Check) field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:201
 msgid "Enable Tracing"
 msgstr "Activar trazas"
 
-#: ask_alyf/ask_alyf/tools.py:680
+#: ask_alyf/install.py:53
+msgid "Enter your Atlassian email, a colon and an API token, for example name@company.com:ATATT… Create the token at https://id.atlassian.com/manage-profile/security/api-tokens."
+msgstr "Introduzca su correo electrónico de Atlassian, dos puntos y un token de API, por ejemplo name@company.com:ATATT… Cree el token en https://id.atlassian.com/manage-profile/security/api-tokens."
+
+#: ask_alyf/ask_alyf/tools.py:688
 msgid "Entry type must be one of any, file, or directory."
 msgstr "El tipo de entrada debe ser uno de: any, file o directory."
 
@@ -630,64 +698,68 @@ msgstr "DocType excluido"
 msgid "Excluded DocTypes"
 msgstr "DocTypes excluidos"
 
-#: ask_alyf/ask_alyf/api.py:973
+#: ask_alyf/ask_alyf/api.py:1068
 #, python-brace-format
 msgid "Executed frontend action: {0}"
 msgstr "Acción de frontend ejecutada: {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1475
+#: ask_alyf/ask_alyf/tools.py:1674
 #, python-brace-format
 msgid "Failed rows: {0}"
 msgstr "Filas fallidas: {0}"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1558
+#: ask_alyf/public/js/ask_alyf.bundle.js:1616
 msgid "Failed to attach file to conversation."
 msgstr "Error al adjuntar el archivo a la conversación."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2770
+#: ask_alyf/public/js/ask_alyf.bundle.js:2928
 msgid "Failed to confirm pending operation."
 msgstr "No se pudo confirmar la operación pendiente."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1471
+#: ask_alyf/public/js/ask_alyf.bundle.js:1529
 msgid "Failed to delete conversation."
 msgstr "No se pudo eliminar la conversación."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2708
+#: ask_alyf/public/js/ask_alyf.bundle.js:2865
 msgid "Failed to execute frontend action."
 msgstr "No se pudo ejecutar la acción del frontend."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1982
+#: ask_alyf/public/js/ask_alyf.bundle.js:2139
 msgid "Failed to open conversation."
 msgstr "No se pudo abrir la conversación."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2808
+#: ask_alyf/public/js/ask_alyf.bundle.js:2966
 msgid "Failed to reject pending operation."
 msgstr "No se pudo rechazar la operación pendiente."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2324
+#: ask_alyf/public/js/ask_alyf.bundle.js:2481
 msgid "Failed to send message."
 msgstr "No se pudo enviar el mensaje."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2070
+#: ask_alyf/public/js/ask_alyf.bundle.js:2227
 msgid "Failed to stop the run."
 msgstr "No se pudo detener la ejecución."
 
-#: ask_alyf/ask_alyf/tools.py:1843
+#: ask_alyf/public/js/ask_alyf.bundle.js:2071
+msgid "Failed: {0}"
+msgstr "Error: {0}"
+
+#: ask_alyf/ask_alyf/tools.py:2042
 #, python-brace-format
 msgid "Field '{0}' does not exist in {1}."
 msgstr "El campo '{0}' no existe en {1}."
 
-#: ask_alyf/ask_alyf/tools.py:1819
+#: ask_alyf/ask_alyf/tools.py:2018
 #, python-brace-format
 msgid "Field '{0}' in {1} is a child table ({2}) and must be a list of row objects."
 msgstr "El campo '{0}' en {1} es una tabla secundaria ({2}) y debe ser una lista de objetos de fila."
 
-#: ask_alyf/ask_alyf/tools.py:1827
+#: ask_alyf/ask_alyf/tools.py:2026
 #, python-brace-format
 msgid "Field '{0}' row #{1} in {2} must be an object."
 msgstr "El campo '{0}' fila #{1} en {2} debe ser un objeto."
 
-#: ask_alyf/ask_alyf/api.py:1025
+#: ask_alyf/ask_alyf/api.py:1120
 msgid "Field Agent is not enabled."
 msgstr "El Agent de campo no está habilitado."
 
@@ -695,113 +767,113 @@ msgstr "El Agent de campo no está habilitado."
 msgid "Field updated."
 msgstr "Campo actualizado."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2637
-#: ask_alyf/public/js/ask_alyf.bundle.js:2646
+#: ask_alyf/public/js/ask_alyf.bundle.js:2794
+#: ask_alyf/public/js/ask_alyf.bundle.js:2803
 #, python-brace-format
 msgid "Field {0} does not exist on this form."
 msgstr "El campo {0} no existe en este formulario."
 
-#: ask_alyf/ask_alyf/api.py:1078 ask_alyf/ask_alyf/tools.py:811
+#: ask_alyf/ask_alyf/api.py:1173 ask_alyf/ask_alyf/tools.py:819
 #, python-brace-format
 msgid "File '{0}' was not found."
 msgstr "No se encontró el archivo '{0}'."
 
-#: ask_alyf/ask_alyf/tools.py:809
+#: ask_alyf/ask_alyf/tools.py:817
 msgid "File ID is required."
 msgstr "Se requiere el File ID."
 
-#: ask_alyf/ask_alyf/api.py:1063
+#: ask_alyf/ask_alyf/api.py:1158
 msgid "File upload is not enabled."
 msgstr "La carga de archivos no está habilitada."
 
-#: ask_alyf/ask_alyf/agent.py:174
+#: ask_alyf/ask_alyf/agent.py:180
 msgid "Filling in the open form"
 msgstr "Rellenando el formulario abierto"
 
-#: ask_alyf/ask_alyf/agent.py:207
+#: ask_alyf/ask_alyf/agent.py:213
 #, python-brace-format
 msgid "Finding {0}"
 msgstr "Buscando archivos {0}"
 
-#: ask_alyf/ask_alyf/agent.py:207
+#: ask_alyf/ask_alyf/agent.py:213
 #, python-brace-format
 msgid "Finding {0} in {1}"
 msgstr "Buscando archivos {0} en {1}"
 
-#: ask_alyf/ask_alyf/tools.py:1790
+#: ask_alyf/ask_alyf/tools.py:1989
 msgid "Frontend action 'frm_add_child' field 'docname' must be a string."
 msgstr "En la acción del frontend 'frm_add_child', el campo 'docname' debe ser una cadena."
 
-#: ask_alyf/ask_alyf/tools.py:1788
+#: ask_alyf/ask_alyf/tools.py:1987
 msgid "Frontend action 'frm_add_child' field 'doctype' must be a string."
 msgstr "En la acción del frontend 'frm_add_child', el campo 'doctype' debe ser una cadena."
 
-#: ask_alyf/ask_alyf/tools.py:1784
+#: ask_alyf/ask_alyf/tools.py:1983
 msgid "Frontend action 'frm_add_child' field 'values' must be an object."
 msgstr "El campo 'values' de la acción de frontend 'frm_add_child' debe ser un objeto."
 
-#: ask_alyf/ask_alyf/tools.py:1781
+#: ask_alyf/ask_alyf/tools.py:1980
 msgid "Frontend action 'frm_add_child' requires a fieldname."
 msgstr "La acción de frontend 'frm_add_child' requiere un nombre del campo."
 
-#: ask_alyf/ask_alyf/tools.py:1775
+#: ask_alyf/ask_alyf/tools.py:1974
 msgid "Frontend action 'frm_set_value' field 'docname' must be a string."
 msgstr "El campo 'docname' de la acción de frontend 'frm_set_value' debe ser una cadena."
 
-#: ask_alyf/ask_alyf/tools.py:1773
+#: ask_alyf/ask_alyf/tools.py:1972
 msgid "Frontend action 'frm_set_value' field 'doctype' must be a string."
 msgstr "El campo 'doctype' de la acción de frontend 'frm_set_value' debe ser una cadena."
 
-#: ask_alyf/ask_alyf/tools.py:1769
+#: ask_alyf/ask_alyf/tools.py:1968
 msgid "Frontend action 'frm_set_value' requires a fieldname."
 msgstr "La acción de frontend 'frm_set_value' requiere un nombre del campo."
 
-#: ask_alyf/ask_alyf/tools.py:1746
+#: ask_alyf/ask_alyf/tools.py:1945
 msgid "Frontend action 'new_doc' field 'route_options' must be an object."
 msgstr "El campo 'route_options' de la acción de frontend 'new_doc' debe ser un objeto."
 
-#: ask_alyf/ask_alyf/tools.py:1743
+#: ask_alyf/ask_alyf/tools.py:1942
 msgid "Frontend action 'new_doc' requires a DocType."
 msgstr "La acción de frontend 'new_doc' requiere un Doctype."
 
-#: ask_alyf/ask_alyf/tools.py:1757
+#: ask_alyf/ask_alyf/tools.py:1956
 msgid "Frontend action 'open_prefilled_doc' doc DocType must match."
 msgstr "El DocType del documento de la acción de frontend 'open_prefilled_doc' debe coincidir."
 
-#: ask_alyf/ask_alyf/tools.py:1755
+#: ask_alyf/ask_alyf/tools.py:1954
 msgid "Frontend action 'open_prefilled_doc' field 'doc' must be an object."
 msgstr "El campo 'doc' de la acción de frontend 'open_prefilled_doc' debe ser un objeto."
 
-#: ask_alyf/ask_alyf/tools.py:1752
+#: ask_alyf/ask_alyf/tools.py:1951
 msgid "Frontend action 'open_prefilled_doc' requires a DocType."
 msgstr "La acción de frontend 'open_prefilled_doc' requiere un DocType."
 
-#: ask_alyf/ask_alyf/tools.py:1763
+#: ask_alyf/ask_alyf/tools.py:1962
 msgid "Frontend action 'scroll_to_field' requires a fieldname."
 msgstr "La acción de frontend 'scroll_to_field' requiere un nombre del campo."
 
-#: ask_alyf/ask_alyf/tools.py:1734
+#: ask_alyf/ask_alyf/tools.py:1933
 msgid "Frontend action 'set_route' requires a non-empty route list."
 msgstr "La acción de frontend 'set_route' requiere una lista de Ruta no vacía."
 
-#: ask_alyf/ask_alyf/api.py:982
+#: ask_alyf/ask_alyf/api.py:1077
 #, python-brace-format
 msgid "Frontend action failed: {0}"
 msgstr "Acción de frontend fallida: {0}"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2695
+#: ask_alyf/public/js/ask_alyf.bundle.js:2852
 msgid "Frontend action is missing a call ID."
 msgstr "A la acción de frontend le falta un ID de Llamada."
 
-#: ask_alyf/ask_alyf/tools.py:1729
+#: ask_alyf/ask_alyf/tools.py:1928
 msgid "Frontend action payload contains an unsafe key."
 msgstr "La carga útil de la acción de frontend contiene una Clave no segura."
 
-#: ask_alyf/ask_alyf/tools.py:1726
+#: ask_alyf/ask_alyf/tools.py:1925
 msgid "Frontend action payload must be an object."
 msgstr "La carga útil de la acción de frontend debe ser un objeto."
 
-#: ask_alyf/ask_alyf/tools.py:1271
+#: ask_alyf/ask_alyf/tools.py:1279
 msgid "Frontend actions must be executed in the browser."
 msgstr "Las acciones de frontend deben ejecutarse en el Navegador."
 
@@ -819,7 +891,7 @@ msgstr "Generar"
 msgid "Generate with AI"
 msgstr "Generar con IA"
 
-#: ask_alyf/ask_alyf/api.py:809 ask_alyf/ask_alyf/api.py:926
+#: ask_alyf/ask_alyf/api.py:904 ask_alyf/ask_alyf/api.py:1021
 msgid "Generating response..."
 msgstr "Generando respuesta..."
 
@@ -827,56 +899,56 @@ msgstr "Generando respuesta..."
 msgid "Generating..."
 msgstr "Generando..."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1721
+#: ask_alyf/public/js/ask_alyf.bundle.js:1779
 msgid "HR"
 msgstr "RR. HH."
 
-#: ask_alyf/ask_alyf/agent.py:170
+#: ask_alyf/ask_alyf/agent.py:176
 msgid "Highlighting a field"
 msgstr "Resaltando un campo"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1025
+#: ask_alyf/public/js/ask_alyf.bundle.js:1054
 msgid "History"
 msgstr "Historial"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1743
+#: ask_alyf/public/js/ask_alyf.bundle.js:1801
 msgid "How many Work Orders are behind schedule?"
 msgstr "¿Cuántas Órdenes de Trabajo están retrasadas?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1725
+#: ask_alyf/public/js/ask_alyf.bundle.js:1783
 msgid "How many leave applications are pending approval?"
 msgstr "¿Cuántas solicitudes de permiso están pendientes de aprobación?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1707
+#: ask_alyf/public/js/ask_alyf.bundle.js:1765
 msgid "How many pending purchase receipts do I have?"
 msgstr "¿Cuántos recibos de compra pendientes tengo?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1698
+#: ask_alyf/public/js/ask_alyf.bundle.js:1756
 msgid "How many quotations were sent this month?"
 msgstr "¿Cuántas cotizaciones se enviaron este mes?"
 
-#: ask_alyf/ask_alyf/api.py:647
+#: ask_alyf/ask_alyf/api.py:739
 #: ask_alyf/ask_alyf/test_tool_error_middleware.py:153
 msgid "I hit an error while processing that request. Please try again."
 msgstr "Se produjo un error al procesar esa solicitud. Por favor, inténtelo de nuevo."
 
-#: ask_alyf/ask_alyf/api.py:213 ask_alyf/ask_alyf/api.py:634
+#: ask_alyf/ask_alyf/api.py:213 ask_alyf/ask_alyf/api.py:726
 msgid "I've prepared the operation. Please review and confirm."
 msgstr "He preparado la operación. Por favor, revise y confirme."
 
-#: ask_alyf/ask_alyf/tools.py:1278
+#: ask_alyf/ask_alyf/tools.py:1472
 msgid "Invalid action payload."
 msgstr "Carga útil de acción no válida."
 
-#: ask_alyf/ask_alyf/tools.py:1656 ask_alyf/public/js/ask_alyf.bundle.js:3003
+#: ask_alyf/ask_alyf/tools.py:1855 ask_alyf/public/js/ask_alyf.bundle.js:3161
 msgid "Invalid chart data."
 msgstr "Datos de gráfico no válidos."
 
-#: ask_alyf/ask_alyf/tools.py:1714
+#: ask_alyf/ask_alyf/tools.py:1913
 msgid "Invalid chart specification."
 msgstr "Especificación de gráfico no válida."
 
-#: ask_alyf/ask_alyf/tools.py:1258
+#: ask_alyf/ask_alyf/tools.py:1266
 msgid "Invalid pending operation payload."
 msgstr "Carga útil de operación pendiente no válida."
 
@@ -885,13 +957,21 @@ msgstr "Carga útil de operación pendiente no válida."
 msgid "Invalid regex pattern: {0}"
 msgstr "Patrón de regex inválido: {0}"
 
+#: ask_alyf/install.py:7
+msgid "Issues, pull requests, code and repositories."
+msgstr "Issues, pull requests, código y repositorios."
+
+#: ask_alyf/install.py:52
+msgid "Jira issues and Confluence pages."
+msgstr "Incidencias de Jira y páginas de Confluence."
+
 #. Label of the llm_provider (Autocomplete) field in DocType 'Ask ALYF
 #. Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:52
 msgid "LLM Provider"
 msgstr "Proveedor de LLM"
 
-#: ask_alyf/ask_alyf/tools.py:557
+#: ask_alyf/ask_alyf/tools.py:565
 msgid "Labels must be provided as a list of strings."
 msgstr "Las etiquetas deben proporcionarse como una lista de cadenas."
 
@@ -929,12 +1009,12 @@ msgstr "Último mensaje el"
 msgid "Line offset {0} exceeds file length"
 msgstr "El desplazamiento de línea {0} supera la longitud del archivo"
 
-#: ask_alyf/ask_alyf/agent.py:217
+#: ask_alyf/ask_alyf/agent.py:223
 #, python-brace-format
 msgid "Listing {0}"
 msgstr "Listando {0}"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1967
+#: ask_alyf/public/js/ask_alyf.bundle.js:2124
 msgid "Loading conversation..."
 msgstr "Cargando conversación..."
 
@@ -946,11 +1026,47 @@ msgstr "Buscando los informes disponibles"
 msgid "Looking up report filters"
 msgstr "Buscando los filtros del informe"
 
+#: ask_alyf/ask_alyf/agent.py:163
+msgid "Looking up tools on {0}"
+msgstr "Buscando herramientas en {0}"
+
 #: ask_alyf/ask_alyf/agent.py:113
 msgid "Looking up what you can access"
 msgstr "Buscando a qué puede acceder"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1739
+#: ask_alyf/public/js/ask_alyf.bundle.js:1059
+msgid "MCP"
+msgstr "MCP"
+
+#: ask_alyf/ask_alyf/toolset.py:1161
+msgid "MCP call proposal needs correction."
+msgstr "La propuesta de llamada MCP necesita corrección."
+
+#: ask_alyf/ask_alyf/toolset.py:1184
+msgid "MCP server '{0}' asked for input that Ask ALYF cannot show."
+msgstr "El servidor MCP '{0}' solicitó una entrada que Ask ALYF no puede mostrar."
+
+#: ask_alyf/ask_alyf/tools.py:1348
+msgid "MCP server '{0}' is not available for the current user."
+msgstr "El servidor MCP '{0}' no está disponible para el usuario actual."
+
+#: ask_alyf/ask_alyf/tools.py:1355
+msgid "MCP server '{0}' is turned off in the chat."
+msgstr "El servidor MCP '{0}' está desactivado en el chat."
+
+#: ask_alyf/ask_alyf/toolset.py:1174
+msgid "MCP server '{0}' kept asking for input."
+msgstr "El servidor MCP '{0}' siguió solicitando una entrada."
+
+#: ask_alyf/ask_alyf/tools.py:1343
+msgid "MCP server '{0}' was not found."
+msgstr "No se encontró el servidor MCP '{0}'."
+
+#: ask_alyf/public/js/ask_alyf.bundle.js:1113
+msgid "Manage connections"
+msgstr "Gestionar conexiones"
+
+#: ask_alyf/public/js/ask_alyf.bundle.js:1797
 msgid "Manufacturing"
 msgstr "Fabricación"
 
@@ -970,30 +1086,30 @@ msgstr "Datos de metadatos (base64)"
 msgid "Metadata Type"
 msgstr "Tipo de metadatos"
 
-#: ask_alyf/ask_alyf/toolset.py:1114
+#: ask_alyf/ask_alyf/toolset.py:1116
 msgid "Method call proposal needs correction."
 msgstr "La propuesta de llamada al método necesita corrección."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1626
+#: ask_alyf/public/js/ask_alyf.bundle.js:1684
 #, python-brace-format
 msgid "Mode: {0}"
 msgstr "Modo: {0}"
 
-#: ask_alyf/ask_alyf/tools.py:547
+#: ask_alyf/ask_alyf/tools.py:555
 msgid "Multiple matching files were found. Provide reference_field, file_url, or file_name."
 msgstr "Se encontraron varios archivos coincidentes. Proporcione reference_field, file_url o file_name."
 
-#: ask_alyf/ask_alyf/toolset.py:1133
+#: ask_alyf/ask_alyf/toolset.py:1270
 #, python-brace-format
 msgid "Navigate to {0}"
 msgstr "Navegar a {0}"
 
-#: ask_alyf/ask_alyf/api.py:296 ask_alyf/ask_alyf/api.py:400
-#: ask_alyf/ask_alyf/api.py:477
+#: ask_alyf/ask_alyf/api.py:296 ask_alyf/ask_alyf/api.py:492
+#: ask_alyf/ask_alyf/api.py:569
 msgid "New Conversation"
 msgstr "Nueva conversación"
 
-#: ask_alyf/ask_alyf/toolset.py:1160
+#: ask_alyf/ask_alyf/toolset.py:1297
 msgid "New document action needs correction."
 msgstr "La acción de nuevo documento necesita corrección."
 
@@ -1001,24 +1117,24 @@ msgstr "La acción de nuevo documento necesita corrección."
 msgid "No active form found."
 msgstr "No se encontró ningún formulario activo."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1894
+#: ask_alyf/public/js/ask_alyf.bundle.js:1952
 msgid "No conversations yet."
 msgstr "Aún no hay conversaciones."
 
-#: ask_alyf/ask_alyf/tools.py:1210
+#: ask_alyf/ask_alyf/tools.py:1218
 #, python-brace-format
 msgid "No documentation URL was found for app '{0}'."
 msgstr "No se encontró URL de documentación para la aplicación '{0}'."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2590
+#: ask_alyf/public/js/ask_alyf.bundle.js:2747
 msgid "No form is currently open."
 msgstr "Ningún formulario está abierto actualmente."
 
-#: ask_alyf/ask_alyf/tools.py:189
+#: ask_alyf/ask_alyf/tools.py:197
 msgid "No installed app code roots were found."
 msgstr "No se encontraron raíces de código de aplicaciones instaladas."
 
-#: ask_alyf/ask_alyf/tools.py:543
+#: ask_alyf/ask_alyf/tools.py:551
 msgid "No matching file was found."
 msgstr "No se encontró ningún archivo coincidente."
 
@@ -1027,26 +1143,38 @@ msgstr "No se encontró ningún archivo coincidente."
 msgid "No pending operation matches call_id '{0}'."
 msgstr "Ninguna operación pendiente coincide con call_id '{0}'."
 
-#: ask_alyf/ask_alyf/tools.py:1227
+#: ask_alyf/ask_alyf/tools.py:1235
 #, python-brace-format
 msgid "No pyproject.toml was found for app '{0}'."
 msgstr "No se encontró pyproject.toml para la aplicación '{0}'."
 
-#: ask_alyf/ask_alyf/tools.py:1125
+#: ask_alyf/ask_alyf/tools.py:1133
 #, python-brace-format
 msgid "No repository URL was found for app '{0}'."
 msgstr "No se encontró URL de repositorio para la aplicación '{0}'."
 
-#: ask_alyf/ask_alyf/api.py:1076
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_server/ask_alyf_mcp_server.js:7
+msgid "No roles, not visible to any user"
+msgstr "Sin roles, no visible para ningún usuario"
+
+#: ask_alyf/ask_alyf/tools.py:1387
+msgid "No token is stored for MCP server '{0}'."
+msgstr "No hay ningún token guardado para el servidor MCP '{0}'."
+
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_settings/ask_alyf_mcp_settings.js:29
+msgid "No tokens stored."
+msgstr "No hay tokens guardados."
+
+#: ask_alyf/ask_alyf/api.py:1171
 msgid "No valid file provided."
 msgstr "No se proporcionó un archivo válido."
 
-#: ask_alyf/ask_alyf/tools.py:1115
+#: ask_alyf/ask_alyf/tools.py:1123
 #, python-brace-format
 msgid "No version was found for app '{0}'."
 msgstr "No se encontró ninguna versión para la aplicación '{0}'."
 
-#: ask_alyf/ask_alyf/api.py:978
+#: ask_alyf/ask_alyf/api.py:1073
 #, python-brace-format
 msgid "Not set: {0}"
 msgstr "No aplicado: {0}"
@@ -1067,54 +1195,54 @@ msgstr "Un punto de control de LangGraph. Lo escribe FrappeCheckpointSaver, no l
 msgid "One pending write of a LangGraph checkpoint. Written by FrappeCheckpointSaver, not by users."
 msgstr "Una escritura pendiente de un punto de control de LangGraph. La escribe FrappeCheckpointSaver, no los usuarios."
 
-#: ask_alyf/ask_alyf/tools.py:1081
+#: ask_alyf/ask_alyf/tools.py:1089
 msgid "Only Administrator and System Manager can run SQL queries."
 msgstr "Solo el Administrador y el Gestor del sistema pueden ejecutar consultas SQL."
 
-#: ask_alyf/ask_alyf/tools.py:1130
+#: ask_alyf/ask_alyf/tools.py:1138
 msgid "Only GitHub repositories are supported for release lookup."
 msgstr "Solo se admiten repositorios de GitHub para la búsqueda de versiones."
 
-#: ask_alyf/ask_alyf/tools.py:1084
+#: ask_alyf/ask_alyf/tools.py:1092
 msgid "Only a single read-only SQL statement is allowed."
 msgstr "Solo se permite una única instrucción SQL de solo lectura."
 
-#: ask_alyf/ask_alyf/api.py:742
+#: ask_alyf/ask_alyf/api.py:836
 msgid "Only backend actions can be confirmed by this endpoint."
 msgstr "Solo las acciones del backend pueden confirmarse a través de este punto de conexión."
 
-#: ask_alyf/ask_alyf/tools.py:1087
+#: ask_alyf/ask_alyf/tools.py:1095
 msgid "Only read-only SQL statements are allowed."
 msgstr "Solo se permiten instrucciones SQL de solo lectura."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:995
+#: ask_alyf/public/js/ask_alyf.bundle.js:1024
 msgid "Open Ask ALYF"
 msgstr "Abrir Ask ALYF"
 
-#: ask_alyf/ask_alyf/toolset.py:1181
+#: ask_alyf/ask_alyf/toolset.py:1318
 msgid "Open document action needs correction."
 msgstr "La acción de abrir documento necesita corrección."
 
-#: ask_alyf/ask_alyf/toolset.py:1158
+#: ask_alyf/ask_alyf/toolset.py:1295
 #, python-brace-format
 msgid "Open new {0}"
 msgstr "Abrir nuevo {0}"
 
-#: ask_alyf/ask_alyf/toolset.py:1179
+#: ask_alyf/ask_alyf/toolset.py:1316
 #, python-brace-format
 msgid "Open unsaved {0}"
 msgstr "Abrir {0} sin guardar"
 
-#: ask_alyf/ask_alyf/agent.py:166
+#: ask_alyf/ask_alyf/agent.py:172
 #, python-brace-format
 msgid "Opening a new {0}"
 msgstr "Abriendo un nuevo {0}"
 
-#: ask_alyf/ask_alyf/agent.py:164
+#: ask_alyf/ask_alyf/agent.py:170
 msgid "Opening a page"
 msgstr "Abriendo una página"
 
-#: ask_alyf/ask_alyf/agent.py:168
+#: ask_alyf/ask_alyf/agent.py:174
 #, python-brace-format
 msgid "Opening an unsaved {0}"
 msgstr "Abriendo un {0} sin guardar"
@@ -1132,12 +1260,12 @@ msgstr ""
 msgid "Parent Checkpoint ID"
 msgstr "ID del punto de control principal"
 
-#: ask_alyf/ask_alyf/tools.py:624
+#: ask_alyf/ask_alyf/tools.py:632
 #, python-brace-format
 msgid "Path '{0}' must point to a file inside an installed app."
 msgstr "La ruta '{0}' debe apuntar a un archivo dentro de una aplicación instalada."
 
-#: ask_alyf/ask_alyf/tools.py:262
+#: ask_alyf/ask_alyf/tools.py:270
 #, python-brace-format
 msgid "Path '{0}' was not found in app '{1}'."
 msgstr "No se encontró la ruta '{0}' en la aplicación '{1}'."
@@ -1147,7 +1275,7 @@ msgstr "No se encontró la ruta '{0}' en la aplicación '{1}'."
 msgid "Path is not a file: {0}"
 msgstr "La ruta no es un archivo: {0}"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:93 ask_alyf/ask_alyf/tools.py:211
+#: ask_alyf/ask_alyf/deep_agent_backend.py:93 ask_alyf/ask_alyf/tools.py:219
 msgid "Path must start with an installed app name."
 msgstr "La ruta debe comenzar con el nombre de una aplicación instalada."
 
@@ -1157,7 +1285,7 @@ msgstr "La ruta debe comenzar con el nombre de una aplicación instalada."
 msgid "Pending Operation JSON"
 msgstr "JSON de operación pendiente"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2409
+#: ask_alyf/public/js/ask_alyf.bundle.js:2566
 msgid "Pending operation"
 msgstr "Operación pendiente"
 
@@ -1169,99 +1297,103 @@ msgstr "Planificando los siguientes pasos"
 msgid "Please configure an API key first and save the settings, then we can fetch available models."
 msgstr "Configure primero una clave de API y guarde la configuración, luego podremos obtener los modelos disponibles."
 
-#: ask_alyf/ask_alyf/toolset.py:1272
+#: ask_alyf/ask_alyf/toolset.py:1162
+msgid "Prepared MCP call proposal."
+msgstr "Propuesta de llamada MCP preparada."
+
+#: ask_alyf/ask_alyf/toolset.py:1409
 msgid "Prepared add child row action."
 msgstr "Acción de agregar fila secundaria preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:1002
+#: ask_alyf/ask_alyf/toolset.py:1004
 msgid "Prepared amend proposal."
 msgstr "Propuesta de enmendar preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:1088
+#: ask_alyf/ask_alyf/toolset.py:1090
 msgid "Prepared attach file proposal."
 msgstr "Propuesta de adjuntar archivo preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:877
+#: ask_alyf/ask_alyf/toolset.py:879
 msgid "Prepared batch create proposal."
 msgstr "Propuesta de creación por lotes preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:981
+#: ask_alyf/ask_alyf/toolset.py:983
 msgid "Prepared cancel proposal."
 msgstr "Propuesta de cancelar preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:1308
+#: ask_alyf/ask_alyf/toolset.py:1445
 msgid "Prepared chart display."
 msgstr "Visualización de gráfico preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:853
+#: ask_alyf/ask_alyf/toolset.py:855
 msgid "Prepared create proposal."
 msgstr "Propuesta de crear preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:1023
+#: ask_alyf/ask_alyf/toolset.py:1025
 msgid "Prepared delete proposal."
 msgstr "Propuesta de eliminar preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:1115
+#: ask_alyf/ask_alyf/toolset.py:1117
 msgid "Prepared method call proposal."
 msgstr "Propuesta de llamada de método preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:1161
+#: ask_alyf/ask_alyf/toolset.py:1298
 msgid "Prepared new document action."
 msgstr "Acción de nuevo documento preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:1053
+#: ask_alyf/ask_alyf/toolset.py:1055
 msgid "Prepared rename proposal."
 msgstr "Propuesta de renombrar preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:1136
+#: ask_alyf/ask_alyf/toolset.py:1273
 msgid "Prepared route action."
 msgstr "Acción de ruta preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:1202
+#: ask_alyf/ask_alyf/toolset.py:1339
 msgid "Prepared scroll action."
 msgstr "Acción de desplazamiento preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:1237
+#: ask_alyf/ask_alyf/toolset.py:1374
 msgid "Prepared set field action."
 msgstr "Acción de establecer campo preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:937
+#: ask_alyf/ask_alyf/toolset.py:939
 msgid "Prepared set value proposal."
 msgstr "Propuesta de establecer valor preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:827
+#: ask_alyf/ask_alyf/toolset.py:829
 msgid "Prepared skill proposal."
 msgstr "Propuesta de habilidad preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:960
+#: ask_alyf/ask_alyf/toolset.py:962
 msgid "Prepared submit proposal."
 msgstr "Propuesta de validar preparada."
 
-#: ask_alyf/ask_alyf/toolset.py:1182
+#: ask_alyf/ask_alyf/toolset.py:1319
 msgid "Prepared unsaved document."
 msgstr "Documento sin guardar preparado."
 
-#: ask_alyf/ask_alyf/toolset.py:906
+#: ask_alyf/ask_alyf/toolset.py:908
 msgid "Prepared update proposal."
 msgstr "Propuesta de actualización preparada."
 
-#: ask_alyf/ask_alyf/agent.py:172
+#: ask_alyf/ask_alyf/agent.py:178
 msgid "Preparing a chart"
 msgstr "Preparando un gráfico"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1748
+#: ask_alyf/public/js/ask_alyf.bundle.js:1806
 msgid "Projects"
 msgstr "Proyectos"
 
-#: ask_alyf/ask_alyf/tools.py:1705
+#: ask_alyf/ask_alyf/tools.py:1904
 msgid "Provide at least one chart in frappe_charts."
 msgstr "Proporcione al menos un gráfico en frappe_charts."
 
-#: ask_alyf/ask_alyf/tools.py:568
+#: ask_alyf/ask_alyf/tools.py:576
 msgid "Provide at least one label to translate."
 msgstr "Proporcione al menos una etiqueta para traducir."
 
-#: ask_alyf/ask_alyf/tools.py:587 ask_alyf/ask_alyf/tools.py:726
+#: ask_alyf/ask_alyf/tools.py:595 ask_alyf/ask_alyf/tools.py:734
 msgid "Query is required."
 msgstr "La consulta es obligatoria."
 
@@ -1282,12 +1414,12 @@ msgstr "Leyendo el documento adjunto"
 msgid "Reading {0} list"
 msgstr "Leyendo la lista de {0}"
 
-#: ask_alyf/ask_alyf/agent.py:213
+#: ask_alyf/ask_alyf/agent.py:219
 #, python-brace-format
 msgid "Reading {0}, lines {1}-{2}"
 msgstr "Leyendo {0}, líneas {1}-{2}"
 
-#: ask_alyf/ask_alyf/api.py:872 ask_alyf/ask_alyf/api.py:984
+#: ask_alyf/ask_alyf/api.py:967 ask_alyf/ask_alyf/api.py:1079
 #, python-brace-format
 msgid "Reason: {0}"
 msgstr "Motivo: {0}"
@@ -1297,28 +1429,28 @@ msgstr "Motivo: {0}"
 msgid "Reasoning Effort"
 msgstr "Esfuerzo de razonamiento"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2502
+#: ask_alyf/public/js/ask_alyf.bundle.js:2659
 #, python-brace-format
 msgid "Records to create ({0})"
 msgstr "Registros para crear ({0})"
 
-#: ask_alyf/ask_alyf/tools.py:829
+#: ask_alyf/ask_alyf/tools.py:837
 msgid "Reference doctype is required."
 msgstr "La Referencia a 'DocType' es obligatoria."
 
-#: ask_alyf/ask_alyf/tools.py:833
+#: ask_alyf/ask_alyf/tools.py:841
 msgid "Reference name is required."
 msgstr "El Nombre de Referencia es obligatorio."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:954
+#: ask_alyf/public/js/ask_alyf.bundle.js:983
 msgid "Reject all"
 msgstr "Rechazar todo"
 
-#: ask_alyf/ask_alyf/toolset.py:1052
+#: ask_alyf/ask_alyf/toolset.py:1054
 msgid "Rename proposal needs correction."
 msgstr "La propuesta de renombrado necesita corrección."
 
-#: ask_alyf/ask_alyf/toolset.py:1050
+#: ask_alyf/ask_alyf/toolset.py:1052
 #, python-brace-format
 msgid "Rename {0} {1} to {2}"
 msgstr "Renombrar {0} {1} a {2}"
@@ -1328,7 +1460,7 @@ msgstr "Renombrar {0} {1} a {2}"
 msgid "Renaming {0}"
 msgstr "Renombrando {0}"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:999
+#: ask_alyf/public/js/ask_alyf.bundle.js:1028
 msgid "Resize chat window"
 msgstr "Cambiar el tamaño de la ventana de chat"
 
@@ -1336,11 +1468,11 @@ msgstr "Cambiar el tamaño de la ventana de chat"
 msgid "Reverted."
 msgstr "Revertido."
 
-#: ask_alyf/ask_alyf/toolset.py:1135
+#: ask_alyf/ask_alyf/toolset.py:1272
 msgid "Route action needs correction."
 msgstr "La acción de ruta necesita corrección."
 
-#: ask_alyf/ask_alyf/tools.py:1737
+#: ask_alyf/ask_alyf/tools.py:1936
 #, python-brace-format
 msgid "Route part #{0} must be a non-empty string."
 msgstr "La parte de ruta #{0} debe ser una cadena no vacía."
@@ -1349,7 +1481,7 @@ msgstr "La parte de ruta #{0} debe ser una cadena no vacía."
 msgid "Running a database query"
 msgstr "Ejecutando una consulta de base de datos"
 
-#: ask_alyf/ask_alyf/agent.py:176
+#: ask_alyf/ask_alyf/agent.py:182
 msgid "Running a report"
 msgstr "Ejecutando un informe"
 
@@ -1363,25 +1495,25 @@ msgstr "Igual que Chat"
 msgid "Saving instructions"
 msgstr "Guardando las instrucciones"
 
-#: ask_alyf/ask_alyf/toolset.py:1201
+#: ask_alyf/ask_alyf/toolset.py:1338
 msgid "Scroll action needs correction."
 msgstr "La acción de desplazamiento necesita corrección."
 
-#: ask_alyf/ask_alyf/toolset.py:1199
+#: ask_alyf/ask_alyf/toolset.py:1336
 #, python-brace-format
 msgid "Scroll to field {0}"
 msgstr "Desplazarse al campo {0}"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2628
+#: ask_alyf/public/js/ask_alyf.bundle.js:2785
 msgid "Scrolling to fields is not available on this form."
 msgstr "El desplazamiento a campos no está disponible en este formulario."
 
-#: ask_alyf/ask_alyf/agent.py:203
+#: ask_alyf/ask_alyf/agent.py:209
 #, python-brace-format
 msgid "Searching for \"{0}\""
 msgstr "Buscando \"{0}\""
 
-#: ask_alyf/ask_alyf/agent.py:201
+#: ask_alyf/ask_alyf/agent.py:207
 #, python-brace-format
 msgid "Searching for \"{0}\" in {1}"
 msgstr "Buscando \"{0}\" en {1}"
@@ -1394,68 +1526,82 @@ msgstr "Buscando en la documentación"
 msgid "Searching the source code"
 msgstr "Buscando en el código fuente"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1694
+#: ask_alyf/public/js/ask_alyf.bundle.js:1752
 msgid "Selling"
 msgstr "Ventas"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2264
+#: ask_alyf/public/js/ask_alyf.bundle.js:2421
 msgid "Sending..."
 msgstr "Enviando..."
 
-#: ask_alyf/ask_alyf/toolset.py:1236
+#: ask_alyf/ask_alyf/toolset.py:1373
 msgid "Set field action needs correction."
 msgstr "La acción de establecer campo necesita corrección."
 
-#: ask_alyf/ask_alyf/toolset.py:1234
+#: ask_alyf/ask_alyf/toolset.py:1371
 #, python-brace-format
 msgid "Set field {0} on current form"
 msgstr "Establecer el campo {0} en el formulario actual"
 
-#: ask_alyf/ask_alyf/toolset.py:936
+#: ask_alyf/ask_alyf/toolset.py:938
 msgid "Set value proposal needs correction."
 msgstr "La propuesta de establecer valor necesita corrección."
 
-#: ask_alyf/ask_alyf/toolset.py:934
+#: ask_alyf/ask_alyf/toolset.py:936
 #, python-brace-format
 msgid "Set {0} on {1} {2}"
 msgstr "Establecer {0} en {1} {2}"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:440
+#. Option for the 'Authentication' (Select) field in DocType 'Ask ALYF MCP
+#. Server'
+#. Label of the shared_token (Password) field in DocType 'Ask ALYF MCP Server'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_server/ask_alyf_mcp_server.json:70
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_server/ask_alyf_mcp_server.json:85
+msgid "Shared Token"
+msgstr "Token compartido"
+
+#: ask_alyf/public/js/ask_alyf.bundle.js:441
 msgid "Show all"
 msgstr "Mostrar todo"
 
-#: ask_alyf/ask_alyf/toolset.py:1302
+#: ask_alyf/ask_alyf/toolset.py:1439
 msgid "Show chart"
 msgstr "Mostrar gráfico"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1723
+#: ask_alyf/public/js/ask_alyf.bundle.js:1781
 msgid "Show employee headcount by department as a chart"
 msgstr "Mostrar el número de empleados por departamento como un gráfico"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1742
+#: ask_alyf/public/js/ask_alyf.bundle.js:1800
 msgid "Show me open Work Orders and their status"
 msgstr "Muéstrame las Órdenes de Trabajo abiertas y su estado"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1768
+#: ask_alyf/public/js/ask_alyf.bundle.js:1826
 msgid "Show me the top 10 DocTypes by record count"
 msgstr "Muéstrame los 10 principales DocTypes por cantidad de registros"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1715
+#: ask_alyf/public/js/ask_alyf.bundle.js:1773
 msgid "Show me unpaid Sales Invoices older than 30 days"
 msgstr "Muéstrame las facturas de venta impagadas con más de 30 días de antigüedad"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1760
+#: ask_alyf/public/js/ask_alyf.bundle.js:1818
 msgid "Show me unresolved issues from this week"
 msgstr "Mostrar las incidencias sin resolver de esta semana"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1750
+#: ask_alyf/public/js/ask_alyf.bundle.js:1808
 msgid "Show project progress as a chart"
 msgstr "Mostrar el progreso del proyecto como un gráfico"
 
-#: ask_alyf/ask_alyf/toolset.py:1302
+#: ask_alyf/ask_alyf/toolset.py:1439
 #, python-brace-format
 msgid "Show {0} charts"
 msgstr "Mostrar {0} gráficos"
+
+#. Description of the 'Instructions' (Small Text) field in DocType 'Ask ALYF
+#. MCP Server'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_server/ask_alyf_mcp_server.json:98
+msgid "Shown to users in their MCP settings."
+msgstr "Se muestra a los usuarios en su configuración MCP."
 
 #: ask_alyf/ask_alyf/skill_utils.py:43
 #, python-brace-format
@@ -1467,7 +1613,7 @@ msgstr "La habilidad '{0}' no está disponible para el usuario actual."
 msgid "Skill '{0}' was not found."
 msgstr "No se encontró la habilidad '{0}'."
 
-#: ask_alyf/ask_alyf/toolset.py:818
+#: ask_alyf/ask_alyf/toolset.py:820
 msgid "Skill description is required."
 msgstr "La descripción de la habilidad es obligatoria."
 
@@ -1475,29 +1621,29 @@ msgstr "La descripción de la habilidad es obligatoria."
 msgid "Skill name is required."
 msgstr "El nombre de la habilidad es obligatorio."
 
-#: ask_alyf/ask_alyf/toolset.py:826
+#: ask_alyf/ask_alyf/toolset.py:828
 msgid "Skill proposal needs correction."
 msgstr "La propuesta de habilidad necesita corrección."
 
-#: ask_alyf/ask_alyf/toolset.py:816
+#: ask_alyf/ask_alyf/toolset.py:818
 msgid "Skill title is required."
 msgstr "El título de la habilidad es obligatorio."
 
-#: ask_alyf/ask_alyf/tools.py:1473
+#: ask_alyf/ask_alyf/tools.py:1672
 msgid "Some rows failed."
 msgstr "Algunas filas fallaron."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:809
+#: ask_alyf/public/js/ask_alyf.bundle.js:810
 #, python-brace-format
 msgid "Sort by {0}"
 msgstr "Ordenar por {0}"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:804
+#: ask_alyf/public/js/ask_alyf.bundle.js:805
 #, python-brace-format
 msgid "Sorted ascending by {0}"
 msgstr "Ordenado ascendente por {0}"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:807
+#: ask_alyf/public/js/ask_alyf.bundle.js:808
 #, python-brace-format
 msgid "Sorted descending by {0}"
 msgstr "Ordenado descendente por {0}"
@@ -1510,7 +1656,7 @@ msgstr "El código fuente es de solo lectura"
 msgid "Source file path is required"
 msgstr "La ruta del archivo de origen es obligatoria"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1006
+#: ask_alyf/public/js/ask_alyf.bundle.js:1035
 msgid "Start a new conversation"
 msgstr "Iniciar una nueva conversación"
 
@@ -1520,7 +1666,7 @@ msgstr "Iniciar una nueva conversación"
 msgid "Start typing to choose a model. Available models are loaded from the configured provider."
 msgstr "Comience a escribir para elegir un modelo. Los modelos disponibles se cargan desde el proveedor configurado."
 
-#: ask_alyf/ask_alyf/api.py:915
+#: ask_alyf/ask_alyf/api.py:1010
 msgid "Status must be one of success, failed, or rejected."
 msgstr "El estado debe ser uno de los siguientes: success, failed o rejected."
 
@@ -1528,27 +1674,27 @@ msgstr "El estado debe ser uno de los siguientes: success, failed o rejected."
 msgid "Still generating..."
 msgstr "Generando aún..."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1730
+#: ask_alyf/public/js/ask_alyf.bundle.js:1788
 msgid "Stock"
 msgstr "Inventario"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2031
+#: ask_alyf/public/js/ask_alyf.bundle.js:2188
 msgid "Stop this run"
 msgstr "Detener esta ejecución"
 
-#: ask_alyf/ask_alyf/api.py:632
+#: ask_alyf/ask_alyf/api.py:724
 msgid "Stopped. Send a message to pick up from here."
 msgstr "Detenido. Envíe un mensaje para continuar desde aquí."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2052
+#: ask_alyf/public/js/ask_alyf.bundle.js:2209
 msgid "Stopping..."
 msgstr "Deteniendo..."
 
-#: ask_alyf/ask_alyf/toolset.py:959
+#: ask_alyf/ask_alyf/toolset.py:961
 msgid "Submit proposal needs correction."
 msgstr "La propuesta de validación necesita corrección."
 
-#: ask_alyf/ask_alyf/toolset.py:957
+#: ask_alyf/ask_alyf/toolset.py:959
 #, python-brace-format
 msgid "Submit {0} {1}"
 msgstr "Validar {0} {1}"
@@ -1564,46 +1710,56 @@ msgstr "Número de teléfono de soporte"
 msgid "System Prompt"
 msgstr "Instrucción del sistema"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:772
+#: ask_alyf/public/js/ask_alyf.bundle.js:773
 msgid "Table pagination"
 msgstr "Paginación de tabla"
-
-#. Label of the task_id (Data) field in DocType 'Ask ALYF Checkpoint Write'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json:44
-msgid "Task ID"
-msgstr "ID de tarea"
 
 #. Label of the task_path (Data) field in DocType 'Ask ALYF Checkpoint Write'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json:61
 msgid "Task Path"
 msgstr "Ruta de la tarea"
 
-#: ask_alyf/ask_alyf/toolset.py:307
+#. Description of the 'Description' (Small Text) field in DocType 'Ask ALYF MCP
+#. Server'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_server/ask_alyf_mcp_server.json:33
+msgid "Tells the assistant what this server is for."
+msgstr "Indica al asistente para qué sirve este servidor."
+
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_settings/ask_alyf_mcp_settings.js:16
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_settings/ask_alyf_mcp_settings.js:29
+msgid "Test connections"
+msgstr "Probar conexiones"
+
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_settings/ask_alyf_mcp_settings.js:20
+msgid "Testing connections..."
+msgstr "Probando conexiones..."
+
+#: ask_alyf/ask_alyf/toolset.py:309
 msgid "That confirmation did not match this operation. Propose it again on its own."
 msgstr "Esa confirmación no coincidió con esta operación. Propóngala de nuevo por separado."
 
-#: ask_alyf/ask_alyf/tools.py:1153
+#: ask_alyf/ask_alyf/tools.py:1161
 msgid "The Compendium app is not installed."
 msgstr "La aplicación Compendium no está instalada."
 
-#: ask_alyf/ask_alyf/toolset.py:325
+#: ask_alyf/ask_alyf/toolset.py:327
 msgid "The action could not be completed."
 msgstr "No se pudo completar la acción."
 
-#: ask_alyf/ask_alyf/api.py:535 ask_alyf/ask_alyf/api.py:565
+#: ask_alyf/ask_alyf/api.py:627 ask_alyf/ask_alyf/api.py:657
 msgid "The background job does not match this message."
 msgstr "El trabajo en segundo plano no corresponde a este mensaje."
 
-#: ask_alyf/ask_alyf/api.py:533 ask_alyf/ask_alyf/api.py:561
-#: ask_alyf/ask_alyf/api.py:587
+#: ask_alyf/ask_alyf/api.py:625 ask_alyf/ask_alyf/api.py:653
+#: ask_alyf/ask_alyf/api.py:679
 msgid "The message could not be found in this conversation."
 msgstr "No se encontró el mensaje en esta conversación."
 
-#: ask_alyf/ask_alyf/agent.py:745
+#: ask_alyf/ask_alyf/agent.py:765
 msgid "The operation was completed, but the follow-up response could not be generated."
 msgstr "La operación se completó, pero no se pudo generar la respuesta de seguimiento."
 
-#: ask_alyf/ask_alyf/api.py:909
+#: ask_alyf/ask_alyf/api.py:1004
 msgid "The pending operation is not a frontend action."
 msgstr "La operación pendiente no es una acción de frontend."
 
@@ -1612,7 +1768,7 @@ msgstr "La operación pendiente no es una acción de frontend."
 msgid "The selected Chat Model ({0}) does not support Reasoning Effort ({1})."
 msgstr "El Modelo de chat seleccionado ({0}) no admite el Esfuerzo de razonamiento ({1})."
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:257
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:256
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support Reasoning Effort ({1}). Supported values: {2}."
 msgstr "El Modelo de chat seleccionado ({0}) no admite el Esfuerzo de razonamiento ({1}). Valores compatibles: {2}."
@@ -1622,7 +1778,7 @@ msgstr "El Modelo de chat seleccionado ({0}) no admite el Esfuerzo de razonamien
 msgid "The selected Chat Model ({0}) does not support function calling."
 msgstr "El Modelo de chat seleccionado ({0}) no admite llamadas a funciones."
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:122
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:121
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support vision. Choose a vision-capable chat model or configure a separate vision model."
 msgstr "El Modelo de chat seleccionado ({0}) no admite visión. Elija un modelo de chat con capacidad de visión o configure un modelo de visión aparte."
@@ -1632,19 +1788,19 @@ msgstr "El Modelo de chat seleccionado ({0}) no admite visión. Elija un modelo 
 msgid "The selected Vision Model ({0}) does not support vision."
 msgstr "El modelo de visión seleccionado ({0}) no admite visión."
 
-#: ask_alyf/ask_alyf/toolset.py:315
+#: ask_alyf/ask_alyf/toolset.py:317
 msgid "The user rejected this operation."
 msgstr "El usuario rechazó esta operación."
 
-#: ask_alyf/ask_alyf/api.py:903
+#: ask_alyf/ask_alyf/api.py:998
 msgid "There is no pending frontend action to resolve."
 msgstr "No hay ninguna acción de frontend pendiente que resolver."
 
-#: ask_alyf/ask_alyf/api.py:734
+#: ask_alyf/ask_alyf/api.py:828
 msgid "There is no pending operation to confirm."
 msgstr "No hay ninguna operación pendiente que confirmar."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1148
+#: ask_alyf/public/js/ask_alyf.bundle.js:1195
 msgid "Thinking..."
 msgstr "Pensando..."
 
@@ -1659,15 +1815,20 @@ msgstr "Esto está tardando un momento..."
 msgid "Thread ID"
 msgstr "ID de hilo"
 
-#: ask_alyf/ask_alyf/tools.py:1581
+#. Label of the connected (Check) field in DocType 'Ask ALYF MCP Credential'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_credential/ask_alyf_mcp_credential.json:55
+msgid "Token Stored"
+msgstr "Token guardado"
+
+#: ask_alyf/ask_alyf/tools.py:1780
 msgid "Too many chart datasets."
 msgstr "Demasiados conjuntos de datos del gráfico."
 
-#: ask_alyf/ask_alyf/tools.py:1562
+#: ask_alyf/ask_alyf/tools.py:1761
 msgid "Too many chart labels."
 msgstr "Demasiadas etiquetas de gráfico."
 
-#: ask_alyf/ask_alyf/tools.py:1708
+#: ask_alyf/ask_alyf/tools.py:1907
 msgid "Too many charts in one request."
 msgstr "Demasiados gráficos en una sola solicitud."
 
@@ -1680,26 +1841,26 @@ msgstr "Trazas"
 msgid "Translating labels"
 msgstr "Traduciendo etiquetas"
 
-#: ask_alyf/ask_alyf/tools.py:1311
+#: ask_alyf/ask_alyf/tools.py:1505
 msgid "Unknown error."
 msgstr "Error desconocido."
 
-#: ask_alyf/ask_alyf/tools.py:1412
+#: ask_alyf/ask_alyf/tools.py:1611
 #, python-brace-format
 msgid "Unsupported action '{0}'."
 msgstr "Acción no soportada '{0}'."
 
-#: ask_alyf/ask_alyf/tools.py:988
+#: ask_alyf/ask_alyf/tools.py:996
 #, python-brace-format
 msgid "Unsupported file type '{0}'. Supported types: PDF, PNG, JPG, GIF, WebP."
 msgstr "Tipo de archivo no soportado '{0}'. Tipos compatibles: PDF, PNG, JPG, GIF, WebP."
 
-#: ask_alyf/ask_alyf/tools.py:1723 ask_alyf/ask_alyf/tools.py:1797
+#: ask_alyf/ask_alyf/tools.py:1922 ask_alyf/ask_alyf/tools.py:1996
 #, python-brace-format
 msgid "Unsupported frontend action '{0}'."
 msgstr "Acción de frontend no soportada '{0}'."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2657
+#: ask_alyf/public/js/ask_alyf.bundle.js:2814
 #, python-brace-format
 msgid "Unsupported frontend action: {0}"
 msgstr "Acción de frontend no soportada: {0}"
@@ -1709,16 +1870,16 @@ msgstr "Acción de frontend no soportada: {0}"
 msgid "Unsupported model configuration: {0}"
 msgstr "Configuración de modelo no soportada: {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1253 ask_alyf/ask_alyf/tools.py:1273
+#: ask_alyf/ask_alyf/tools.py:1261 ask_alyf/ask_alyf/tools.py:1281
 #, python-brace-format
 msgid "Unsupported operation kind '{0}'."
 msgstr "Tipo de operación no soportado '{0}'."
 
-#: ask_alyf/ask_alyf/tools.py:1622
+#: ask_alyf/ask_alyf/tools.py:1821
 msgid "Unsupported or missing chart type."
 msgstr "Tipo de gráfico no soportado o faltante."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1669
+#: ask_alyf/public/js/ask_alyf.bundle.js:1727
 msgid "Untitled conversation"
 msgstr "Conversación sin título"
 
@@ -1727,14 +1888,23 @@ msgstr "Conversación sin título"
 msgid "Update Ask ALYF Settings"
 msgstr "Actualizar configuración de Ask ALYF"
 
-#: ask_alyf/ask_alyf/toolset.py:905
+#: ask_alyf/ask_alyf/toolset.py:907
 msgid "Update proposal needs correction."
 msgstr "La propuesta de actualización necesita corrección."
 
-#: ask_alyf/ask_alyf/toolset.py:903
+#: ask_alyf/ask_alyf/toolset.py:905
 #, python-brace-format
 msgid "Update {0} {1}"
 msgstr "Actualizar {0} {1}"
+
+#. Option for the 'Auth Type' (Select) field in DocType 'Ask ALYF MCP
+#. Credential'
+#. Option for the 'Authentication' (Select) field in DocType 'Ask ALYF MCP
+#. Server'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_credential/ask_alyf_mcp_credential.json:39
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_server/ask_alyf_mcp_server.json:70
+msgid "User Token"
+msgstr "Token de usuario"
 
 #. Label of the value_data (Long Text) field in DocType 'Ask ALYF Checkpoint
 #. Write'
@@ -1775,85 +1945,97 @@ msgstr "Modelo de Vision"
 msgid "Vision Provider"
 msgstr "Proveedor de Vision"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1062
-#: ask_alyf/public/js/ask_alyf.bundle.js:1064
+#: ask_alyf/public/js/ask_alyf.bundle.js:1096
+#: ask_alyf/public/js/ask_alyf.bundle.js:1098
 msgid "Voice input"
 msgstr "Entrada de voz"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:3155
+#: ask_alyf/public/js/ask_alyf.bundle.js:3313
 #, python-brace-format
 msgid "Voice input language: {0}"
 msgstr "Idioma de entrada de voz: {0}"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2312
+#: ask_alyf/public/js/ask_alyf.bundle.js:2469
 msgid "Waiting for response..."
 msgstr "Esperando respuesta..."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1697
+#: ask_alyf/public/js/ask_alyf.bundle.js:1755
 msgid "What Sales Orders are pending delivery?"
 msgstr "¿Qué Órdenes de Venta están pendientes de entrega?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1769
+#: ask_alyf/public/js/ask_alyf.bundle.js:1827
 msgid "What are the recent Error Logs?"
 msgstr "¿Cuáles son los Error Logs recientes?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1751
+#: ask_alyf/public/js/ask_alyf.bundle.js:1809
 msgid "What open tasks are assigned to me?"
 msgstr "¿Qué tareas abiertas están asignadas a mí?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1734
+#: ask_alyf/public/js/ask_alyf.bundle.js:1792
 msgid "What were the top 10 most moved items this month?"
 msgstr "¿Cuáles fueron los 10 artículos con más movimiento este mes?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1761
+#: ask_alyf/public/js/ask_alyf.bundle.js:1819
 msgid "What's the average resolution time for issues?"
 msgstr "¿Cuál es el tiempo promedio de resolución de Issues?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1716
+#: ask_alyf/public/js/ask_alyf.bundle.js:1774
 msgid "What's the total outstanding receivables?"
 msgstr "¿Cuál es el total de cuentas por cobrar pendientes?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1706
+#: ask_alyf/public/js/ask_alyf.bundle.js:1764
 msgid "Which Purchase Orders are overdue?"
 msgstr "¿Qué Órdenes de Compra están en atraso?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1724
+#: ask_alyf/public/js/ask_alyf.bundle.js:1782
 msgid "Which employees are on leave today?"
 msgstr "¿Qué empleados están de permiso hoy?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1733
+#: ask_alyf/public/js/ask_alyf.bundle.js:1791
 msgid "Which items are below their reorder level?"
 msgstr "¿Qué artículos están por debajo de su nivel de reorden?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1752
+#: ask_alyf/public/js/ask_alyf.bundle.js:1810
 msgid "Which project tasks are overdue?"
 msgstr "¿Qué tareas de proyecto están en atraso?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1770
+#: ask_alyf/public/js/ask_alyf.bundle.js:1828
 msgid "Which users logged in today?"
 msgstr "¿Qué usuarios iniciaron sesión hoy?"
 
 #: ask_alyf/ask_alyf/api.py:367 ask_alyf/ask_alyf/api.py:379
-#: ask_alyf/ask_alyf/api.py:396 ask_alyf/ask_alyf/api.py:426
-#: ask_alyf/ask_alyf/api.py:452 ask_alyf/ask_alyf/api.py:520
-#: ask_alyf/ask_alyf/api.py:544 ask_alyf/ask_alyf/api.py:724
-#: ask_alyf/ask_alyf/api.py:792 ask_alyf/ask_alyf/api.py:897
-#: ask_alyf/ask_alyf/api.py:1021 ask_alyf/ask_alyf/api.py:1059
+#: ask_alyf/ask_alyf/api.py:396 ask_alyf/ask_alyf/api.py:415
+#: ask_alyf/ask_alyf/api.py:423 ask_alyf/ask_alyf/api.py:437
+#: ask_alyf/ask_alyf/api.py:449 ask_alyf/ask_alyf/api.py:472
+#: ask_alyf/ask_alyf/api.py:480 ask_alyf/ask_alyf/api.py:488
+#: ask_alyf/ask_alyf/api.py:518 ask_alyf/ask_alyf/api.py:544
+#: ask_alyf/ask_alyf/api.py:612 ask_alyf/ask_alyf/api.py:636
+#: ask_alyf/ask_alyf/api.py:818 ask_alyf/ask_alyf/api.py:887
+#: ask_alyf/ask_alyf/api.py:992 ask_alyf/ask_alyf/api.py:1116
+#: ask_alyf/ask_alyf/api.py:1154
 msgid "You do not have access to Ask ALYF."
 msgstr "No tiene acceso a Ask ALYF."
 
-#: ask_alyf/ask_alyf/api.py:1028
+#: ask_alyf/ask_alyf/api.py:1123
 #, python-brace-format
 msgid "You do not have read permission on {0}."
 msgstr "No tiene permiso de lectura sobre {0}."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:3096
+#: ask_alyf/public/js/ask_alyf.bundle.js:3254
 msgid "Your browser does not support voice input."
 msgstr "Su navegador no admite la entrada de voz."
+
+#: ask_alyf/ask_alyf/agent.py:166
+msgid "a tool"
+msgstr "una herramienta"
 
 #: ask_alyf/ask_alyf/agent.py:161
 msgid "an action"
 msgstr "una acción"
+
+#: ask_alyf/ask_alyf/agent.py:163 ask_alyf/ask_alyf/agent.py:166
+msgid "an external server"
+msgstr "un servidor externo"
 
 #. Description of a DocType
 #: ask_alyf/ask_alyf/doctype/ask_alyf_skill/ask_alyf_skill.json:6
@@ -1864,7 +2046,7 @@ msgstr "sesión de depuración"
 msgid "doctype"
 msgstr "doctype"
 
-#: ask_alyf/ask_alyf/api.py:948
+#: ask_alyf/ask_alyf/api.py:1043
 msgid "frontend action"
 msgstr "acción del frontend"
 
@@ -1892,12 +2074,12 @@ msgstr "Máximo"
 msgid "medium"
 msgstr "Medio"
 
-#: ask_alyf/ask_alyf/tools.py:1466
+#: ask_alyf/ask_alyf/tools.py:1665
 #, python-brace-format
 msgid "row {0}: {1}"
 msgstr "fila {0}: {1}"
 
-#: ask_alyf/ask_alyf/toolset.py:1133
+#: ask_alyf/ask_alyf/toolset.py:1270
 msgid "target route"
 msgstr "ruta de destino"
 
@@ -1907,13 +2089,31 @@ msgstr "ruta de destino"
 msgid "xhigh"
 msgstr "Muy alto"
 
-#: ask_alyf/ask_alyf/tools.py:1040
+#: ask_alyf/ask_alyf/tools.py:1048
 #, python-brace-format
 msgid "{0} '{1}' was not found."
 msgstr "No se encontró {0} '{1}'."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:356
+#: ask_alyf/ask_alyf/toolset.py:1240 ask_alyf/ask_alyf/toolset.py:1246
+msgid "{0} asks for approval."
+msgstr "{0} solicita aprobación."
+
+#: ask_alyf/public/js/ask_alyf.bundle.js:357
 #, python-brace-format
 msgid "{0} steps"
 msgstr "{0} pasos"
+
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_settings/ask_alyf_mcp_settings.js:27
+msgid "{0}: failed, {1}"
+msgstr "{0}: error, {1}"
+
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_settings/ask_alyf_mcp_settings.js:26
+msgid "{0}: works, {1} tools"
+msgstr "{0}: funciona, {1} herramientas"
+
+#. Description of the 'Auth Header Template' (Data) field in DocType 'Ask ALYF
+#. MCP Server'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_mcp_server/ask_alyf_mcp_server.json:75
+msgid "{token} is replaced by the token, {token_base64} by the Base64 encoded token."
+msgstr "{token} se sustituye por el token y {token_base64} por el token codificado en Base64."
 

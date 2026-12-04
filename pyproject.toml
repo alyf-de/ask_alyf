@@ -25,6 +25,7 @@ dependencies = [
     "langchain-google-genai>=4.2.7,<5.0.0",
     "langchain-mistralai>=1.1.6,<2.0.0",
     "litellm>=1.83.0",
+    "mcp>=2.2.0,<3",
     "pathspec>=1.0.0,<2",
     "pymupdf",
 ]

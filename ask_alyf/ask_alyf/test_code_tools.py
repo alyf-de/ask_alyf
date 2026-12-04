@@ -158,6 +158,7 @@ class UnitTestCodeTools(UnitTestCase):
 		runner.settings = FakeSettings(allow_code_search=allow_code_search)
 		runner.toolset = ask_alyfToolset(runtime, settings=runner.settings)
 		runner.checkpointer = FakeCheckpointer(stored_state=stored_state)
+		runner.mcp_servers = []
 		return runner
 
 	def test_build_chat_model_uses_responses_api_for_any_model(self):
