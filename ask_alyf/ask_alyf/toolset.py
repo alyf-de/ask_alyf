@@ -1232,7 +1232,8 @@ class ask_alyfToolset:
 				{"value": value, "label": label} for value, label in zip(values, labels, strict=False)
 			],
 		}
-		question = "\n\n".join(filter(None, [params.get("message"), field_schema.get("title")]))
+		question_parts = [params.get("message"), field_schema.get("title")]
+		question = "\n\n".join(part for part in question_parts if part)
 		proposal = {
 			"kind": tools.OPERATION_KIND_BACKEND,
 			"tool": "answer_mcp_input",
