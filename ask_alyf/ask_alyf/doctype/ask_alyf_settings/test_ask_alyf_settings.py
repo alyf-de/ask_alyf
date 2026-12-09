@@ -137,6 +137,12 @@ class UnitTestAskALYFSettings(FrappeTestCase):
 					)
 				)
 
+	def test_is_available_model_keeps_models_that_litellm_only_guesses(self):
+		"""LiteLLM returns a stub without capabilities for some unmapped model names."""
+		self.assertTrue(
+			ask_alyf_settings.is_available_model("z-ai/glm-5.3", ask_alyf_settings.ModelConfiguration.CHAT)
+		)
+
 	def test_is_available_model_requires_vision_capability_for_vision_configuration(self):
 		with patch.object(ask_alyf_settings, "supports_vision", return_value=False):
 			with patch.object(ask_alyf_settings, "is_litellm_mapped_model", return_value=True):
