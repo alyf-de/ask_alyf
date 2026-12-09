@@ -274,11 +274,12 @@ def is_text_generation_model(model_id: str) -> bool:
 
 def is_litellm_mapped_model(model_id: str) -> bool:
 	try:
-		get_model_info(model_id, custom_llm_provider=LITELLM_PROVIDER)
+		model_info = get_model_info(model_id, custom_llm_provider=LITELLM_PROVIDER)
 	except Exception:
 		return False
 
-	return True
+	# LiteLLM guesses a stub without mode or capabilities for some unmapped names.
+	return model_info["mode"] is not None
 
 
 def has_required_capability(model_id: str, configuration: ModelConfiguration) -> bool:
