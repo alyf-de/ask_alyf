@@ -1,0 +1,133 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "field:title",
+ "creation": "2026-12-04 14:51:09.565846",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "title",
+  "description",
+  "instructions",
+  "url",
+  "auth_type",
+  "auth_header_name",
+  "auth_header_template",
+  "shared_token",
+  "connected_app",
+  "access_tab",
+  "roles"
+ ],
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "Tells the assistant what this server is for.",
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Description"
+  },
+  {
+   "fieldname": "url",
+   "fieldtype": "Data",
+   "label": "URL",
+   "options": "URL",
+   "reqd": 1
+  },
+  {
+   "default": "Authorization",
+   "depends_on": "eval:doc.auth_type != 'None'",
+   "fieldname": "auth_header_name",
+   "fieldtype": "Data",
+   "label": "Auth Header Name",
+   "mandatory_depends_on": "eval:doc.auth_type != 'None'"
+  },
+  {
+   "fieldname": "access_tab",
+   "fieldtype": "Tab Break",
+   "label": "Access"
+  },
+  {
+   "fieldname": "roles",
+   "fieldtype": "Table",
+   "label": "Allowed Roles",
+   "options": "Has Role"
+  },
+  {
+   "default": "User Token",
+   "fieldname": "auth_type",
+   "fieldtype": "Select",
+   "label": "Authentication",
+   "options": "User Token\nOAuth\nShared Token\nNone"
+  },
+  {
+   "default": "Bearer {token}",
+   "depends_on": "eval:doc.auth_type != 'None'",
+   "description": "{token} is replaced by the token, {token_base64} by the Base64 encoded token.",
+   "fieldname": "auth_header_template",
+   "fieldtype": "Data",
+   "label": "Auth Header Template",
+   "mandatory_depends_on": "eval:doc.auth_type != 'None'"
+  },
+  {
+   "depends_on": "eval:doc.auth_type == 'Shared Token'",
+   "fieldname": "shared_token",
+   "fieldtype": "Password",
+   "label": "Shared Token",
+   "length": 500,
+   "mandatory_depends_on": "eval:doc.auth_type == 'Shared Token'"
+  },
+  {
+   "depends_on": "eval:doc.auth_type == 'OAuth'",
+   "fieldname": "connected_app",
+   "fieldtype": "Link",
+   "label": "Connected App",
+   "mandatory_depends_on": "eval:doc.auth_type == 'OAuth'",
+   "options": "Connected App"
+  },
+  {
+   "description": "Shown to users in their MCP settings.",
+   "fieldname": "instructions",
+   "fieldtype": "Small Text",
+   "label": "Instructions"
+  }
+ ],
+ "grid_page_length": 50,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-05 00:53:49.401442",
+ "modified_by": "Administrator",
+ "module": "Ask ALYF",
+ "name": "Ask ALYF MCP Server",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "title"
+}

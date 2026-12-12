@@ -86,6 +86,8 @@ Allowed Roles: `Employee`, `Expense Approver`, `Accounts User`, and any other ro
 
 Note how the description names DocTypes and fields directly. The assistant can look up metadata itself, but naming the fields removes guesswork and keeps the result predictable.
 
+## MCP Servers
+
 ## Access And Safety
 
 Access is granted through the **Ask ALYF User** role.
@@ -214,6 +216,8 @@ Agent mode includes the Ask mode tools plus tools that prepare confirmed actions
 - `rename_doc` renames a document
 - `attach_file` attaches a **File** to a document
 - `run_whitelisted_method` calls an accessible `@frappe.whitelist()` method
+- `list_mcp_tools` lists the tools of an MCP server the user turned on
+- `call_mcp_tool` proposes calling a tool on an MCP server
 - `write_skill` proposes a new **Ask ALYF Skill**, for users who may create one
 - `frm_set_value` sets a field on the active form in the browser
 - `frm_add_child` adds a child table row on the active form in the browser

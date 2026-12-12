@@ -1,21 +1,29 @@
 from __future__ import annotations
 
+import asyncio
 import base64
 import fnmatch
 import json
 import re
 import tomllib
+from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
 import frappe
+import httpx2
 from frappe import _, client
+from frappe.model.utils.user_settings import get_user_settings, update_user_settings
 from frappe.utils import get_bench_path
 from frappe.utils.data import cint
+from frappe.utils.password import get_decrypted_password
 from langchain_core.language_models import BaseChatModel
 from langchain_core.messages import HumanMessage
+from mcp import Client
+from mcp.client.streamable_http import streamable_http_client
+from mcp.types import ElicitResult
 
 from ask_alyf.ask_alyf.source_files import SourceTree
 
@@ -1273,6 +1281,192 @@ def execute_pending_operation(operation: dict[str, Any]) -> dict[str, Any]:
 	frappe.throw(_("Unsupported operation kind '{0}'.").format(kind))
 
 
+USER_AUTH_TYPES = ("User Token", "OAuth")
+
+
+def get_allowed_mcp_servers(user: str | None = None) -> list[dict[str, str]]:
+	return frappe.get_all(
+		"Ask ALYF MCP Server",
+		filters=[["Has Role", "role", "in", frappe.get_roles(user)]],
+		fields=["name", "description", "auth_type"],
+		distinct=True,
+	)
+
+
+def get_servers_with_user_token(user: str | None = None) -> set[str]:
+	user = user or frappe.session.user
+	token_servers = frappe.get_all(
+		"Ask ALYF MCP Credential",
+		filters={"parent": user, "token": ["is", "set"]},
+		pluck="server",
+	)
+	connected_apps = frappe.get_all(
+		"Token Cache",
+		filters={"user": user, "access_token": ["is", "set"]},
+		pluck="connected_app",
+	)
+	oauth_servers = frappe.get_all(
+		"Ask ALYF MCP Server",
+		filters={"auth_type": "OAuth", "connected_app": ["in", connected_apps]},
+		pluck="name",
+	)
+	return {*token_servers, *oauth_servers}
+
+
+def get_disabled_mcp_servers() -> set[str]:
+	user_settings = json.loads(get_user_settings("Ask ALYF MCP Server"))
+	return set(user_settings.get("disabled_servers", []))
+
+
+def set_mcp_server_enabled(server: str, enabled: bool) -> None:
+	disabled_servers = get_disabled_mcp_servers()
+	if enabled:
+		disabled_servers.discard(server)
+	else:
+		disabled_servers.add(server)
+	update_user_settings("Ask ALYF MCP Server", {"disabled_servers": sorted(disabled_servers)})
+
+
+def get_available_mcp_servers() -> list[dict[str, str]]:
+	disabled_servers = get_disabled_mcp_servers()
+	servers_with_token = get_servers_with_user_token()
+	return [
+		server
+		for server in get_allowed_mcp_servers()
+		if server.name not in disabled_servers
+		and (server.auth_type not in USER_AUTH_TYPES or server.name in servers_with_token)
+	]
+
+
+def get_accessible_mcp_server(server: str):
+	if not frappe.db.exists("Ask ALYF MCP Server", server):
+		frappe.throw(_("MCP server '{0}' was not found.").format(server))
+
+	server_doc = frappe.get_doc("Ask ALYF MCP Server", server)
+	allowed_roles = {row.role for row in server_doc.roles}
+	if not allowed_roles & set(frappe.get_roles()):
+		frappe.throw(_("MCP server '{0}' is not available for the current user.").format(server))
+
+	return server_doc
+
+
+def check_mcp_server_turned_on(server: str) -> None:
+	if server in get_disabled_mcp_servers():
+		frappe.throw(_("MCP server '{0}' is turned off in the chat.").format(server))
+
+
+def get_mcp_token(server_doc) -> str | None:
+	if server_doc.auth_type == "Shared Token":
+		return server_doc.get_password("shared_token", raise_exception=False)
+
+	if server_doc.auth_type == "OAuth":
+		return get_oauth_access_token(server_doc.connected_app)
+
+	credential = frappe.db.get_value(
+		"Ask ALYF MCP Credential", {"parent": frappe.session.user, "server": server_doc.name}
+	)
+	return credential and get_decrypted_password(
+		"Ask ALYF MCP Credential", credential, "token", raise_exception=False
+	)
+
+
+def get_oauth_access_token(connected_app_name: str) -> str | None:
+	connected_app = frappe.get_doc("Connected App", connected_app_name)
+	token_cache = connected_app.get_token_cache(frappe.session.user)
+	if token_cache and token_cache.expires_in:
+		token_cache = connected_app.get_active_token()
+	return token_cache and token_cache.get_password("access_token", raise_exception=False)
+
+
+def get_mcp_headers(server_doc) -> dict[str, str]:
+	if server_doc.auth_type == "None":
+		return {}
+
+	token = get_mcp_token(server_doc)
+	if not token:
+		frappe.throw(_("No token is stored for MCP server '{0}'.").format(server_doc.name))
+
+	token_base64 = base64.b64encode(token.encode()).decode()
+	header_value = server_doc.auth_header_template.replace("{token_base64}", token_base64).replace(
+		"{token}", token
+	)
+	return {server_doc.auth_header_name: header_value}
+
+
+async def _decline_live_elicitation(context, params) -> ElicitResult:
+	return ElicitResult(action="decline")
+
+
+async def _raise_auth_error(response):
+	challenge = response.headers.get("www-authenticate", "")
+	if response.status_code in (401, 403) or (response.status_code >= 400 and challenge):
+		description = re.search(r'error_description="([^"]*)"', challenge)
+		reason = description.group(1) if description else response.reason_phrase
+		raise PermissionError(f"{response.status_code} {reason}")
+
+
+def _run_mcp(coroutine):
+	try:
+		return asyncio.run(coroutine)
+	except ExceptionGroup as group:
+		error = group
+		while isinstance(error, ExceptionGroup):
+			error = error.exceptions[0]
+		raise error from group
+
+
+@asynccontextmanager
+async def _mcp_client(url: str, headers: dict[str, str], timeout: float = 60):
+	async with httpx2.AsyncClient(
+		headers=headers, timeout=timeout, event_hooks={"response": [_raise_auth_error]}
+	) as http_client:
+		async with Client(
+			streamable_http_client(url, http_client=http_client),
+			elicitation_callback=_decline_live_elicitation,
+		) as mcp_client:
+			yield mcp_client
+
+
+def list_mcp_tools(server: str, timeout: float = 60) -> list[dict[str, Any]]:
+	server_doc = get_accessible_mcp_server(server)
+	headers = get_mcp_headers(server_doc)
+
+	async def fetch_tools():
+		async with _mcp_client(server_doc.url, headers, timeout) as mcp_client:
+			return await mcp_client.list_tools()
+
+	result = _run_mcp(fetch_tools())
+	return [
+		{"name": tool.name, "description": tool.description, "input_schema": tool.input_schema}
+		for tool in result.tools
+	]
+
+
+def call_mcp_tool(
+	server: str,
+	tool: str,
+	args: dict[str, Any],
+	input_responses: dict[str, Any] | None = None,
+	request_state: str | None = None,
+) -> dict[str, Any]:
+	server_doc = get_accessible_mcp_server(server)
+	headers = get_mcp_headers(server_doc)
+
+	async def call_tool():
+		async with _mcp_client(server_doc.url, headers) as mcp_client:
+			await mcp_client.list_tools()
+			return await mcp_client.session.call_tool(
+				tool,
+				args,
+				input_responses=input_responses,
+				request_state=request_state,
+				allow_input_required=True,
+			)
+
+	result = _run_mcp(call_tool())
+	return result.model_dump(mode="json", by_alias=True, exclude_none=True)
+
+
 def execute_action(action: dict[str, Any]) -> dict[str, Any]:
 	if not isinstance(action, dict):
 		frappe.throw(_("Invalid action payload."))
@@ -1409,6 +1603,11 @@ def execute_action(action: dict[str, Any]) -> dict[str, Any]:
 		frappe.is_whitelisted(method)
 		return frappe.call(method, **coerce_object_payload(action.get("args"), "args"))
 
+	if action_type == "call_mcp_tool":
+		return call_mcp_tool(
+			action["server"], action["mcp_tool"], coerce_object_payload(action.get("args"), "args")
+		)
+
 	frappe.throw(_("Unsupported action '{0}'.").format(action_type))
 
 
@@ -1514,7 +1713,7 @@ def validate_pending_action_payload(action_type: str, payload: dict[str, Any]) -
 		if not isinstance(file_id, str) or not file_id.strip():
 			return _("Action field 'file_id' is required.")
 
-	if action_type == "run_method":
+	if action_type in {"run_method", "call_mcp_tool"}:
 		args = payload.get("args")
 		if args is not None and not isinstance(args, dict):
 			return _("Action field 'args' must be an object.")

@@ -188,6 +188,7 @@ import { PrefilledDoc } from "./prefilled_doc";
 				loading: false,
 				conversation: null,
 				conversations: [],
+				mcpServers: [],
 				activeTab: "chat",
 				messages: [],
 				pendingOperations: [],
@@ -928,6 +929,34 @@ import { PrefilledDoc } from "./prefilled_doc";
 			for (const operation of confirmable) {
 				const card = document.createElement("div");
 				card.className = "ask_alyf-proposal";
+				const choices = operation.payload?.choices;
+				if (choices) {
+					card.innerHTML = `
+						<div class="ask_alyf-proposal-summary">${renderMarkdown(operation.summary)}</div>
+						<div class="ask_alyf-proposal-actions">
+							${choices
+								.map(
+									(choice) =>
+										`<button class="ask_alyf-choice btn btn-secondary btn-sm" type="button">${this.escapeHtml(
+											choice.label,
+										)}</button>`,
+								)
+								.join("")}
+							<button class="ask_alyf-reject btn btn-secondary btn-sm" type="button">${__("Reject")}</button>
+						</div>
+					`;
+					card.querySelectorAll(".ask_alyf-choice").forEach((buttonEl, index) => {
+						buttonEl.addEventListener("click", () =>
+							this.confirmPendingOperation(operation, choices[index].value),
+						);
+					});
+					card
+						.querySelector(".ask_alyf-reject")
+						.addEventListener("click", () => this.rejectPendingOperation(operation));
+					container.appendChild(card);
+					continue;
+				}
+
 				card.innerHTML = `
 					<div class="ask_alyf-proposal-summary">${this.getPendingOperationSummaryHtml(operation)}</div>
 					<div class="ask_alyf-proposal-actions">
@@ -1026,6 +1055,11 @@ import { PrefilledDoc } from "./prefilled_doc";
 									"History",
 								)}</button>
 							</li>
+							<li class="nav-item ask_alyf-mcp-tab-item ask_alyf-hidden">
+								<button class="nav-link ask_alyf-tab" type="button" role="tab" data-tab="mcp" aria-selected="false">${__(
+									"MCP",
+								)}</button>
+							</li>
 						</ul>
 					</div>
 					<div class="ask_alyf-config-warning ask_alyf-hidden"></div>
@@ -1073,6 +1107,12 @@ import { PrefilledDoc } from "./prefilled_doc";
 					<div class="ask_alyf-history-view ask_alyf-hidden">
 						<div class="ask_alyf-history-list"></div>
 					</div>
+					<div class="ask_alyf-mcp-view ask_alyf-hidden">
+						<div class="ask_alyf-mcp-hint">${__(
+							"Choose which MCP servers Ask ALYF may use in Agent mode.",
+						)} <a href="#" class="ask_alyf-mcp-settings-link">${__("Manage connections")}</a></div>
+						<div class="ask_alyf-mcp-list"></div>
+					</div>
 				</div>
 			`;
 
@@ -1092,6 +1132,9 @@ import { PrefilledDoc } from "./prefilled_doc";
 			this.chatViewEl = root.querySelector(".ask_alyf-chat-view");
 			this.historyViewEl = root.querySelector(".ask_alyf-history-view");
 			this.historyListEl = root.querySelector(".ask_alyf-history-list");
+			this.mcpTabItemEl = root.querySelector(".ask_alyf-mcp-tab-item");
+			this.mcpViewEl = root.querySelector(".ask_alyf-mcp-view");
+			this.mcpListEl = root.querySelector(".ask_alyf-mcp-list");
 			this.tabEls = Array.from(root.querySelectorAll(".ask_alyf-tab"));
 			this.modeDropdownEl = root.querySelector(".ask_alyf-mode-dropdown");
 			this.modeTriggerEl = root.querySelector(".ask_alyf-mode-trigger");
@@ -1116,6 +1159,10 @@ import { PrefilledDoc } from "./prefilled_doc";
 			root
 				.querySelector(".ask_alyf-new-chat")
 				.addEventListener("click", () => this.startNewConversation());
+			root.querySelector(".ask_alyf-mcp-settings-link").addEventListener("click", (event) => {
+				event.preventDefault();
+				this.openMcpSettings();
+			});
 			this.attachEl.addEventListener("click", () => this.openFileUploader());
 			this.micEl.addEventListener("click", () => this.startVoiceInput());
 			this.resizeHandleEl.addEventListener("pointerdown", (event) => this.startPanelResize(event));
@@ -1207,6 +1254,9 @@ import { PrefilledDoc } from "./prefilled_doc";
 			this.syncSupportPhoneAction(askAlyfBoot);
 			this.syncFileUploadButton();
 			await this.refreshConversationList();
+			if (askAlyfBoot.agent_mode_enabled) {
+				await this.refreshMcpServerList();
+			}
 
 			if (!askAlyfBoot.configured) {
 				this.warningEl.classList.remove("ask_alyf-hidden");
@@ -1418,15 +1468,23 @@ import { PrefilledDoc } from "./prefilled_doc";
 			if (selectedTab === "history") {
 				this.refreshConversationList();
 			}
+			if (selectedTab === "mcp") {
+				this.refreshMcpServerList().then(() => this.checkMcpServers());
+			}
 		}
 
 		setActiveTab(tabName) {
-			const nextTab = tabName === "history" ? "history" : "chat";
+			const views = {
+				chat: this.chatViewEl,
+				history: this.historyViewEl,
+				mcp: this.mcpViewEl,
+			};
+			const nextTab = tabName in views ? tabName : "chat";
 			this.state.activeTab = nextTab;
 
-			const showHistory = nextTab === "history";
-			this.chatViewEl?.classList.toggle("ask_alyf-hidden", showHistory);
-			this.historyViewEl?.classList.toggle("ask_alyf-hidden", !showHistory);
+			Object.entries(views).forEach(([name, viewEl]) => {
+				viewEl?.classList.toggle("ask_alyf-hidden", name !== nextTab);
+			});
 
 			this.tabEls.forEach((tabEl) => {
 				const isActive = tabEl.dataset.tab === nextTab;
@@ -1960,6 +2018,105 @@ import { PrefilledDoc } from "./prefilled_doc";
 			} catch {
 				// Ignore list refresh errors to keep chat usable.
 			}
+		}
+
+		async refreshMcpServerList() {
+			try {
+				const response = await frappe.call({ method: "ask_alyf.api.list_mcp_servers" });
+				this.state.mcpServers = response.message || [];
+			} catch {
+				this.state.mcpServers = [];
+			}
+			this.mcpTabItemEl.classList.toggle("ask_alyf-hidden", !this.state.mcpServers.length);
+			this.renderMcpServerList();
+		}
+
+		renderMcpServerList() {
+			this.mcpListEl.innerHTML = "";
+
+			this.state.mcpServers.forEach((server) => {
+				const itemEl = document.createElement("label");
+				itemEl.className = "ask_alyf-mcp-item";
+
+				const checkboxEl = document.createElement("input");
+				checkboxEl.type = "checkbox";
+				checkboxEl.checked = server.enabled;
+				checkboxEl.addEventListener("change", () => this.setMcpServerEnabled(server, checkboxEl));
+
+				const textEl = document.createElement("div");
+				textEl.className = "ask_alyf-mcp-item-text";
+
+				const titleEl = document.createElement("div");
+				titleEl.className = "ask_alyf-mcp-item-title";
+				titleEl.textContent = server.name;
+				textEl.appendChild(titleEl);
+
+				if (server.description) {
+					const descriptionEl = document.createElement("div");
+					descriptionEl.className = "ask_alyf-mcp-item-description";
+					descriptionEl.textContent = server.description;
+					textEl.appendChild(descriptionEl);
+				}
+
+				const check = server.enabled ? server.check : null;
+				const statusDotEl = document.createElement("span");
+				statusDotEl.className = "ask_alyf-mcp-status-dot";
+				statusDotEl.classList.toggle("is-active", check?.ok === true);
+				statusDotEl.classList.toggle("is-failed", check?.ok === false);
+				if (server.token_missing) {
+					itemEl.title = __("Not connected");
+				} else if (check?.ok === true) {
+					itemEl.title = __("Connected");
+				} else if (check?.ok === false) {
+					itemEl.title = __("Failed: {0}", [check.detail]);
+				}
+
+				itemEl.appendChild(checkboxEl);
+				itemEl.appendChild(textEl);
+				itemEl.appendChild(statusDotEl);
+				this.mcpListEl.appendChild(itemEl);
+			});
+		}
+
+		async setMcpServerEnabled(server, checkboxEl) {
+			const enabled = checkboxEl.checked;
+			try {
+				await frappe.call({
+					method: "ask_alyf.api.set_mcp_server_enabled",
+					args: { server: server.name, enabled: enabled ? 1 : 0 },
+				});
+				server.enabled = enabled;
+				this.renderMcpServerList();
+			} catch {
+				checkboxEl.checked = !enabled;
+				return;
+			}
+			if (enabled && !server.token_missing) {
+				this.checkMcpServer(server);
+			}
+		}
+
+		checkMcpServers() {
+			this.state.mcpServers
+				.filter((server) => server.enabled && !server.token_missing)
+				.forEach((server) => this.checkMcpServer(server));
+		}
+
+		async checkMcpServer(server) {
+			server.check = null;
+			this.renderMcpServerList();
+			const response = await frappe.call({
+				method: "ask_alyf.api.check_mcp_server",
+				args: { server: server.name },
+			});
+			server.check = response.message;
+			this.renderMcpServerList();
+		}
+
+		async openMcpSettings() {
+			const response = await frappe.call({ method: "ask_alyf.api.open_mcp_settings" });
+			this.toggle(false);
+			frappe.set_route("Form", "Ask ALYF MCP Settings", response.message);
 		}
 
 		async openConversation(conversationName) {
@@ -2731,7 +2888,7 @@ import { PrefilledDoc } from "./prefilled_doc";
 			}
 		}
 
-		async confirmPendingOperation(operation) {
+		async confirmPendingOperation(operation, choice = "") {
 			if (!operation || !this.state.conversation?.name) {
 				return;
 			}
@@ -2759,6 +2916,7 @@ import { PrefilledDoc } from "./prefilled_doc";
 						conversation: this.state.conversation.name,
 						call_id: operation.call_id,
 						mode: this.state.mode,
+						choice,
 					},
 				});
 				await this.applyConversation(response.message.conversation);

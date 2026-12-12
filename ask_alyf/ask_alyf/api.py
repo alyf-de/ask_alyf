@@ -6,12 +6,12 @@ from uuid import uuid4
 
 import frappe
 from frappe import _
-from frappe.utils import now_datetime
+from frappe.utils import get_url_to_form, now_datetime
 from frappe.utils.background_jobs import enqueue, get_job_status
 from frappe.utils.data import cint
 from rq.job import JobStatus
 
-from ask_alyf.ask_alyf import field_agent
+from ask_alyf.ask_alyf import field_agent, tools
 from ask_alyf.ask_alyf.agent import resume_operation, run_message
 from ask_alyf.ask_alyf.checkpointer import delete_checkpoints
 from ask_alyf.ask_alyf.tools import (
@@ -390,6 +390,98 @@ def list_conversations(limit: int = 20) -> list[dict]:
 	return conversations
 
 
+@frappe.whitelist()
+def list_mcp_servers() -> list[dict]:
+	if not can_access_ask_alyf():
+		frappe.throw(_("You do not have access to Ask ALYF."))
+
+	disabled_servers = tools.get_disabled_mcp_servers()
+	servers_with_token = tools.get_servers_with_user_token()
+	return [
+		{
+			"name": server.name,
+			"description": _(server.description),
+			"enabled": server.name not in disabled_servers,
+			"token_missing": server.auth_type in tools.USER_AUTH_TYPES
+			and server.name not in servers_with_token,
+		}
+		for server in tools.get_allowed_mcp_servers()
+	]
+
+
+@frappe.whitelist(methods=["POST"])
+def set_mcp_server_enabled(server: str, enabled: bool) -> None:
+	if not can_access_ask_alyf():
+		frappe.throw(_("You do not have access to Ask ALYF."))
+
+	tools.set_mcp_server_enabled(server, enabled)
+
+
+@frappe.whitelist(methods=["POST"])
+def open_mcp_settings() -> str:
+	if not can_access_ask_alyf():
+		frappe.throw(_("You do not have access to Ask ALYF."))
+
+	if frappe.db.exists("Ask ALYF MCP Settings", frappe.session.user):
+		settings = frappe.get_doc("Ask ALYF MCP Settings", frappe.session.user)
+	else:
+		settings = frappe.new_doc("Ask ALYF MCP Settings")
+
+	settings.save()
+	return settings.name
+
+
+@frappe.whitelist(methods=["POST"])
+def connect_mcp_server(server: str) -> str:
+	if not can_access_ask_alyf():
+		frappe.throw(_("You do not have access to Ask ALYF."))
+
+	server_doc = tools.get_accessible_mcp_server(server)
+	connected_app = frappe.get_doc("Connected App", server_doc.connected_app)
+	return connected_app.initiate_web_application_flow(
+		success_uri=get_url_to_form("Ask ALYF MCP Settings", frappe.session.user)
+	)
+
+
+@frappe.whitelist(methods=["POST"])
+def disconnect_mcp_server(server: str):
+	if not can_access_ask_alyf():
+		frappe.throw(_("You do not have access to Ask ALYF."))
+
+	connected_app = frappe.db.get_value("Ask ALYF MCP Server", server, "connected_app")
+	frappe.delete_doc(
+		"Token Cache",
+		f"{connected_app}-{frappe.session.user}",
+		ignore_permissions=True,
+		ignore_missing=True,
+	)
+
+
+def _check_mcp_server(server: str) -> dict:
+	try:
+		mcp_tools = tools.list_mcp_tools(server, timeout=10)
+		return {"server": server, "ok": True, "detail": len(mcp_tools)}
+	except Exception as error:
+		frappe.clear_messages()
+		return {"server": server, "ok": False, "detail": str(error) or type(error).__name__}
+
+
+@frappe.whitelist(methods=["POST"])
+def check_mcp_server(server: str) -> dict:
+	if not can_access_ask_alyf():
+		frappe.throw(_("You do not have access to Ask ALYF."))
+
+	return _check_mcp_server(server)
+
+
+@frappe.whitelist(methods=["POST"])
+def test_mcp_connections() -> list[dict]:
+	if not can_access_ask_alyf():
+		frappe.throw(_("You do not have access to Ask ALYF."))
+
+	return [_check_mcp_server(server) for server in sorted(tools.get_servers_with_user_token())]
+
+
 @frappe.whitelist(methods=["POST"])
 def start_new_conversation() -> dict:
 	if not can_access_ask_alyf():
@@ -719,7 +811,9 @@ def process_message_job(
 
 
 @frappe.whitelist(methods=["POST"])
-def confirm_pending_operation(conversation: str, call_id: str = "", mode: str = MODE_ASK) -> dict:
+def confirm_pending_operation(
+	conversation: str, call_id: str = "", mode: str = MODE_ASK, choice: str = ""
+) -> dict:
 	if not can_access_ask_alyf():
 		frappe.throw(_("You do not have access to Ask ALYF."))
 
@@ -753,6 +847,7 @@ def confirm_pending_operation(conversation: str, call_id: str = "", mode: str = 
 			normalized_mode,
 			pending_operation,
 			status="approved",
+			choice=choice,
 		)
 		ack_meta = {"confirmed_action": True, "action_status": "success" if agent_result else "failed"}
 
