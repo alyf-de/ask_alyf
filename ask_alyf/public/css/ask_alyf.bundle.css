@@ -414,7 +414,8 @@
 }
 
 .ask_alyf-chat-view,
-.ask_alyf-history-view {
+.ask_alyf-history-view,
+.ask_alyf-mcp-view {
 	display: flex;
 	flex-direction: column;
 	flex: 1 1 auto;
@@ -429,7 +430,7 @@
 	flex: 1 1 auto;
 	min-height: 8rem;
 	gap: 0.75rem;
-	background: color-mix(in srgb, var(--bg-color), black 2%);
+	background: var(--subtle-accent);
 }
 
 .ask_alyf-history-list {
@@ -439,7 +440,7 @@
 	flex-direction: column;
 	gap: 0.55rem;
 	padding: 0.9rem 1rem;
-	background: color-mix(in srgb, var(--bg-color), black 2%);
+	background: var(--subtle-accent);
 }
 
 .ask_alyf-history-item {
@@ -506,6 +507,77 @@
 	font-size: 0.85rem;
 	text-align: center;
 	padding: 1rem 0.5rem;
+}
+
+.ask_alyf-mcp-view {
+	background: var(--subtle-accent);
+}
+
+.ask_alyf-mcp-status-dot {
+	flex-shrink: 0;
+	width: 0.5rem;
+	height: 0.5rem;
+	margin-left: auto;
+	border-radius: 50%;
+	background: var(--gray-400);
+}
+
+.ask_alyf-mcp-status-dot.is-active {
+	background: var(--green-500);
+}
+
+.ask_alyf-mcp-status-dot.is-failed {
+	background: var(--red-500);
+}
+
+.ask_alyf-mcp-hint {
+	color: var(--text-muted);
+	font-size: 0.8rem;
+	padding: 0.9rem 1rem 0;
+}
+
+.ask_alyf-mcp-settings-link {
+	text-decoration: underline;
+}
+
+.ask_alyf-mcp-list {
+	flex: 1 1 auto;
+	overflow: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 0.55rem;
+	padding: 0.9rem 1rem;
+}
+
+.ask_alyf-mcp-item {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	margin: 0;
+	padding: 0.55rem 0.75rem;
+	border: 1px solid var(--border-color);
+	border-radius: var(--border-radius-md);
+	background: var(--card-bg);
+	cursor: pointer;
+}
+
+.ask_alyf-mcp-item input {
+	flex-shrink: 0;
+	margin: 0;
+}
+
+.ask_alyf-mcp-item-text {
+	min-width: 0;
+}
+
+.ask_alyf-mcp-item-title {
+	font-size: 0.86rem;
+	font-weight: 600;
+}
+
+.ask_alyf-mcp-item-description {
+	font-size: 0.75rem;
+	color: var(--text-muted);
 }
 
 .ask_alyf-message {

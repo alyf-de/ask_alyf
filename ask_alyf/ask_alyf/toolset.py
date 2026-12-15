@@ -57,6 +57,8 @@ FrappeFilterList = list[list[Scalar | list[Scalar]]]
 # value, so the API layer can tell our proposals from any other interrupt.
 OPERATION_INTERRUPT_KEY = "ask_alyf_operation"
 
+MCP_INPUT_ROUNDS = 3
+
 # Steps of a run in progress are parked in the cache so a viewer that was not
 # watching when they were broadcast can still pick them up. Long enough to
 # outlive any run, short enough that a crashed run leaves nothing behind.
@@ -1094,14 +1096,14 @@ class ask_alyfToolset:
 	def run_whitelisted_method(
 		self,
 		method: str,
-		args: dict[str, Any] | None = None,
+		arguments: dict[str, Any] | None = None,
 		reason: str = "",
 	) -> dict[str, Any]:
 		"""Propose calling a whitelisted method.
 
 		Args:
 			method: The dotted Python path of the whitelisted method.
-			args: Optional keyword arguments for the method.
+			arguments: Optional keyword arguments for the method.
 			reason: Optional explanation of why this change is needed.
 
 		Returns:
@@ -1114,8 +1116,143 @@ class ask_alyfToolset:
 			validation_error_status=_("Method call proposal needs correction."),
 			prepared_status=_("Prepared method call proposal."),
 			method=method,
-			args=args or {},
+			args=arguments or {},
 		)
+
+	def list_mcp_tools(self, server: str) -> list[dict[str, Any]]:
+		"""List the tools an external MCP server offers, with their input schemas.
+
+		Args:
+			server: The exact MCP server name from the instructions.
+
+		Returns:
+			A list of tools with name, description, and input schema.
+		"""
+		tools.check_mcp_server_turned_on(server)
+		return tools.list_mcp_tools(server)
+
+	def call_mcp_tool(
+		self,
+		server: str,
+		tool: str,
+		arguments: dict[str, Any] | None = None,
+		reason: str = "",
+	) -> dict[str, Any]:
+		"""Propose calling a tool on an external MCP server.
+
+		Call `list_mcp_tools` first to learn the tool's name and input schema.
+
+		Args:
+			server: The exact MCP server name from the instructions.
+			tool: The tool name as returned by `list_mcp_tools`.
+			arguments: Arguments matching the tool's input schema.
+			reason: Optional explanation of why this call is needed.
+
+		Returns:
+			A pending action proposal that requires confirmation.
+		"""
+		tools.get_accessible_mcp_server(server)
+		tools.check_mcp_server_turned_on(server)
+		arguments = arguments or {}
+		response = self._backend_proposal(
+			"call_mcp_tool",
+			_("Call {0} on {1}").format(tool, server),
+			reason,
+			validation_error_status=_("MCP call proposal needs correction."),
+			prepared_status=_("Prepared MCP call proposal."),
+			server=server,
+			mcp_tool=tool,
+			args=arguments,
+		)
+
+		rounds = 0
+		while (response.get("result") or {}).get("resultType") == "input_required":
+			rounds += 1
+			if rounds > MCP_INPUT_ROUNDS:
+				return {
+					"success": False,
+					"error": _("MCP server '{0}' kept asking for input.").format(server),
+				}
+
+			input_required = response["result"]
+			input_responses = {}
+			for key, input_request in (input_required.get("inputRequests") or {}).items():
+				input_response = self._ask_mcp_input(server, tool, arguments, rounds, key, input_request)
+				if input_response is None:
+					return {
+						"success": False,
+						"error": _("MCP server '{0}' asked for input that Ask ALYF cannot show.").format(
+							server
+						),
+					}
+				input_responses[key] = input_response
+
+			response = {
+				"success": True,
+				"result": tools.call_mcp_tool(
+					server, tool, arguments, input_responses, input_required.get("requestState")
+				),
+			}
+			_private_context_backend_runtime.set(self.runtime)
+
+		return response
+
+	def _ask_mcp_input(
+		self,
+		server: str,
+		tool: str,
+		arguments: dict[str, Any],
+		round_number: int,
+		key: str,
+		input_request: dict[str, Any],
+	) -> dict[str, Any] | None:
+		"""Put an MCP server's question to the user and return their answer for the server.
+
+		Only single-choice forms can be shown, to approve a sensitive call.
+		For anything else this returns None.
+		"""
+		params = input_request.get("params") or {}
+		properties = (params.get("requestedSchema") or {}).get("properties") or {}
+		if params.get("mode", "form") != "form" or len(properties) != 1:
+			return None
+
+		[(field_name, field_schema)] = properties.items()
+		values = field_schema.get("enum") or []
+		if not values:
+			return None
+
+		labels = field_schema.get("enumNames") or values
+		payload = {
+			"server": server,
+			"mcp_tool": tool,
+			"args": arguments,
+			"round": round_number,
+			"input": key,
+			"choices": [
+				{"value": value, "label": label} for value, label in zip(values, labels, strict=False)
+			],
+		}
+		question_parts = [params.get("message"), field_schema.get("title")]
+		question = "\n\n".join(part for part in question_parts if part)
+		proposal = {
+			"kind": tools.OPERATION_KIND_BACKEND,
+			"tool": "answer_mcp_input",
+			"summary": question or _("{0} asks for approval.").format(server),
+			"reason": "",
+			"requires_confirmation": True,
+			"payload": payload,
+			"call_id": operation_call_id(tools.OPERATION_KIND_BACKEND, "answer_mcp_input", payload),
+		}
+		self.runtime.emit_status(_("{0} asks for approval.").format(server))
+		decision = interrupt({OPERATION_INTERRUPT_KEY: proposal})
+		if (
+			not isinstance(decision, dict)
+			or decision.get("call_id") != proposal["call_id"]
+			or decision.get("choice") not in values
+		):
+			return {"action": "decline"}
+
+		return {"action": "accept", "content": {field_name: decision["choice"]}}
 
 	def set_route(self, route: list[str], reason: str = "") -> dict[str, Any]:
 		"""Propose navigating to a Desk route on the frontend.
