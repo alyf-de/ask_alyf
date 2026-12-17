@@ -7,8 +7,13 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ask ALYF VERSION\n"
 "Report-Msgid-Bugs-To: hallo@alyf.de\n"
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-09-12 22:19+0053\n"
 "PO-Revision-Date: 2026-03-16 01:45+0053\n"
+=======
+"POT-Creation-Date: 2026-12-17 18:07+0053\n"
+"PO-Revision-Date: 2026-12-17 18:00+0100\n"
+>>>>>>> e87ce50 (fix(i18n): translate Ask ALYF Settings field descriptions to German (#212))
 "Last-Translator: hallo@alyf.de\n"
 "Language: de\n"
 "Language-Team: hallo@alyf.de\n"
@@ -836,6 +841,15 @@ msgstr "Die Nutzlast der Frontend-Aktion muss ein Objekt sein."
 msgid "Frontend actions must be executed in the browser."
 msgstr "Frontend-Aktionen müssen im Browser ausgeführt werden."
 
+<<<<<<< HEAD
+=======
+#. Description of the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
+#. Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:180
+msgid "Gemini uses \"high\" for \"xhigh\" and \"max\"."
+msgstr "Bei Gemini entsprechen die Stufen „xhigh“ und „max“ dem Wert „high“."
+
+>>>>>>> e87ce50 (fix(i18n): translate Ask ALYF Settings field descriptions to German (#212))
 #: ask_alyf/public/js/field_agent.js:97
 msgid "Generate"
 msgstr "Generieren"
@@ -1145,9 +1159,15 @@ msgstr "Nicht gespeichertes {0} wird geöffnet"
 #. Description of the 'Base URL' (Data) field in DocType 'Ask ALYF Settings'
 #. Description of the 'Vision Base URL' (Data) field in DocType 'Ask ALYF
 #. Settings'
+<<<<<<< HEAD
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
 msgid "Optional for OpenAI. Required for OpenAI-compatible providers."
 msgstr "Optional für OpenAI. Erforderlich für OpenAI-kompatible Anbieter."
+=======
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:57
+msgid "Optional. Overrides the provider's default endpoint, e.g. for OpenAI-compatible APIs."
+msgstr "Optional. Überschreibt den Standard-Endpunkt des Anbieters, z. B. für OpenAI-kompatible APIs."
+>>>>>>> e87ce50 (fix(i18n): translate Ask ALYF Settings field descriptions to German (#212))
 
 #. Label of a Data field in DocType 'Ask ALYF Checkpoint'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json
