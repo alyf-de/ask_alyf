@@ -1066,14 +1066,14 @@ class ask_alyfToolset:
 	def run_whitelisted_method(
 		self,
 		method: str,
-		args: dict[str, Any] | None = None,
+		method_kwargs: dict[str, Any] | None = None,
 		reason: str = "",
 	) -> dict[str, Any]:
 		"""Propose calling a whitelisted method.
 
 		Args:
 			method: The dotted Python path of the whitelisted method.
-			args: Optional keyword arguments for the method.
+			method_kwargs: Optional keyword arguments forwarded to the whitelisted method.
 			reason: Optional explanation of why this change is needed.
 
 		Returns:
@@ -1086,7 +1086,8 @@ class ask_alyfToolset:
 			validation_error_status=_("Method call proposal needs correction."),
 			prepared_status=_("Prepared method call proposal."),
 			method=method,
-			args=args or {},
+			# execute_pending_operation reads payload key "args" (unchanged for confirmations).
+			args=method_kwargs or {},
 		)
 
 	def set_route(self, route: list[str], reason: str = "") -> dict[str, Any]:

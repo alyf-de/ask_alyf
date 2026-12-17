@@ -207,7 +207,7 @@ Agent mode includes the Ask mode tools plus tools that prepare confirmed actions
 - `delete` deletes a document when framework rules allow it
 - `rename_doc` renames a document
 - `attach_file` attaches a **File** to a document
-- `run_whitelisted_method` calls an accessible `@frappe.whitelist()` method
+- `run_whitelisted_method` calls an accessible `@frappe.whitelist()` method (pass keyword arguments as `method_kwargs`)
 - `write_skill` proposes a new **Ask ALYF Skill**, for users who may create one
 - `frm_set_value` sets a field on the active form in the browser
 - `frm_add_child` adds a child table row on the active form in the browser
