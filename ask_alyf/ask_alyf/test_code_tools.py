@@ -14,6 +14,8 @@ import frappe
 from frappe.tests import UnitTestCase
 from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
 from langchain_core.runnables.config import var_child_runnable_config
+from langchain_core.tools import StructuredTool
+from langchain_core.utils.function_calling import convert_to_openai_tool
 from langgraph._internal._constants import (
 	CONFIG_KEY_CHECKPOINT_NS,
 	CONFIG_KEY_SCRATCHPAD,
@@ -1401,6 +1403,50 @@ class UnitTestCodeTools(UnitTestCase):
 		execute_operation.assert_not_called()
 		self.assertFalse(result["success"])
 		self.assertIn("did not match", result["error"])
+
+	def test_run_whitelisted_method_maps_method_kwargs_to_proposal_args_for_frappe_call(self):
+		"""`method_kwargs` on the tool become payload `args` for execute_pending_operation."""
+		runtime = self.make_runtime(mode="Agent")
+		toolset = ask_alyfToolset(runtime)
+		proposal_method = "example_app.billing.create_invoice"
+		proposal_kwargs = {"project": "PROJ-0001", "customer": "Test-Kunde"}
+		operation = proposed_operation(
+			lambda: toolset.run_whitelisted_method(proposal_method, method_kwargs=proposal_kwargs)
+		)
+		self.assertEqual(operation["tool"], "run_method")
+		self.assertEqual(operation["payload"]["method"], proposal_method)
+		self.assertEqual(operation["payload"]["args"], proposal_kwargs)
+
+	def test_run_whitelisted_method_structured_tool_exposes_method_kwargs_not_v__args(self):
+		"""LangChain must expose `method_kwargs` in the tool schema and invoke without `v__args`."""
+		runtime = self.make_runtime(mode="Agent")
+		toolset = ask_alyfToolset(runtime)
+		wrapped = in_private_frappe_context(toolset.run_whitelisted_method)
+		structured_tool = StructuredTool.from_function(
+			wrapped,
+			name="run_whitelisted_method",
+			description=wrapped.__doc__ or "",
+		)
+		schema_properties = convert_to_openai_tool(structured_tool)["function"]["parameters"].get(
+			"properties", {}
+		)
+		self.assertIn("method_kwargs", schema_properties)
+		self.assertNotIn("v__args", schema_properties)
+
+		proposal_method = "example_app.billing.create_invoice"
+		proposal_kwargs = {"project": "PROJ-0001", "customer": "Test-Kunde"}
+		operation = proposed_operation(
+			lambda: structured_tool.invoke(
+				{
+					"method": proposal_method,
+					"method_kwargs": proposal_kwargs,
+					"reason": "smoke",
+				}
+			)
+		)
+		self.assertEqual(operation["tool"], "run_method")
+		self.assertEqual(operation["payload"]["method"], proposal_method)
+		self.assertEqual(operation["payload"]["args"], proposal_kwargs)
 
 	def test_tool_wrapper_isolates_concurrent_copied_contexts(self):
 		parent_db = frappe.local.db
