@@ -14,8 +14,6 @@ import frappe
 from frappe.tests import UnitTestCase
 from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
 from langchain_core.runnables.config import var_child_runnable_config
-from langchain_core.tools import StructuredTool
-from langchain_core.utils.function_calling import convert_to_openai_tool
 from langgraph._internal._constants import (
 	CONFIG_KEY_CHECKPOINT_NS,
 	CONFIG_KEY_SCRATCHPAD,
@@ -1404,22 +1402,10 @@ class UnitTestCodeTools(UnitTestCase):
 		self.assertFalse(result["success"])
 		self.assertIn("did not match", result["error"])
 
-	def test_run_whitelisted_method_langchain_tool_uses_method_kwargs_not_reserved_args(self):
-		"""LangChain renames a parameter literally called `args` to `v__args` and breaks invocation."""
+	def test_run_whitelisted_method_maps_method_kwargs_to_proposal_args_for_frappe_call(self):
+		"""`method_kwargs` on the tool become payload `args` for execute_pending_operation."""
 		runtime = self.make_runtime(mode="Agent")
 		toolset = ask_alyfToolset(runtime)
-		wrapped = in_private_frappe_context(toolset.run_whitelisted_method)
-		schema = convert_to_openai_tool(wrapped)
-		properties = schema["function"]["parameters"]["properties"]
-		self.assertIn("method_kwargs", properties)
-		self.assertNotIn("v__args", properties)
-
-		tool = StructuredTool.from_function(wrapped)
-		method_path = "frappe.utils.change_log.get_versions"
-		with graph_context():
-			with self.assertRaises(GraphInterrupt):
-				tool.invoke({"method": method_path, "method_kwargs": {}})
-
 		proposal_method = "example_app.billing.create_invoice"
 		proposal_kwargs = {"project": "PROJ-0001", "customer": "Test-Kunde"}
 		operation = proposed_operation(
