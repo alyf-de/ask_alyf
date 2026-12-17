@@ -7,11 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ask ALYF VERSION\n"
 "Report-Msgid-Bugs-To: hallo@alyf.de\n"
-<<<<<<< HEAD
 "POT-Creation-Date: 2026-09-12 22:19+0053\n"
-=======
-"POT-Creation-Date: 2026-12-17 18:07+0053\n"
->>>>>>> e87ce50 (fix(i18n): translate Ask ALYF Settings field descriptions to German (#212))
 "PO-Revision-Date: 2026-05-02 19:04+0053\n"
 "Last-Translator: hallo@alyf.de\n"
 "Language: ja\n"
