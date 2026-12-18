@@ -809,7 +809,7 @@ msgstr "フロントエンドアクションはブラウザで実行する必要
 #. Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:180
 msgid "Gemini uses \"high\" for \"xhigh\" and \"max\"."
-msgstr ""
+msgstr "Gemini では、\"xhigh\" と \"max\" の代わりに \"high\" が使用されます。"
 
 #: ask_alyf/public/js/field_agent.js:97
 msgid "Generate"
@@ -1124,7 +1124,7 @@ msgstr "未保存の {0} を開いています"
 #. Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:57
 msgid "Optional. Overrides the provider's default endpoint, e.g. for OpenAI-compatible APIs."
-msgstr ""
+msgstr "任意。プロバイダーのデフォルトのエンドポイントを上書きします（例: OpenAI 互換 API の場合）。"
 
 #. Label of the parent_checkpoint_id (Data) field in DocType 'Ask ALYF
 #. Checkpoint'

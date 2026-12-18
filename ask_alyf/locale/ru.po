@@ -809,7 +809,7 @@ msgstr "Фронтенд-действия должны выполняться в
 #. Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:180
 msgid "Gemini uses \"high\" for \"xhigh\" and \"max\"."
-msgstr ""
+msgstr "Gemini использует \"high\" вместо \"xhigh\" и \"max\"."
 
 #: ask_alyf/public/js/field_agent.js:97
 msgid "Generate"
@@ -1124,7 +1124,7 @@ msgstr "Открытие несохранённого {0}"
 #. Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:57
 msgid "Optional. Overrides the provider's default endpoint, e.g. for OpenAI-compatible APIs."
-msgstr ""
+msgstr "Необязательно. Переопределяет конечную точку провайдера по умолчанию, например для API, совместимых с OpenAI."
 
 #. Label of the parent_checkpoint_id (Data) field in DocType 'Ask ALYF
 #. Checkpoint'

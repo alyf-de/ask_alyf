@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ask ALYF VERSION\n"
 "Report-Msgid-Bugs-To: hallo@alyf.de\n"
-"POT-Creation-Date: 2026-12-17 18:07+0053\n"
-"PO-Revision-Date: 2026-12-17 18:07+0053\n"
+"POT-Creation-Date: 2026-12-18 01:03+0053\n"
+"PO-Revision-Date: 2026-12-18 01:03+0053\n"
 "Last-Translator: hallo@alyf.de\n"
 "Language-Team: hallo@alyf.de\n"
 "MIME-Version: 1.0\n"
@@ -58,12 +58,12 @@ msgstr ""
 msgid "Action field '{0}' must be an object."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1269
+#: ask_alyf/ask_alyf/toolset.py:1270
 #, python-brace-format
 msgid "Add a row to {0} on current form"
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1271
+#: ask_alyf/ask_alyf/toolset.py:1272
 msgid "Add child row action needs correction."
 msgstr ""
 
@@ -295,7 +295,7 @@ msgstr ""
 msgid "Changes preview"
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1307
+#: ask_alyf/ask_alyf/toolset.py:1308
 msgid "Chart action needs correction."
 msgstr ""
 
@@ -981,7 +981,7 @@ msgstr ""
 msgid "Multiple matching files were found. Provide reference_field, file_url, or file_name."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1133
+#: ask_alyf/ask_alyf/toolset.py:1134
 #, python-brace-format
 msgid "Navigate to {0}"
 msgstr ""
@@ -991,7 +991,7 @@ msgstr ""
 msgid "New Conversation"
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1160
+#: ask_alyf/ask_alyf/toolset.py:1161
 msgid "New document action needs correction."
 msgstr ""
 
@@ -1089,16 +1089,16 @@ msgstr ""
 msgid "Open Ask ALYF"
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1181
+#: ask_alyf/ask_alyf/toolset.py:1182
 msgid "Open document action needs correction."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1158
+#: ask_alyf/ask_alyf/toolset.py:1159
 #, python-brace-format
 msgid "Open new {0}"
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1179
+#: ask_alyf/ask_alyf/toolset.py:1180
 #, python-brace-format
 msgid "Open unsaved {0}"
 msgstr ""
@@ -1167,7 +1167,7 @@ msgstr ""
 msgid "Please configure an API key first and save the settings, then we can fetch available models."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1272
+#: ask_alyf/ask_alyf/toolset.py:1273
 msgid "Prepared add child row action."
 msgstr ""
 
@@ -1187,7 +1187,7 @@ msgstr ""
 msgid "Prepared cancel proposal."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1308
+#: ask_alyf/ask_alyf/toolset.py:1309
 msgid "Prepared chart display."
 msgstr ""
 
@@ -1203,7 +1203,7 @@ msgstr ""
 msgid "Prepared method call proposal."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1161
+#: ask_alyf/ask_alyf/toolset.py:1162
 msgid "Prepared new document action."
 msgstr ""
 
@@ -1211,15 +1211,15 @@ msgstr ""
 msgid "Prepared rename proposal."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1136
+#: ask_alyf/ask_alyf/toolset.py:1137
 msgid "Prepared route action."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1202
+#: ask_alyf/ask_alyf/toolset.py:1203
 msgid "Prepared scroll action."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1237
+#: ask_alyf/ask_alyf/toolset.py:1238
 msgid "Prepared set field action."
 msgstr ""
 
@@ -1235,7 +1235,7 @@ msgstr ""
 msgid "Prepared submit proposal."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1182
+#: ask_alyf/ask_alyf/toolset.py:1183
 msgid "Prepared unsaved document."
 msgstr ""
 
@@ -1334,7 +1334,7 @@ msgstr ""
 msgid "Reverted."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1135
+#: ask_alyf/ask_alyf/toolset.py:1136
 msgid "Route action needs correction."
 msgstr ""
 
@@ -1361,11 +1361,11 @@ msgstr ""
 msgid "Saving instructions"
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1201
+#: ask_alyf/ask_alyf/toolset.py:1202
 msgid "Scroll action needs correction."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1199
+#: ask_alyf/ask_alyf/toolset.py:1200
 #, python-brace-format
 msgid "Scroll to field {0}"
 msgstr ""
@@ -1400,11 +1400,11 @@ msgstr ""
 msgid "Sending..."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1236
+#: ask_alyf/ask_alyf/toolset.py:1237
 msgid "Set field action needs correction."
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1234
+#: ask_alyf/ask_alyf/toolset.py:1235
 #, python-brace-format
 msgid "Set field {0} on current form"
 msgstr ""
@@ -1422,7 +1422,7 @@ msgstr ""
 msgid "Show all"
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1302
+#: ask_alyf/ask_alyf/toolset.py:1303
 msgid "Show chart"
 msgstr ""
 
@@ -1450,7 +1450,7 @@ msgstr ""
 msgid "Show project progress as a chart"
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1302
+#: ask_alyf/ask_alyf/toolset.py:1303
 #, python-brace-format
 msgid "Show {0} charts"
 msgstr ""
@@ -1895,7 +1895,7 @@ msgstr ""
 msgid "row {0}: {1}"
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1133
+#: ask_alyf/ask_alyf/toolset.py:1134
 msgid "target route"
 msgstr ""
 
