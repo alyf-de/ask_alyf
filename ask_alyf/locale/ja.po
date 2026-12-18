@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ask ALYF VERSION\n"
 "Report-Msgid-Bugs-To: hallo@alyf.de\n"
-"POT-Creation-Date: 2026-09-12 22:19+0053\n"
+"POT-Creation-Date: 2026-12-18 00:59+0053\n"
 "PO-Revision-Date: 2026-05-02 19:04+0053\n"
 "Last-Translator: hallo@alyf.de\n"
 "Language: ja\n"
@@ -16,16 +16,16 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.13.1\n"
+"Generated-By: Babel 2.18.0\n"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:302
+#: ask_alyf/public/js/ask_alyf.bundle.js:344
 msgid "1 step"
 msgstr "1 ステップ"
 
 #. Label of a Tab Break field in DocType 'Ask ALYF Settings'
 #. Label of a Tab Break field in DocType 'Ask ALYF Skill'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
-#: ask_alyf/ask_alyf/doctype/ask_alyf_skill/ask_alyf_skill.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:128
+#: ask_alyf/ask_alyf/doctype/ask_alyf_skill/ask_alyf_skill.json:34
 msgid "Access"
 msgstr "アクセス"
 
@@ -33,51 +33,51 @@ msgstr "アクセス"
 msgid "Access to hidden paths is not allowed"
 msgstr "隠しパスへのアクセスは許可されていません"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1470
+#: ask_alyf/public/js/ask_alyf.bundle.js:1696
 msgid "Accounts"
 msgstr "会計"
 
-#: ask_alyf/ask_alyf/tools.py:1477
+#: ask_alyf/ask_alyf/tools.py:1397
 msgid "Action field 'args' must be an object."
 msgstr "アクションフィールド 'args' はオブジェクトである必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1443 ask_alyf/ask_alyf/tools.py:1454
+#: ask_alyf/ask_alyf/tools.py:1363 ask_alyf/ask_alyf/tools.py:1374
 msgid "Action field 'doctype' is required."
 msgstr "アクションフィールド 'doctype' は必須です。"
 
-#: ask_alyf/ask_alyf/tools.py:1472
+#: ask_alyf/ask_alyf/tools.py:1392
 msgid "Action field 'file_id' is required."
 msgstr "アクションフィールド 'file_id' は必須です。"
 
-#: ask_alyf/ask_alyf/tools.py:1458
+#: ask_alyf/ask_alyf/tools.py:1378
 msgid "Action field 'records' must be a non-empty list."
 msgstr "アクションフィールド 'records' は空でないリストである必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1462
+#: ask_alyf/ask_alyf/tools.py:1382
 #, python-brace-format
 msgid "Action field 'records' row #{0} must be an object."
 msgstr "アクションフィールド 'records' の行 #{0} はオブジェクトである必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1447
+#: ask_alyf/ask_alyf/tools.py:1367
 msgid "Action field 'values' must be an object."
 msgstr "アクションフィールド 'values' はオブジェクトである必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1387
+#: ask_alyf/ask_alyf/tools.py:1307
 #, python-brace-format
 msgid "Action field '{0}' must be an object."
 msgstr "アクションフィールド '{0}' はオブジェクトである必要があります。"
 
-#: ask_alyf/ask_alyf/toolset.py:1220
+#: ask_alyf/ask_alyf/toolset.py:1242
 #, python-brace-format
 msgid "Add a row to {0} on current form"
 msgstr "現在のフォームの {0} に行を追加します"
 
-#: ask_alyf/ask_alyf/toolset.py:1222
+#: ask_alyf/ask_alyf/toolset.py:1244
 msgid "Add child row action needs correction."
 msgstr "子行追加アクションには修正が必要です。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:812
-#: ask_alyf/public/js/ask_alyf.bundle.js:1382
+#: ask_alyf/public/js/ask_alyf.bundle.js:1035
+#: ask_alyf/public/js/ask_alyf.bundle.js:1608
 msgid "Agent"
 msgstr "エージェント"
 
@@ -86,27 +86,27 @@ msgid "Agent mode is disabled or not available for your user."
 msgstr "エージェントモードは無効化されているか、お使いのユーザーでは利用できません。"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:91
 msgid "Allow Agent Mode"
 msgstr "エージェントモードを許可"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:106
 msgid "Allow Code Search"
 msgstr "コード検索を許可"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:118
 msgid "Allow Conversation Deletion"
 msgstr "会話の削除を許可"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:134
 msgid "Allow Field Agent"
 msgstr "フィールドエージェントを許可"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:112
 msgid "Allow File Upload"
 msgstr "ファイルアップロードを許可"
 
@@ -119,121 +119,121 @@ msgstr "修正提案には訂正が必要です。"
 msgid "Amend {0} {1}"
 msgstr "{0} {1} を修正"
 
-#: ask_alyf/ask_alyf/agent.py:146
+#: ask_alyf/ask_alyf/agent.py:151
 #, python-brace-format
 msgid "Amending {0}"
 msgstr "{0} を修正中"
 
-#: ask_alyf/ask_alyf/tools.py:1435
+#: ask_alyf/ask_alyf/tools.py:1355
 #, python-brace-format
 msgid "And {0} more."
 msgstr "他に {0} 件。"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:100 ask_alyf/ask_alyf/tools.py:158
-#: ask_alyf/ask_alyf/tools.py:1055
+#: ask_alyf/ask_alyf/deep_agent_backend.py:100 ask_alyf/ask_alyf/tools.py:152
+#: ask_alyf/ask_alyf/tools.py:975
 #, python-brace-format
 msgid "App '{0}' is not installed."
 msgstr "アプリ '{0}' はインストールされていません。"
 
-#: ask_alyf/ask_alyf/tools.py:154 ask_alyf/ask_alyf/tools.py:1052
+#: ask_alyf/ask_alyf/tools.py:148 ask_alyf/ask_alyf/tools.py:972
 msgid "App name is required."
 msgstr "アプリ名は必須です。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2500
+#: ask_alyf/public/js/ask_alyf.bundle.js:2730
 msgid "Applying action..."
 msgstr "アクションを適用しています..."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:809
-#: ask_alyf/public/js/ask_alyf.bundle.js:1382
+#: ask_alyf/public/js/ask_alyf.bundle.js:1032
+#: ask_alyf/public/js/ask_alyf.bundle.js:1608
 msgid "Ask"
 msgstr "質問"
 
 #. Name of a Workspace
 #. Label of a Card Break in the Ask ALYF Workspace
-#: ask_alyf/ask_alyf/workspace/ask_alyf/ask_alyf.json
+#: ask_alyf/ask_alyf/workspace/ask_alyf/ask_alyf.json:13
 #: ask_alyf/config/desktop.py:5
 msgid "Ask ALYF"
 msgstr "Ask ALYF"
 
 #. Name of a DocType
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json:70
 msgid "Ask ALYF Checkpoint"
 msgstr "Ask ALYF チェックポイント"
 
 #. Name of a DocType
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json:79
 msgid "Ask ALYF Checkpoint Write"
 msgstr "Ask ALYF チェックポイント書き込み"
 
 #. Name of a DocType
 #. Label of a Link in the Ask ALYF Workspace
-#: ask_alyf/ask_alyf/doctype/ask_alyf_conversation/ask_alyf_conversation.json
-#: ask_alyf/ask_alyf/workspace/ask_alyf/ask_alyf.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_conversation/ask_alyf_conversation.json:70
+#: ask_alyf/ask_alyf/workspace/ask_alyf/ask_alyf.json:37
 msgid "Ask ALYF Conversation"
 msgstr "Ask ALYF 会話"
 
 #. Name of a DocType
-#: ask_alyf/ask_alyf/doctype/ask_alyf_excluded_doctype/ask_alyf_excluded_doctype.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_excluded_doctype/ask_alyf_excluded_doctype.json:27
 msgid "Ask ALYF Excluded DocType"
 msgstr "Ask ALYF 除外 DocType"
 
 #. Title of the Module Onboarding 'Ask ALYF Onboarding'
-#: ask_alyf/ask_alyf/module_onboarding/ask_alyf_onboarding/ask_alyf_onboarding.json
+#: ask_alyf/ask_alyf/module_onboarding/ask_alyf_onboarding/ask_alyf_onboarding.json:22
 msgid "Ask ALYF Onboarding"
 msgstr "Ask ALYF オンボーディング"
 
 #. Name of a DocType
 #. Label of a Link in the Ask ALYF Workspace
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
-#: ask_alyf/ask_alyf/workspace/ask_alyf/ask_alyf.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:223
+#: ask_alyf/ask_alyf/workspace/ask_alyf/ask_alyf.json:27
 msgid "Ask ALYF Settings"
 msgstr "Ask ALYF 設定"
 
 #. Name of a DocType
 #. Label of a Link in the Ask ALYF Workspace
-#: ask_alyf/ask_alyf/doctype/ask_alyf_skill/ask_alyf_skill.json
-#: ask_alyf/ask_alyf/workspace/ask_alyf/ask_alyf.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_skill/ask_alyf_skill.json:55
+#: ask_alyf/ask_alyf/workspace/ask_alyf/ask_alyf.json:47
 msgid "Ask ALYF Skill"
 msgstr "Ask ALYF スキル"
 
 #. Name of a role
-#: ask_alyf/ask_alyf/doctype/ask_alyf_conversation/ask_alyf_conversation.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_conversation/ask_alyf_conversation.json:79
 msgid "Ask ALYF User"
 msgstr "Ask ALYF ユーザー"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1168
+#: ask_alyf/public/js/ask_alyf.bundle.js:1394
 msgid "Ask ALYF could not finish processing this message. Please try again."
 msgstr "Ask ALYF はこのメッセージの処理を完了できませんでした。もう一度お試しください。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:831
-msgid "Ask ALYF is an AI and can make mistakes, including with numbers and information about people."
-msgstr "Ask ALYF は AI であり、数値や人物に関する情報を含めて誤りを犯す可能性があります。"
-
-#: ask_alyf/ask_alyf/api.py:432
+#: ask_alyf/ask_alyf/api.py:435
 msgid "Ask ALYF is still working on a message in this conversation. Stop it or wait for it to finish before deleting."
 msgstr "Ask ALYF はこの会話でメッセージをまだ処理中です。削除する前に処理を停止するか、完了するまでお待ちください。"
 
-#: ask_alyf/ask_alyf/api.py:463
+#: ask_alyf/ask_alyf/api.py:465
 msgid "Ask ALYF is still working on the previous message in this conversation."
 msgstr "Ask ALYF はこの会話の前のメッセージをまだ処理中です。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:976
+#: ask_alyf/public/js/ask_alyf.bundle.js:1199
 msgid "Ask ALYF is visible, but no API key/model is configured yet in Ask ALYF Settings."
 msgstr "Ask ALYF は表示されていますが、Ask ALYF 設定でまだ API キー/モデルが構成されていません。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:784
+#: ask_alyf/public/js/ask_alyf.bundle.js:1007
 msgid "Ask ALYF sections"
 msgstr "Ask ALYF セクション"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1169
+#: ask_alyf/public/js/ask_alyf.bundle.js:1395
 msgid "Ask ALYF stopped processing this message. Please try again."
 msgstr "Ask ALYF はこのメッセージの処理を停止しました。もう一度お試しください。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:802
+#: ask_alyf/public/js/ask_alyf.bundle.js:1054
+msgid "Ask ALYF uses AI and can make mistakes, including with numbers and information about people."
+msgstr "Ask ALYF は AI を利用しており、数値や人物に関する情報などについて誤りを犯す可能性があります。"
+
+#: ask_alyf/public/js/ask_alyf.bundle.js:1025
 msgid "Ask about this ERPNext instance"
 msgstr "この ERPNext インスタンスについて質問してください"
 
-#: ask_alyf/ask_alyf/agent.py:131
+#: ask_alyf/ask_alyf/agent.py:136
 #, python-brace-format
 msgid "Asking the {0} specialist"
 msgstr "{0} スペシャリストに問い合わせています"
@@ -242,8 +242,8 @@ msgstr "{0} スペシャリストに問い合わせています"
 msgid "At least one role is required."
 msgstr "少なくとも 1 つのロールが必要です。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:818
-#: ask_alyf/public/js/ask_alyf.bundle.js:820
+#: ask_alyf/public/js/ask_alyf.bundle.js:1041
+#: ask_alyf/public/js/ask_alyf.bundle.js:1043
 msgid "Attach file"
 msgstr "ファイルを添付"
 
@@ -256,12 +256,12 @@ msgstr "ファイル添付の提案に修正が必要です。"
 msgid "Attach file {0} to {1} {2}"
 msgstr "ファイル {0} を {1} {2} に添付"
 
-#: ask_alyf/ask_alyf/agent.py:152
+#: ask_alyf/ask_alyf/agent.py:157
 #, python-brace-format
 msgid "Attaching a file to {0}"
 msgstr "{0} にファイルを添付しています"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:274
+#: ask_alyf/ask_alyf/deep_agent_backend.py:267
 msgid "Attachment name is required"
 msgstr "添付ファイル名は必須です"
 
@@ -273,17 +273,17 @@ msgstr "添付ファイルは読み取り専用です"
 msgid "Batch create proposal needs correction."
 msgstr "一括作成の提案に修正が必要です。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1461
+#: ask_alyf/public/js/ask_alyf.bundle.js:1687
 msgid "Buying"
 msgstr "購買"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:773
-#: ask_alyf/public/js/ask_alyf.bundle.js:775
-#: ask_alyf/public/js/ask_alyf.bundle.js:1339
+#: ask_alyf/public/js/ask_alyf.bundle.js:996
+#: ask_alyf/public/js/ask_alyf.bundle.js:998
+#: ask_alyf/public/js/ask_alyf.bundle.js:1565
 msgid "Call support"
 msgstr "サポートに電話する"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1338
+#: ask_alyf/public/js/ask_alyf.bundle.js:1564
 #, python-brace-format
 msgid "Call support: {0}"
 msgstr "サポートに電話する: {0}"
@@ -302,189 +302,179 @@ msgstr "キャンセル提案を修正する必要があります。"
 msgid "Cancel {0} {1}"
 msgstr "{0} {1} をキャンセル"
 
-#: ask_alyf/ask_alyf/api.py:969
+#: ask_alyf/ask_alyf/api.py:979
 #, python-brace-format
 msgid "Cancelled frontend action: {0}"
 msgstr "フロントエンドアクションをキャンセルしました: {0}"
 
-#: ask_alyf/ask_alyf/api.py:862
+#: ask_alyf/ask_alyf/api.py:867
 #, python-brace-format
 msgid "Cancelled showing chart: {0}."
 msgstr "グラフの表示をキャンセルしました: {0}。"
 
-#: ask_alyf/ask_alyf/api.py:823
+#: ask_alyf/ask_alyf/api.py:828
 #, python-brace-format
 msgid "Cancelled the pending operation: {0}."
 msgstr "保留中の操作をキャンセルしました: {0}。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2216
+#: ask_alyf/public/js/ask_alyf.bundle.js:2442
 msgid "Changes preview"
 msgstr "変更のプレビュー"
 
-#: ask_alyf/ask_alyf/toolset.py:1258
+#: ask_alyf/ask_alyf/toolset.py:1280
 msgid "Chart action needs correction."
 msgstr "グラフアクションを修正する必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1609
+#: ask_alyf/ask_alyf/tools.py:1529
 msgid "Chart data must be an object."
 msgstr "グラフデータはオブジェクトである必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1535
+#: ask_alyf/ask_alyf/tools.py:1455
 msgid "Chart data requires a non-empty datasets array."
 msgstr "グラフデータには空でないデータセット配列が必要です。"
 
-#: ask_alyf/ask_alyf/tools.py:1516
+#: ask_alyf/ask_alyf/tools.py:1436
 msgid "Chart data requires a non-empty labels array."
 msgstr "グラフデータには空でないラベル配列が必要です。"
 
-#: ask_alyf/ask_alyf/tools.py:1595
+#: ask_alyf/ask_alyf/tools.py:1515
 msgid "Chart height is out of range."
 msgstr "グラフの高さが範囲外です。"
 
-#: ask_alyf/ask_alyf/tools.py:1525
+#: ask_alyf/ask_alyf/tools.py:1445
 msgid "Chart labels must be numbers or strings."
 msgstr "グラフラベルは数値または文字列である必要があります。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1472
+#: ask_alyf/public/js/ask_alyf.bundle.js:1698
 msgid "Chart monthly expenses by cost center"
 msgstr "コストセンター別の月次経費をグラフ化"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1454
+#: ask_alyf/public/js/ask_alyf.bundle.js:1680
 msgid "Chart my monthly sales revenue for the last 6 months"
 msgstr "過去 6 ヶ月の月次売上収益をグラフ化"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1517
+#: ask_alyf/public/js/ask_alyf.bundle.js:1743
 msgid "Chart open issues by priority"
 msgstr "優先度別の未解決の課題をグラフ化"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1499
+#: ask_alyf/public/js/ask_alyf.bundle.js:1725
 msgid "Chart production output by item this week"
 msgstr "今週のアイテム別生産量をグラフ化"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1463
+#: ask_alyf/public/js/ask_alyf.bundle.js:1689
 msgid "Chart spending by supplier for this quarter"
 msgstr "今四半期のサプライヤー別支出をグラフ化"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1490
+#: ask_alyf/public/js/ask_alyf.bundle.js:1716
 msgid "Chart stock value by warehouse"
 msgstr "倉庫別の在庫価値をチャート化"
 
 #. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:72
 msgid "Chat Model"
 msgstr "チャットモデル"
 
 #. Label of a Tab Break field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:123
 msgid "Chat Provider"
 msgstr "チャットプロバイダー"
 
-#: ask_alyf/ask_alyf/agent.py:104
+#: ask_alyf/ask_alyf/agent.py:109
 #, python-brace-format
 msgid "Checking the {0} form"
 msgstr "{0} フォームを確認しています"
 
-#: ask_alyf/ask_alyf/agent.py:106
+#: ask_alyf/ask_alyf/agent.py:111
 #, python-brace-format
 msgid "Checking your permissions on {0}"
 msgstr "{0} に対する権限を確認しています"
 
 #. Label of a Long Text field in DocType 'Ask ALYF Checkpoint'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json:52
 msgid "Checkpoint Data (base64)"
 msgstr "チェックポイントデータ (base64)"
 
 #. Label of a Data field in DocType 'Ask ALYF Checkpoint'
 #. Label of a Data field in DocType 'Ask ALYF Checkpoint Write'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json:36
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json:37
 msgid "Checkpoint ID"
 msgstr "チェックポイント ID"
 
 #. Label of a Data field in DocType 'Ask ALYF Checkpoint'
 #. Label of a Data field in DocType 'Ask ALYF Checkpoint Write'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json:30
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json:31
 msgid "Checkpoint Namespace"
 msgstr "チェックポイント名前空間"
 
 #. Label of a Data field in DocType 'Ask ALYF Checkpoint'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json:47
 msgid "Checkpoint Type"
 msgstr "チェックポイントタイプ"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:104 ask_alyf/ask_alyf/tools.py:187
+#: ask_alyf/ask_alyf/deep_agent_backend.py:104 ask_alyf/ask_alyf/tools.py:181
 msgid "Code access is restricted to installed app directories."
 msgstr "コードアクセスはインストール済みアプリのディレクトリに制限されています。"
 
-#: ask_alyf/ask_alyf/tools.py:129
+#: ask_alyf/ask_alyf/tools.py:123
 msgid "Code search is disabled in Ask ALYF Settings."
 msgstr "Ask ALYF 設定でコード検索が無効になっています。"
 
-#: ask_alyf/ask_alyf/agent.py:275
+#: ask_alyf/ask_alyf/agent.py:324
 msgid "Configure a model in Ask ALYF Settings before sending messages."
 msgstr "メッセージを送信する前に、Ask ALYF 設定でモデルを構成してください。"
 
-#: ask_alyf/ask_alyf/tools.py:783
-msgid "Configure a vision model API key in Ask ALYF Settings."
-msgstr "Ask ALYF 設定でビジョンモデルの API キーを構成してください。"
-
-#: ask_alyf/ask_alyf/tools.py:785
+#: ask_alyf/ask_alyf/tools.py:748
 msgid "Configure a vision model in Ask ALYF Settings."
 msgstr "Ask ALYF 設定でビジョンモデルを構成してください。"
 
-#: ask_alyf/ask_alyf/agent.py:268
 #: ask_alyf/ask_alyf/test_tool_error_middleware.py:104
 msgid "Configure an API key in Ask ALYF Settings before sending messages."
 msgstr "メッセージを送信する前に、Ask ALYF 設定で API キーを構成してください。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:685
-#: ask_alyf/public/js/ask_alyf.bundle.js:707
-msgid "Column"
-msgstr "列"
-
-#: ask_alyf/public/js/ask_alyf.bundle.js:824
+#: ask_alyf/public/js/ask_alyf.bundle.js:942
 msgid "Confirm all"
 msgstr "すべて確認"
 
-#: ask_alyf/ask_alyf/api.py:740 ask_alyf/public/js/ask_alyf.bundle.js:2500
+#: ask_alyf/ask_alyf/api.py:745 ask_alyf/public/js/ask_alyf.bundle.js:2730
 msgid "Confirming action..."
 msgstr "アクションを確認しています..."
 
-#: ask_alyf/ask_alyf/api.py:426
+#: ask_alyf/ask_alyf/api.py:428
 msgid "Conversation deletion is not allowed."
 msgstr "会話の削除は許可されていません。"
 
-#: ask_alyf/ask_alyf/tools.py:995
+#: ask_alyf/ask_alyf/tools.py:915
 msgid "Conversation name is required."
 msgstr "会話名は必須です。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1156
+#: ask_alyf/public/js/ask_alyf.bundle.js:1382
 msgid "Conversation not found. Please start a new conversation."
 msgstr "会話が見つかりません。新しい会話を開始してください。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:571
+#: ask_alyf/public/js/ask_alyf.bundle.js:674
 msgid "Copy as Markdown"
 msgstr "Markdown としてコピー"
 
-#: ask_alyf/ask_alyf/api.py:856
+#: ask_alyf/ask_alyf/api.py:861
 msgid "Could not attach charts to the assistant message."
 msgstr "アシスタントメッセージにチャートを添付できませんでした。"
 
-#: ask_alyf/ask_alyf/api.py:770
+#: ask_alyf/ask_alyf/api.py:775
 #, python-brace-format
 msgid "Could not complete the operation: {0}."
 msgstr "操作を完了できませんでした: {0}。"
 
-#: ask_alyf/ask_alyf/api.py:864
+#: ask_alyf/ask_alyf/api.py:869
 msgid "Could not display chart."
 msgstr "チャートを表示できませんでした。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2722
+#: ask_alyf/public/js/ask_alyf.bundle.js:2952
 msgid "Could not download chart."
 msgstr "チャートをダウンロードできませんでした。"
 
-#: ask_alyf/ask_alyf/tools.py:697
+#: ask_alyf/ask_alyf/tools.py:662
 msgid "Could not extract visual content from the file."
 msgstr "ファイルからビジュアルコンテンツを抽出できませんでした。"
 
@@ -492,15 +482,15 @@ msgstr "ファイルからビジュアルコンテンツを抽出できません
 msgid "Could not generate content."
 msgstr "コンテンツを生成できませんでした。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2789
+#: ask_alyf/public/js/ask_alyf.bundle.js:3019
 msgid "Could not render chart."
 msgstr "チャートを表示できませんでした。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:725
+#: ask_alyf/public/js/ask_alyf.bundle.js:752
 msgid "Could not render diagram."
 msgstr "図を表示できませんでした。"
 
-#: ask_alyf/ask_alyf/agent.py:100
+#: ask_alyf/ask_alyf/agent.py:105
 #, python-brace-format
 msgid "Counting {0}"
 msgstr "{0} を集計しています"
@@ -524,41 +514,41 @@ msgstr "{0} を作成"
 msgid "Create {0} {1} records"
 msgstr "{0} 件の {1} レコードを作成"
 
-#: ask_alyf/ask_alyf/tools.py:1399
+#: ask_alyf/ask_alyf/tools.py:1319
 #, python-brace-format
 msgid "Created {0} of {1} {2} records."
 msgstr "{1} 件中 {0} 件の {2} レコードを作成しました。"
 
-#: ask_alyf/ask_alyf/agent.py:138
+#: ask_alyf/ask_alyf/agent.py:143
 #, python-brace-format
 msgid "Creating several {0} records"
 msgstr "複数の {0} レコードを作成しています"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2364
+#: ask_alyf/public/js/ask_alyf.bundle.js:2590
 #, python-brace-format
 msgid "Current document is {0}, expected {1}."
 msgstr "現在のドキュメントは {0} ですが、{1} が想定されています。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2357
+#: ask_alyf/public/js/ask_alyf.bundle.js:2583
 #, python-brace-format
 msgid "Current form is {0}, expected {1}."
 msgstr "現在のフォームは {0} ですが、{1} が想定されています。"
 
-#: ask_alyf/ask_alyf/tools.py:1553 ask_alyf/ask_alyf/tools.py:1556
-#: ask_alyf/ask_alyf/tools.py:1559
+#: ask_alyf/ask_alyf/tools.py:1473 ask_alyf/ask_alyf/tools.py:1476
+#: ask_alyf/ask_alyf/tools.py:1479
 msgid "Dataset values must be numeric."
 msgstr "データセットの値は数値でなければなりません。"
 
-#: ask_alyf/ask_alyf/tools.py:1548
+#: ask_alyf/ask_alyf/tools.py:1468
 msgid "Dataset values must match labels length."
 msgstr "データセットの値はラベルの長さと一致する必要があります。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1697
-#: ask_alyf/public/js/ask_alyf.bundle.js:1698
+#: ask_alyf/public/js/ask_alyf.bundle.js:1923
+#: ask_alyf/public/js/ask_alyf.bundle.js:1924
 msgid "Delete conversation"
 msgstr "会話を削除"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1225
+#: ask_alyf/public/js/ask_alyf.bundle.js:1451
 #, python-brace-format
 msgid "Delete conversation '{0}'?"
 msgstr "会話 '{0}' を削除しますか？"
@@ -572,7 +562,7 @@ msgstr "削除提案に修正が必要です。"
 msgid "Delete {0} {1}"
 msgstr "{0} {1} を削除"
 
-#: ask_alyf/ask_alyf/tools.py:1333
+#: ask_alyf/ask_alyf/tools.py:1253
 #, python-brace-format
 msgid "Deleted {0} {1}"
 msgstr "{0} {1} を削除しました"
@@ -581,7 +571,7 @@ msgstr "{0} {1} を削除しました"
 msgid "Describe what you want..."
 msgstr "ご希望の内容を記述してください..."
 
-#: ask_alyf/ask_alyf/tools.py:337
+#: ask_alyf/ask_alyf/tools.py:300
 #, python-brace-format
 msgid "DocType '{0}' is excluded from Agent mode."
 msgstr "DocType '{0}' はエージェントモードから除外されています。"
@@ -591,35 +581,27 @@ msgstr "DocType '{0}' はエージェントモードから除外されていま�
 msgid "DocType is excluded"
 msgstr "DocType は除外されています"
 
-#: ask_alyf/ask_alyf/tools.py:991
+#: ask_alyf/ask_alyf/tools.py:911
 msgid "DocType is required."
 msgstr "DocType は必須です。"
 
-#: ask_alyf/ask_alyf/tools.py:908
+#: ask_alyf/ask_alyf/tools.py:828
 msgid "Document extraction did not return text."
 msgstr "ドキュメント抽出はテキストを返しませんでした。"
 
-#: ask_alyf/ask_alyf/tools.py:932
+#: ask_alyf/ask_alyf/tools.py:852
 msgid "Document extraction did not return valid JSON."
 msgstr "ドキュメント抽出は有効な JSON を返しませんでした。"
 
-#: ask_alyf/ask_alyf/tools.py:912
+#: ask_alyf/ask_alyf/tools.py:832
 msgid "Document extraction returned an empty response."
 msgstr "ドキュメント抽出から空のレスポンスが返されました。"
 
-#: ask_alyf/ask_alyf/tools.py:857
-msgid "Document extraction returned no choices."
-msgstr "ドキュメント抽出から選択肢が返されませんでした。"
-
-#: ask_alyf/ask_alyf/tools.py:862
-msgid "Document extraction returned no content."
-msgstr "ドキュメント抽出からコンテンツが返されませんでした。"
-
-#: ask_alyf/ask_alyf/tools.py:993
+#: ask_alyf/ask_alyf/tools.py:913
 msgid "Document name is required."
 msgstr "ドキュメント名は必須です。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2704
+#: ask_alyf/public/js/ask_alyf.bundle.js:2934
 msgid "Download chart as SVG"
 msgstr "チャートをSVGとしてダウンロード"
 
@@ -627,79 +609,84 @@ msgstr "チャートをSVGとしてダウンロード"
 msgid "Drafting..."
 msgstr "下書き中..."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:767
+#: ask_alyf/public/js/ask_alyf.bundle.js:990
 msgid "ERPNext assistant"
 msgstr "ERPNext アシスタント"
 
-#: ask_alyf/ask_alyf/tools.py:1575
+#: ask_alyf/ask_alyf/tools.py:1495
 msgid "Each chart must be an object."
 msgstr "各チャートはオブジェクトである必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1543
+#: ask_alyf/ask_alyf/tools.py:1463
 msgid "Each dataset must be an object."
 msgstr "各データセットはオブジェクトである必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1546
+#: ask_alyf/ask_alyf/tools.py:1466
 msgid "Each dataset needs a values array."
 msgstr "各データセットには値の配列が必要です。"
 
-#: ask_alyf/ask_alyf/tools.py:476
+#: ask_alyf/ask_alyf/tools.py:439
 msgid "Each label must be a string."
 msgstr "各ラベルは文字列である必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:592
+#. Label of a Check field in DocType 'Ask ALYF Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:201
+msgid "Enable Tracing"
+msgstr "トレーシングを有効にする"
+
+#: ask_alyf/ask_alyf/tools.py:557
 msgid "Entry type must be one of any, file, or directory."
 msgstr "エントリタイプは any、file、または directory のいずれかである必要があります。"
 
 #. Label of a Link field in DocType 'Ask ALYF Excluded DocType'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_excluded_doctype/ask_alyf_excluded_doctype.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_excluded_doctype/ask_alyf_excluded_doctype.json:15
 msgid "Excluded DocType"
 msgstr "除外された DocType"
 
 #. Label of a Table MultiSelect field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:78
 msgid "Excluded DocTypes"
 msgstr "除外された DocTypes"
 
-#: ask_alyf/ask_alyf/api.py:967
+#: ask_alyf/ask_alyf/api.py:972
 #, python-brace-format
 msgid "Executed frontend action: {0}"
 msgstr "フロントエンドアクションを実行しました: {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1432
+#: ask_alyf/ask_alyf/tools.py:1352
 #, python-brace-format
 msgid "Failed rows: {0}"
 msgstr "失敗した行: {0}"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1316
+#: ask_alyf/public/js/ask_alyf.bundle.js:1542
 msgid "Failed to attach file to conversation."
 msgstr "会話へのファイルの添付に失敗しました。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2527
+#: ask_alyf/public/js/ask_alyf.bundle.js:2757
 msgid "Failed to confirm pending operation."
 msgstr "保留中の操作の確認に失敗しました。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1229
+#: ask_alyf/public/js/ask_alyf.bundle.js:1455
 msgid "Failed to delete conversation."
 msgstr "会話を削除できませんでした。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2465
+#: ask_alyf/public/js/ask_alyf.bundle.js:2695
 msgid "Failed to execute frontend action."
 msgstr "フロントエンドアクションの実行に失敗しました。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1743
+#: ask_alyf/public/js/ask_alyf.bundle.js:1969
 msgid "Failed to open conversation."
 msgstr "会話を開けませんでした。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2565
+#: ask_alyf/public/js/ask_alyf.bundle.js:2795
 msgid "Failed to reject pending operation."
 msgstr "保留中の操作の拒否に失敗しました。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2085
+#: ask_alyf/public/js/ask_alyf.bundle.js:2311
 msgid "Failed to send message."
 msgstr "メッセージの送信に失敗しました。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1831
+#: ask_alyf/public/js/ask_alyf.bundle.js:2057
 msgid "Failed to stop the run."
 msgstr "実行を停止できませんでした。"
 
@@ -708,17 +695,17 @@ msgstr "実行を停止できませんでした。"
 msgid "Field '{0}' does not exist in {1}."
 msgstr "{1} にフィールド '{0}' は存在しません。"
 
-#: ask_alyf/ask_alyf/tools.py:1765
+#: ask_alyf/ask_alyf/tools.py:1696
 #, python-brace-format
 msgid "Field '{0}' in {1} is a child table ({2}) and must be a list of row objects."
 msgstr "{1} のフィールド '{0}' は子テーブル ({2}) であり、行オブジェクトのリストでなければなりません。"
 
-#: ask_alyf/ask_alyf/tools.py:1773
+#: ask_alyf/ask_alyf/tools.py:1704
 #, python-brace-format
 msgid "Field '{0}' row #{1} in {2} must be an object."
 msgstr "{2} のフィールド '{0}' の行 #{1} はオブジェクトでなければなりません。"
 
-#: ask_alyf/ask_alyf/api.py:1014
+#: ask_alyf/ask_alyf/api.py:1024
 msgid "Field Agent is not enabled."
 msgstr "フィールド Agent が有効になっていません。"
 
@@ -726,72 +713,72 @@ msgstr "フィールド Agent が有効になっていません。"
 msgid "Field updated."
 msgstr "フィールドを更新しました。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2394
-#: ask_alyf/public/js/ask_alyf.bundle.js:2403
+#: ask_alyf/public/js/ask_alyf.bundle.js:2624
+#: ask_alyf/public/js/ask_alyf.bundle.js:2633
 #, python-brace-format
 msgid "Field {0} does not exist on this form."
 msgstr "フィールド {0} はこのフォームに存在しません。"
 
-#: ask_alyf/ask_alyf/api.py:1067 ask_alyf/ask_alyf/tools.py:723
+#: ask_alyf/ask_alyf/api.py:1077 ask_alyf/ask_alyf/tools.py:688
 #, python-brace-format
 msgid "File '{0}' was not found."
 msgstr "ファイル '{0}' が見つかりませんでした。"
 
-#: ask_alyf/ask_alyf/tools.py:721
+#: ask_alyf/ask_alyf/tools.py:686
 msgid "File ID is required."
 msgstr "File ID は必須です。"
 
-#: ask_alyf/ask_alyf/api.py:1052
+#: ask_alyf/ask_alyf/api.py:1062
 msgid "File upload is not enabled."
 msgstr "ファイルのアップロードが有効になっていません。"
 
-#: ask_alyf/ask_alyf/agent.py:165
+#: ask_alyf/ask_alyf/agent.py:172
 msgid "Filling in the open form"
 msgstr "開いているフォームに入力しています"
 
-#: ask_alyf/ask_alyf/agent.py:200
+#: ask_alyf/ask_alyf/agent.py:203
 #, python-brace-format
 msgid "Finding {0}"
 msgstr "{0} に一致するファイルを検索中"
 
-#: ask_alyf/ask_alyf/agent.py:200
+#: ask_alyf/ask_alyf/agent.py:203
 #, python-brace-format
 msgid "Finding {0} in {1}"
 msgstr "{1} で {0} に一致するファイルを検索中"
 
-#: ask_alyf/ask_alyf/tools.py:1736
+#: ask_alyf/ask_alyf/tools.py:1667
 msgid "Frontend action 'frm_add_child' field 'docname' must be a string."
 msgstr "フロントエンドアクション 'frm_add_child' のフィールド 'docname' は文字列でなければなりません。"
 
-#: ask_alyf/ask_alyf/tools.py:1734
+#: ask_alyf/ask_alyf/tools.py:1665
 msgid "Frontend action 'frm_add_child' field 'doctype' must be a string."
 msgstr "フロントエンドアクション 'frm_add_child' のフィールド 'doctype' は文字列でなければなりません。"
 
-#: ask_alyf/ask_alyf/tools.py:1730
+#: ask_alyf/ask_alyf/tools.py:1661
 msgid "Frontend action 'frm_add_child' field 'values' must be an object."
 msgstr "フロントエンドアクション 'frm_add_child' のフィールド 'values' はオブジェクトである必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1727
+#: ask_alyf/ask_alyf/tools.py:1658
 msgid "Frontend action 'frm_add_child' requires a fieldname."
 msgstr "フロントエンドアクション 'frm_add_child' には fieldname が必要です。"
 
-#: ask_alyf/ask_alyf/tools.py:1721
+#: ask_alyf/ask_alyf/tools.py:1652
 msgid "Frontend action 'frm_set_value' field 'docname' must be a string."
 msgstr "フロントエンドアクション 'frm_set_value' のフィールド 'docname' は文字列である必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1719
+#: ask_alyf/ask_alyf/tools.py:1650
 msgid "Frontend action 'frm_set_value' field 'doctype' must be a string."
 msgstr "フロントエンドアクション 'frm_set_value' のフィールド 'doctype' は文字列である必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1715
+#: ask_alyf/ask_alyf/tools.py:1646
 msgid "Frontend action 'frm_set_value' requires a fieldname."
 msgstr "フロントエンドアクション 'frm_set_value' には fieldname が必要です。"
 
-#: ask_alyf/ask_alyf/tools.py:1703
+#: ask_alyf/ask_alyf/tools.py:1623
 msgid "Frontend action 'new_doc' field 'route_options' must be an object."
 msgstr "フロントエンドアクション 'new_doc' のフィールド 'route_options' はオブジェクトである必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1700
+#: ask_alyf/ask_alyf/tools.py:1620
 msgid "Frontend action 'new_doc' requires a DocType."
 msgstr "フロントエンドアクション 'new_doc' には DocType が必要です。"
 
@@ -807,34 +794,40 @@ msgstr "フロントエンドアクション 'open_prefilled_doc' のフィー�
 msgid "Frontend action 'open_prefilled_doc' requires a DocType."
 msgstr "フロントエンドアクション 'open_prefilled_doc' には DocType が必要です。"
 
-#: ask_alyf/ask_alyf/tools.py:1709
+#: ask_alyf/ask_alyf/tools.py:1640
 msgid "Frontend action 'scroll_to_field' requires a fieldname."
 msgstr "フロントエンドアクション 'scroll_to_field' には fieldname が必要です。"
 
-#: ask_alyf/ask_alyf/tools.py:1691
+#: ask_alyf/ask_alyf/tools.py:1611
 msgid "Frontend action 'set_route' requires a non-empty route list."
 msgstr "フロントエンドアクション 'set_route' には空でない Route のリストが必要です。"
 
-#: ask_alyf/ask_alyf/api.py:971
+#: ask_alyf/ask_alyf/api.py:981
 #, python-brace-format
 msgid "Frontend action failed: {0}"
 msgstr "フロントエンドアクションが失敗しました: {0}"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2452
+#: ask_alyf/public/js/ask_alyf.bundle.js:2682
 msgid "Frontend action is missing a call ID."
 msgstr "フロントエンドアクションに通話 ID がありません。"
 
-#: ask_alyf/ask_alyf/tools.py:1686
+#: ask_alyf/ask_alyf/tools.py:1606
 msgid "Frontend action payload contains an unsafe key."
 msgstr "フロントエンドアクションのペイロードに安全でないキーが含まれています。"
 
-#: ask_alyf/ask_alyf/tools.py:1683
+#: ask_alyf/ask_alyf/tools.py:1603
 msgid "Frontend action payload must be an object."
 msgstr "フロントエンドアクションのペイロードはオブジェクトである必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1228
+#: ask_alyf/ask_alyf/tools.py:1148
 msgid "Frontend actions must be executed in the browser."
 msgstr "フロントエンドアクションはブラウザで実行する必要があります。"
+
+#. Description of the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
+#. Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:180
+msgid "Gemini uses \"high\" for \"xhigh\" and \"max\"."
+msgstr "Gemini では、\"xhigh\" と \"max\" の代わりに \"high\" が使用されます。"
 
 #: ask_alyf/public/js/field_agent.js:97
 msgid "Generate"
@@ -844,7 +837,7 @@ msgstr "生成"
 msgid "Generate with AI"
 msgstr "AI で生成"
 
-#: ask_alyf/ask_alyf/api.py:803 ask_alyf/ask_alyf/api.py:920
+#: ask_alyf/ask_alyf/api.py:808 ask_alyf/ask_alyf/api.py:925
 msgid "Generating response..."
 msgstr "応答を生成中..."
 
@@ -852,56 +845,56 @@ msgstr "応答を生成中..."
 msgid "Generating..."
 msgstr "生成中..."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1479
+#: ask_alyf/public/js/ask_alyf.bundle.js:1705
 msgid "HR"
 msgstr "人事"
 
-#: ask_alyf/ask_alyf/agent.py:161
+#: ask_alyf/ask_alyf/agent.py:168
 msgid "Highlighting a field"
 msgstr "フィールドを強調表示しています"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:791
+#: ask_alyf/public/js/ask_alyf.bundle.js:1014
 msgid "History"
 msgstr "履歴"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1501
+#: ask_alyf/public/js/ask_alyf.bundle.js:1727
 msgid "How many Work Orders are behind schedule?"
 msgstr "予定より遅れている作業指示はいくつありますか?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1483
+#: ask_alyf/public/js/ask_alyf.bundle.js:1709
 msgid "How many leave applications are pending approval?"
 msgstr "承認待ちの休暇申請はいくつありますか?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1465
+#: ask_alyf/public/js/ask_alyf.bundle.js:1691
 msgid "How many pending purchase receipts do I have?"
 msgstr "保留中の購入領収書はいくつありますか?"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1456
+#: ask_alyf/public/js/ask_alyf.bundle.js:1682
 msgid "How many quotations were sent this month?"
 msgstr "今月送信された見積書はいくつありますか?"
 
-#: ask_alyf/ask_alyf/api.py:642
+#: ask_alyf/ask_alyf/api.py:646
 #: ask_alyf/ask_alyf/test_tool_error_middleware.py:153
 msgid "I hit an error while processing that request. Please try again."
 msgstr "そのリクエストの処理中にエラーが発生しました。もう一度お試しください。"
 
-#: ask_alyf/ask_alyf/api.py:212 ask_alyf/ask_alyf/api.py:631
+#: ask_alyf/ask_alyf/api.py:212 ask_alyf/ask_alyf/api.py:633
 msgid "I've prepared the operation. Please review and confirm."
 msgstr "操作の準備ができました。ご確認の上、承認してください。"
 
-#: ask_alyf/ask_alyf/tools.py:1235
+#: ask_alyf/ask_alyf/tools.py:1155
 msgid "Invalid action payload."
 msgstr "無効なアクションペイロードです。"
 
-#: ask_alyf/ask_alyf/tools.py:1613 ask_alyf/public/js/ask_alyf.bundle.js:2759
+#: ask_alyf/ask_alyf/tools.py:1533 ask_alyf/public/js/ask_alyf.bundle.js:2989
 msgid "Invalid chart data."
 msgstr "無効なチャートデータです。"
 
-#: ask_alyf/ask_alyf/tools.py:1671
+#: ask_alyf/ask_alyf/tools.py:1591
 msgid "Invalid chart specification."
 msgstr "無効なチャート仕様です。"
 
-#: ask_alyf/ask_alyf/tools.py:1215
+#: ask_alyf/ask_alyf/tools.py:1135
 msgid "Invalid pending operation payload."
 msgstr "無効な保留中の操作ペイロードです。"
 
@@ -910,64 +903,79 @@ msgstr "無効な保留中の操作ペイロードです。"
 msgid "Invalid regex pattern: {0}"
 msgstr "無効な正規表現パターンです: {0}"
 
-#. Label of a Select field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:52
 msgid "LLM Provider"
 msgstr "LLMプロバイダー"
 
-#: ask_alyf/ask_alyf/tools.py:471
+#: ask_alyf/ask_alyf/tools.py:434
 msgid "Labels must be provided as a list of strings."
 msgstr "ラベルは文字列のリストとして指定する必要があります。"
 
+#. Label of a Password field in DocType 'Ask ALYF Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:194
+msgid "LangSmith API Key"
+msgstr "LangSmith API キー"
+
+#. Label of a Data field in DocType 'Ask ALYF Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:206
+msgid "LangSmith Endpoint"
+msgstr "LangSmith エンドポイント"
+
+#. Label of a Data field in DocType 'Ask ALYF Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:213
+msgid "LangSmith Project"
+msgstr "LangSmith プロジェクト"
+
 #. Label of a Code field in DocType 'Ask ALYF Conversation'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_conversation/ask_alyf_conversation.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_conversation/ask_alyf_conversation.json:53
 msgid "Last Context JSON"
 msgstr "最終コンテキストJSON"
 
 #. Label of a Datetime field in DocType 'Ask ALYF Conversation'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_conversation/ask_alyf_conversation.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_conversation/ask_alyf_conversation.json:37
 msgid "Last Message At"
 msgstr "最終メッセージ日時"
 
 #: ask_alyf/ask_alyf/deep_agent_backend.py:172
-#: ask_alyf/ask_alyf/deep_agent_backend.py:285
+#: ask_alyf/ask_alyf/deep_agent_backend.py:278
 #, python-brace-format
 msgid "Line offset {0} exceeds file length"
 msgstr "行オフセット {0} がファイルの長さを超えています"
 
-#: ask_alyf/ask_alyf/agent.py:210
+#: ask_alyf/ask_alyf/agent.py:213
 #, python-brace-format
 msgid "Listing {0}"
 msgstr "{0} を一覧表示中"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1728
+#: ask_alyf/public/js/ask_alyf.bundle.js:1954
 msgid "Loading conversation..."
 msgstr "会話を読み込んでいます..."
 
-#: ask_alyf/ask_alyf/agent.py:110
+#: ask_alyf/ask_alyf/agent.py:115
 msgid "Looking up available reports"
 msgstr "利用可能なレポートを検索しています"
 
-#: ask_alyf/ask_alyf/agent.py:108
+#: ask_alyf/ask_alyf/agent.py:113
 msgid "Looking up what you can access"
 msgstr "アクセス可能な対象を確認しています"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1497
+#: ask_alyf/public/js/ask_alyf.bundle.js:1723
 msgid "Manufacturing"
 msgstr "製造"
 
 #. Label of a Code field in DocType 'Ask ALYF Conversation'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_conversation/ask_alyf_conversation.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_conversation/ask_alyf_conversation.json:47
 msgid "Messages JSON"
 msgstr "メッセージ JSON"
 
 #. Label of a Long Text field in DocType 'Ask ALYF Checkpoint'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json:62
 msgid "Metadata Data (base64)"
 msgstr "メタデータのデータ (base64)"
 
 #. Label of a Data field in DocType 'Ask ALYF Checkpoint'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json:57
 msgid "Metadata Type"
 msgstr "メタデータの種類"
 
@@ -975,59 +983,59 @@ msgstr "メタデータの種類"
 msgid "Method call proposal needs correction."
 msgstr "メソッド呼び出しの提案を修正する必要があります。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1384
+#: ask_alyf/public/js/ask_alyf.bundle.js:1610
 #, python-brace-format
 msgid "Mode: {0}"
 msgstr "モード: {0}"
 
-#: ask_alyf/ask_alyf/tools.py:461
+#: ask_alyf/ask_alyf/tools.py:424
 msgid "Multiple matching files were found. Provide reference_field, file_url, or file_name."
 msgstr "一致するファイルが複数見つかりました。reference_field、file_url、または file_name を指定してください。"
 
-#: ask_alyf/ask_alyf/toolset.py:1105
+#: ask_alyf/ask_alyf/toolset.py:1106
 #, python-brace-format
 msgid "Navigate to {0}"
 msgstr "{0} に移動"
 
-#: ask_alyf/ask_alyf/api.py:295 ask_alyf/ask_alyf/api.py:397
-#: ask_alyf/ask_alyf/api.py:474
+#: ask_alyf/ask_alyf/api.py:295 ask_alyf/ask_alyf/api.py:399
+#: ask_alyf/ask_alyf/api.py:476
 msgid "New Conversation"
 msgstr "新しい会話"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:772
+#: ask_alyf/public/js/ask_alyf.bundle.js:995
 msgid "New chat"
 msgstr "新しいチャット"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:651
-msgid "Next page"
-msgstr "次のページ"
-
-#: ask_alyf/ask_alyf/toolset.py:1132
+#: ask_alyf/ask_alyf/toolset.py:1133
 msgid "New document action needs correction."
 msgstr "新規ドキュメントアクションを修正する必要があります。"
+
+#: ask_alyf/public/js/ask_alyf.bundle.js:769
+msgid "Next page"
+msgstr "次のページ"
 
 #: ask_alyf/public/js/field_agent.js:169
 msgid "No active form found."
 msgstr "アクティブなフォームが見つかりません。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1652
+#: ask_alyf/public/js/ask_alyf.bundle.js:1878
 msgid "No conversations yet."
 msgstr "まだ会話はありません。"
 
-#: ask_alyf/ask_alyf/tools.py:1167
+#: ask_alyf/ask_alyf/tools.py:1087
 #, python-brace-format
 msgid "No documentation URL was found for app '{0}'."
 msgstr "アプリ '{0}' のドキュメント URL が見つかりませんでした。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2351
+#: ask_alyf/public/js/ask_alyf.bundle.js:2577
 msgid "No form is currently open."
 msgstr "現在開いているフォームはありません。"
 
-#: ask_alyf/ask_alyf/tools.py:196
+#: ask_alyf/ask_alyf/tools.py:190
 msgid "No installed app code roots were found."
 msgstr "インストール済みアプリのコードルートが見つかりませんでした。"
 
-#: ask_alyf/ask_alyf/tools.py:457
+#: ask_alyf/ask_alyf/tools.py:420
 msgid "No matching file was found."
 msgstr "一致するファイルが見つかりませんでした。"
 
@@ -1036,21 +1044,21 @@ msgstr "一致するファイルが見つかりませんでした。"
 msgid "No pending operation matches call_id '{0}'."
 msgstr "call_id '{0}' に一致する保留中の操作はありません。"
 
-#: ask_alyf/ask_alyf/tools.py:1184
+#: ask_alyf/ask_alyf/tools.py:1104
 #, python-brace-format
 msgid "No pyproject.toml was found for app '{0}'."
 msgstr "アプリ '{0}' の pyproject.toml が見つかりませんでした。"
 
-#: ask_alyf/ask_alyf/tools.py:1082
+#: ask_alyf/ask_alyf/tools.py:1002
 #, python-brace-format
 msgid "No repository URL was found for app '{0}'."
 msgstr "アプリ '{0}' のリポジトリ URL が見つかりませんでした。"
 
-#: ask_alyf/ask_alyf/api.py:1065
+#: ask_alyf/ask_alyf/api.py:1075
 msgid "No valid file provided."
 msgstr "有効なファイルが指定されていません。"
 
-#: ask_alyf/ask_alyf/tools.py:1072
+#: ask_alyf/ask_alyf/tools.py:992
 #, python-brace-format
 msgid "No version was found for app '{0}'."
 msgstr "アプリ '{0}' のバージョンが見つかりませんでした。"
@@ -1062,78 +1070,64 @@ msgstr "反映されませんでした: {0}"
 
 #. Description of the 'Excluded DocTypes' (Table MultiSelect) field in DocType
 #. 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:75
 msgid "One DocType per line. These DocTypes stay read-only in Agent mode."
 msgstr "1行につき1つのDocType。これらのDocTypesはAgent modeでは読み取り専用のままです。"
 
 #. Description of a DocType
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json:4
 msgid "One LangGraph checkpoint. Written by FrappeCheckpointSaver, not by users."
 msgstr "1 つの LangGraph チェックポイントです。ユーザーではなく FrappeCheckpointSaver によって書き込まれます。"
 
 #. Description of a DocType
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json:4
 msgid "One pending write of a LangGraph checkpoint. Written by FrappeCheckpointSaver, not by users."
 msgstr "LangGraph チェックポイントの保留中の書き込み 1 件です。ユーザーではなく FrappeCheckpointSaver によって書き込まれます。"
 
-#: ask_alyf/ask_alyf/tools.py:1038
+#: ask_alyf/ask_alyf/tools.py:958
 msgid "Only Administrator and System Manager can run SQL queries."
 msgstr "AdministratorとSystem ManagerのみがSQLクエリを実行できます。"
 
-#: ask_alyf/ask_alyf/tools.py:1087
+#: ask_alyf/ask_alyf/tools.py:1007
 msgid "Only GitHub repositories are supported for release lookup."
 msgstr "リリース検索ではGitHubリポジトリのみがサポートされています。"
 
-#: ask_alyf/ask_alyf/tools.py:1041
+#: ask_alyf/ask_alyf/tools.py:961
 msgid "Only a single read-only SQL statement is allowed."
 msgstr "読み取り専用のSQLステートメントは1つのみ許可されます。"
 
-#: ask_alyf/ask_alyf/api.py:736
+#: ask_alyf/ask_alyf/api.py:741
 msgid "Only backend actions can be confirmed by this endpoint."
 msgstr "このエンドポイントではbackend actionsのみ確認できます。"
 
-#: ask_alyf/ask_alyf/tools.py:1044
+#: ask_alyf/ask_alyf/tools.py:964
 msgid "Only read-only SQL statements are allowed."
 msgstr "読み取り専用のSQLステートメントのみ許可されます。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:759
+#: ask_alyf/public/js/ask_alyf.bundle.js:982
 msgid "Open Ask ALYF"
 msgstr "Ask ALYFを開く"
 
-#: ask_alyf/ask_alyf/toolset.py:1153
+#: ask_alyf/ask_alyf/toolset.py:1154
 msgid "Open document action needs correction."
 msgstr "ドキュメントを開くアクションを修正する必要があります。"
 
-#: ask_alyf/ask_alyf/toolset.py:1130
+#: ask_alyf/ask_alyf/toolset.py:1131
 #, python-brace-format
 msgid "Open new {0}"
 msgstr "新しい{0}を開く"
 
-#: ask_alyf/ask_alyf/toolset.py:1151
+#: ask_alyf/ask_alyf/toolset.py:1152
 #, python-brace-format
 msgid "Open unsaved {0}"
 msgstr "未保存の{0}を開く"
 
-#. Option for the 'LLM Provider' (Select) field in DocType 'Ask ALYF Settings'
-#. Option for the 'Vision LLM Provider' (Select) field in DocType 'Ask ALYF
-#. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
-msgid "OpenAI"
-msgstr "OpenAI"
-
-#. Option for the 'LLM Provider' (Select) field in DocType 'Ask ALYF Settings'
-#. Option for the 'Vision LLM Provider' (Select) field in DocType 'Ask ALYF
-#. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
-msgid "OpenAI Compatible"
-msgstr "OpenAI互換"
-
-#: ask_alyf/ask_alyf/agent.py:159
+#: ask_alyf/ask_alyf/agent.py:164
 #, python-brace-format
 msgid "Opening a new {0}"
 msgstr "新しい {0} を開いています"
 
-#: ask_alyf/ask_alyf/agent.py:157
+#: ask_alyf/ask_alyf/agent.py:162
 msgid "Opening a page"
 msgstr "ページを開いています"
 
@@ -1145,21 +1139,21 @@ msgstr "未保存の {0} を開いています"
 #. Description of the 'Base URL' (Data) field in DocType 'Ask ALYF Settings'
 #. Description of the 'Vision Base URL' (Data) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
-msgid "Optional for OpenAI. Required for OpenAI-compatible providers."
-msgstr "OpenAIではオプション。OpenAI互換プロバイダーでは必須です。"
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:57
+msgid "Optional. Overrides the provider's default endpoint, e.g. for OpenAI-compatible APIs."
+msgstr "任意。プロバイダーのデフォルトのエンドポイントを上書きします（例: OpenAI 互換 API の場合）。"
 
 #. Label of a Data field in DocType 'Ask ALYF Checkpoint'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json:42
 msgid "Parent Checkpoint ID"
 msgstr "親チェックポイント ID"
 
-#: ask_alyf/ask_alyf/tools.py:538
+#: ask_alyf/ask_alyf/tools.py:501
 #, python-brace-format
 msgid "Path '{0}' must point to a file inside an installed app."
 msgstr "パス '{0}' はインストール済みアプリ内のファイルを指す必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:269
+#: ask_alyf/ask_alyf/tools.py:263
 #, python-brace-format
 msgid "Path '{0}' was not found in app '{1}'."
 msgstr "パス '{0}' はアプリ '{1}' に見つかりませんでした。"
@@ -1169,32 +1163,28 @@ msgstr "パス '{0}' はアプリ '{1}' に見つかりませんでした。"
 msgid "Path is not a file: {0}"
 msgstr "パスがファイルではありません: {0}"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:93 ask_alyf/ask_alyf/tools.py:218
+#: ask_alyf/ask_alyf/deep_agent_backend.py:93 ask_alyf/ask_alyf/tools.py:212
 msgid "Path must start with an installed app name."
 msgstr "パスはインストール済みアプリ名で始まる必要があります。"
 
 #. Label of a Code field in DocType 'Ask ALYF Conversation'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_conversation/ask_alyf_conversation.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_conversation/ask_alyf_conversation.json:59
 msgid "Pending Operation JSON"
 msgstr "保留中の操作 JSON"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2170
+#: ask_alyf/public/js/ask_alyf.bundle.js:2396
 msgid "Pending operation"
 msgstr "保留中の操作"
 
-#: ask_alyf/ask_alyf/agent.py:133
+#: ask_alyf/ask_alyf/agent.py:138
 msgid "Planning the next steps"
 msgstr "次のステップを計画しています"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:143
-msgid "Please configure a Base URL first and save the settings, then we can fetch available models."
-msgstr "最初にベースURLを設定して設定を保存してください。その後、利用可能なモデルを取得できます。"
-
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:136
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:161
 msgid "Please configure an API key first and save the settings, then we can fetch available models."
 msgstr "最初にAPIキーを設定して設定を保存してください。その後、利用可能なモデルを取得できます。"
 
-#: ask_alyf/ask_alyf/toolset.py:1223
+#: ask_alyf/ask_alyf/toolset.py:1245
 msgid "Prepared add child row action."
 msgstr "子行追加アクションを準備しました。"
 
@@ -1214,7 +1204,7 @@ msgstr "一括作成提案を準備しました。"
 msgid "Prepared cancel proposal."
 msgstr "キャンセル提案を準備しました。"
 
-#: ask_alyf/ask_alyf/toolset.py:1259
+#: ask_alyf/ask_alyf/toolset.py:1281
 msgid "Prepared chart display."
 msgstr "グラフ表示を準備しました。"
 
@@ -1230,7 +1220,7 @@ msgstr "削除提案を準備しました。"
 msgid "Prepared method call proposal."
 msgstr "メソッド呼び出し提案を準備しました。"
 
-#: ask_alyf/ask_alyf/toolset.py:1133
+#: ask_alyf/ask_alyf/toolset.py:1134
 msgid "Prepared new document action."
 msgstr "新規ドキュメントアクションを準備しました。"
 
@@ -1238,15 +1228,15 @@ msgstr "新規ドキュメントアクションを準備しました。"
 msgid "Prepared rename proposal."
 msgstr "名前変更提案を準備しました。"
 
-#: ask_alyf/ask_alyf/toolset.py:1108
+#: ask_alyf/ask_alyf/toolset.py:1109
 msgid "Prepared route action."
 msgstr "ルートアクションを準備しました。"
 
-#: ask_alyf/ask_alyf/toolset.py:1153
+#: ask_alyf/ask_alyf/toolset.py:1175
 msgid "Prepared scroll action."
 msgstr "スクロールアクションを準備しました。"
 
-#: ask_alyf/ask_alyf/toolset.py:1188
+#: ask_alyf/ask_alyf/toolset.py:1210
 msgid "Prepared set field action."
 msgstr "フィールド設定アクションを準備しました。"
 
@@ -1262,7 +1252,7 @@ msgstr "スキル提案を準備しました。"
 msgid "Prepared submit proposal."
 msgstr "提出提案を準備しました。"
 
-#: ask_alyf/ask_alyf/toolset.py:1154
+#: ask_alyf/ask_alyf/toolset.py:1155
 msgid "Prepared unsaved document."
 msgstr "未保存のドキュメントを準備しました。"
 
@@ -1270,85 +1260,85 @@ msgstr "未保存のドキュメントを準備しました。"
 msgid "Prepared update proposal."
 msgstr "更新提案を準備しました。"
 
-#: ask_alyf/ask_alyf/agent.py:163
+#: ask_alyf/ask_alyf/agent.py:170
 msgid "Preparing a chart"
 msgstr "チャートを準備しています"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:650
+#: ask_alyf/public/js/ask_alyf.bundle.js:768
 msgid "Previous page"
 msgstr "前のページ"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1611
+#: ask_alyf/public/js/ask_alyf.bundle.js:1732
 msgid "Projects"
 msgstr "プロジェクト"
 
-#: ask_alyf/ask_alyf/tools.py:1662
+#: ask_alyf/ask_alyf/tools.py:1582
 msgid "Provide at least one chart in frappe_charts."
 msgstr "frappe_chartsに少なくとも1つのグラフを指定してください。"
 
-#: ask_alyf/ask_alyf/tools.py:482
+#: ask_alyf/ask_alyf/tools.py:445
 msgid "Provide at least one label to translate."
 msgstr "翻訳するラベルを少なくとも1つ指定してください。"
 
-#: ask_alyf/ask_alyf/tools.py:501 ask_alyf/ask_alyf/tools.py:638
+#: ask_alyf/ask_alyf/tools.py:464 ask_alyf/ask_alyf/tools.py:603
 msgid "Query is required."
 msgstr "クエリは必須です。"
 
-#: ask_alyf/ask_alyf/agent.py:125
+#: ask_alyf/ask_alyf/agent.py:130
 msgid "Reading documentation"
 msgstr "ドキュメントを読み込み中"
 
-#: ask_alyf/ask_alyf/agent.py:116
+#: ask_alyf/ask_alyf/agent.py:121
 msgid "Reading instructions"
 msgstr "指示を読み込み中"
 
-#: ask_alyf/ask_alyf/agent.py:118
+#: ask_alyf/ask_alyf/agent.py:123
 msgid "Reading the attached document"
 msgstr "添付ドキュメントを読み込み中"
 
-#: ask_alyf/ask_alyf/agent.py:102
+#: ask_alyf/ask_alyf/agent.py:107
 #, python-brace-format
 msgid "Reading {0}"
 msgstr "{0} を読み込み中"
 
-#: ask_alyf/ask_alyf/agent.py:206
-#, python-brace-format
-msgid "Reading {0}, lines {1}-{2}"
-msgstr "{0} の {1}-{2} 行目を読み込み中"
-
-#: ask_alyf/ask_alyf/agent.py:98
+#: ask_alyf/ask_alyf/agent.py:103
 #, python-brace-format
 msgid "Reading {0} list"
 msgstr "{0} の一覧を読み込み中"
 
-#: ask_alyf/ask_alyf/api.py:866 ask_alyf/ask_alyf/api.py:973
+#: ask_alyf/ask_alyf/agent.py:209
+#, python-brace-format
+msgid "Reading {0}, lines {1}-{2}"
+msgstr "{0} の {1}-{2} 行目を読み込み中"
+
+#: ask_alyf/ask_alyf/api.py:871 ask_alyf/ask_alyf/api.py:983
 #, python-brace-format
 msgid "Reason: {0}"
 msgstr "理由: {0}"
 
 #. Label of a Select field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:183
 msgid "Reasoning Effort"
 msgstr "推論の労力"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2263
+#: ask_alyf/public/js/ask_alyf.bundle.js:2489
 #, python-brace-format
 msgid "Records to create ({0})"
 msgstr "作成するレコード ({0})"
 
-#: ask_alyf/ask_alyf/tools.py:741
+#: ask_alyf/ask_alyf/tools.py:706
 msgid "Reference doctype is required."
 msgstr "参照 DocType は必須です。"
 
-#: ask_alyf/ask_alyf/tools.py:745
+#: ask_alyf/ask_alyf/tools.py:710
 msgid "Reference name is required."
 msgstr "参照名は必須です。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:703
+#: ask_alyf/public/js/ask_alyf.bundle.js:926
 msgid "Reject"
 msgstr "拒否"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:720
+#: ask_alyf/public/js/ask_alyf.bundle.js:943
 msgid "Reject all"
 msgstr "すべて拒否"
 
@@ -1361,12 +1351,12 @@ msgstr "名前変更の提案には修正が必要です。"
 msgid "Rename {0} {1} to {2}"
 msgstr "{0} {1} の名前を {2} に変更"
 
-#: ask_alyf/ask_alyf/agent.py:150
+#: ask_alyf/ask_alyf/agent.py:155
 #, python-brace-format
 msgid "Renaming {0}"
 msgstr "{0} の名前を変更中"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:763
+#: ask_alyf/public/js/ask_alyf.bundle.js:986
 msgid "Resize chat window"
 msgstr "チャットウィンドウのサイズを変更"
 
@@ -1374,73 +1364,73 @@ msgstr "チャットウィンドウのサイズを変更"
 msgid "Reverted."
 msgstr "元に戻しました。"
 
-#: ask_alyf/ask_alyf/toolset.py:1107
+#: ask_alyf/ask_alyf/toolset.py:1108
 msgid "Route action needs correction."
 msgstr "ルートアクションを修正する必要があります。"
 
-#: ask_alyf/ask_alyf/tools.py:1694
+#: ask_alyf/ask_alyf/tools.py:1614
 #, python-brace-format
 msgid "Route part #{0} must be a non-empty string."
 msgstr "ルート部分 #{0} は空でない文字列である必要があります。"
 
-#: ask_alyf/ask_alyf/agent.py:114
+#: ask_alyf/ask_alyf/agent.py:119
 msgid "Running a database query"
 msgstr "データベースクエリを実行中"
 
-#: ask_alyf/ask_alyf/agent.py:154
+#: ask_alyf/ask_alyf/agent.py:159
 #, python-brace-format
 msgid "Running {0}"
 msgstr "{0} を実行中"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:149
 msgid "Same as Chat"
 msgstr "チャットと同じ"
 
-#: ask_alyf/ask_alyf/agent.py:116
+#: ask_alyf/ask_alyf/agent.py:121
 msgid "Saving instructions"
 msgstr "指示を保存中"
 
-#: ask_alyf/ask_alyf/toolset.py:1152
+#: ask_alyf/ask_alyf/toolset.py:1174
 msgid "Scroll action needs correction."
 msgstr "スクロールアクションを修正する必要があります。"
 
-#: ask_alyf/ask_alyf/toolset.py:1150
+#: ask_alyf/ask_alyf/toolset.py:1172
 #, python-brace-format
 msgid "Scroll to field {0}"
 msgstr "フィールド {0} へスクロール"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2385
+#: ask_alyf/public/js/ask_alyf.bundle.js:2615
 msgid "Scrolling to fields is not available on this form."
 msgstr "このフォームではフィールドへのスクロールは利用できません。"
 
-#: ask_alyf/ask_alyf/agent.py:196
+#: ask_alyf/ask_alyf/agent.py:199
 #, python-brace-format
 msgid "Searching for \"{0}\""
 msgstr "「{0}」を検索中"
 
-#: ask_alyf/ask_alyf/agent.py:194
+#: ask_alyf/ask_alyf/agent.py:197
 #, python-brace-format
 msgid "Searching for \"{0}\" in {1}"
 msgstr "{1} で「{0}」を検索中"
 
-#: ask_alyf/ask_alyf/agent.py:127
+#: ask_alyf/ask_alyf/agent.py:132
 msgid "Searching the documentation"
 msgstr "ドキュメントを検索中"
 
-#: ask_alyf/ask_alyf/agent.py:129
+#: ask_alyf/ask_alyf/agent.py:134
 msgid "Searching the source code"
 msgstr "ソースコードを検索中"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1452
+#: ask_alyf/public/js/ask_alyf.bundle.js:1678
 msgid "Selling"
 msgstr "販売"
 
-#: ask_alyf/ask_alyf/toolset.py:1187
+#: ask_alyf/ask_alyf/toolset.py:1209
 msgid "Set field action needs correction."
 msgstr "フィールド設定アクションを修正する必要があります。"
 
-#: ask_alyf/ask_alyf/toolset.py:1185
+#: ask_alyf/ask_alyf/toolset.py:1207
 #, python-brace-format
 msgid "Set field {0} on current form"
 msgstr "現在のフォームでフィールド {0} を設定"
@@ -1454,39 +1444,39 @@ msgstr "値設定の提案を修正する必要があります。"
 msgid "Set {0} on {1} {2}"
 msgstr "{1} {2} に {0} を設定"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:398
+#: ask_alyf/public/js/ask_alyf.bundle.js:428
 msgid "Show all"
 msgstr "すべて表示"
 
-#: ask_alyf/ask_alyf/toolset.py:1253
+#: ask_alyf/ask_alyf/toolset.py:1275
 msgid "Show chart"
 msgstr "チャートを表示"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1481
+#: ask_alyf/public/js/ask_alyf.bundle.js:1707
 msgid "Show employee headcount by department as a chart"
 msgstr "部門別の従業員数をチャートで表示"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1500
+#: ask_alyf/public/js/ask_alyf.bundle.js:1726
 msgid "Show me open Work Orders and their status"
 msgstr "オープンな作業指示とそのステータスを表示"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1526
+#: ask_alyf/public/js/ask_alyf.bundle.js:1752
 msgid "Show me the top 10 DocTypes by record count"
 msgstr "レコード数順の上位 10 件の DocTypes を表示"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1473
+#: ask_alyf/public/js/ask_alyf.bundle.js:1699
 msgid "Show me unpaid Sales Invoices older than 30 days"
 msgstr "30 日以上経過した未払いの販売請求書を表示"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1518
+#: ask_alyf/public/js/ask_alyf.bundle.js:1744
 msgid "Show me unresolved issues from this week"
 msgstr "今週の未解決の問題を表示してください"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1508
+#: ask_alyf/public/js/ask_alyf.bundle.js:1734
 msgid "Show project progress as a chart"
 msgstr "プロジェクトの進捗をチャートで表示してください"
 
-#: ask_alyf/ask_alyf/toolset.py:1253
+#: ask_alyf/ask_alyf/toolset.py:1275
 #, python-brace-format
 msgid "Show {0} charts"
 msgstr "{0} 件のチャートを表示"
@@ -1517,9 +1507,24 @@ msgstr "スキルの提案には修正が必要です。"
 msgid "Skill title is required."
 msgstr "スキルのタイトルは必須です。"
 
-#: ask_alyf/ask_alyf/tools.py:1430
+#: ask_alyf/ask_alyf/tools.py:1350
 msgid "Some rows failed."
 msgstr "一部の行が失敗しました。"
+
+#: ask_alyf/public/js/ask_alyf.bundle.js:800
+#, python-brace-format
+msgid "Sort by {0}"
+msgstr "{0}で並べ替え"
+
+#: ask_alyf/public/js/ask_alyf.bundle.js:795
+#, python-brace-format
+msgid "Sorted ascending by {0}"
+msgstr "{0}の昇順"
+
+#: ask_alyf/public/js/ask_alyf.bundle.js:798
+#, python-brace-format
+msgid "Sorted descending by {0}"
+msgstr "{0}の降順"
 
 #: ask_alyf/ask_alyf/deep_agent_backend.py:39
 msgid "Source code is read-only"
@@ -1529,17 +1534,17 @@ msgstr "ソースコードは読み取り専用です"
 msgid "Source file path is required"
 msgstr "ソースファイルのパスは必須です"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:770
+#: ask_alyf/public/js/ask_alyf.bundle.js:993
 msgid "Start a new conversation"
 msgstr "新しい会話を開始"
 
 #. Description of the 'Chat Model' (Autocomplete) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:69
 msgid "Start typing to choose a model. Available models are loaded from the configured provider."
 msgstr "モデルを選択するには入力を開始してください。利用可能なモデルは設定されたプロバイダーから読み込まれます。"
 
-#: ask_alyf/ask_alyf/api.py:909
+#: ask_alyf/ask_alyf/api.py:914
 msgid "Status must be one of success, failed, or rejected."
 msgstr "ステータスは success、failed、rejected のいずれかである必要があります。"
 
@@ -1547,34 +1552,19 @@ msgstr "ステータスは success、failed、rejected のいずれかである�
 msgid "Still generating..."
 msgstr "生成中..."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1488
+#: ask_alyf/public/js/ask_alyf.bundle.js:1714
 msgid "Stock"
 msgstr "在庫"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1792
+#: ask_alyf/public/js/ask_alyf.bundle.js:2018
 msgid "Stop this run"
 msgstr "この実行を停止"
 
-#: ask_alyf/ask_alyf/api.py:629
+#: ask_alyf/ask_alyf/api.py:631
 msgid "Stopped. Send a message to pick up from here."
 msgstr "停止しました。ここから再開するにはメッセージを送信してください。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:682
-#, python-brace-format
-msgid "Sort by {0}"
-msgstr "{0}で並べ替え"
-
-#: ask_alyf/public/js/ask_alyf.bundle.js:677
-#, python-brace-format
-msgid "Sorted ascending by {0}"
-msgstr "{0}の昇順"
-
-#: ask_alyf/public/js/ask_alyf.bundle.js:680
-#, python-brace-format
-msgid "Sorted descending by {0}"
-msgstr "{0}の降順"
-
-#: ask_alyf/public/js/ask_alyf.bundle.js:1918
+#: ask_alyf/public/js/ask_alyf.bundle.js:2039
 msgid "Stopping..."
 msgstr "停止中..."
 
@@ -1587,27 +1577,31 @@ msgstr "送信の提案には修正が必要です。"
 msgid "Submit {0} {1}"
 msgstr "{0} {1} を送信"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1515
+#: ask_alyf/public/js/ask_alyf.bundle.js:1741
 msgid "Support"
 msgstr "サポート"
 
 #. Label of a Phone field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:96
 msgid "Support Phone Number"
 msgstr "サポート電話番号"
 
 #. Label of a Code field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:84
 msgid "System Prompt"
 msgstr "システムプロンプト"
 
+#: ask_alyf/public/js/ask_alyf.bundle.js:763
+msgid "Table pagination"
+msgstr "表のページ送り"
+
 #. Label of a Data field in DocType 'Ask ALYF Checkpoint Write'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json:44
 msgid "Task ID"
 msgstr "タスクID"
 
 #. Label of a Data field in DocType 'Ask ALYF Checkpoint Write'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json:61
 msgid "Task Path"
 msgstr "タスクパス"
 
@@ -1615,7 +1609,7 @@ msgstr "タスクパス"
 msgid "That confirmation did not match this operation. Propose it again on its own."
 msgstr "その確認はこの操作と一致しませんでした。単独で再度提案してください。"
 
-#: ask_alyf/ask_alyf/tools.py:1110
+#: ask_alyf/ask_alyf/tools.py:1030
 msgid "The Compendium app is not installed."
 msgstr "Compendium アプリがインストールされていません。"
 
@@ -1623,44 +1617,44 @@ msgstr "Compendium アプリがインストールされていません。"
 msgid "The action could not be completed."
 msgstr "アクションを完了できませんでした。"
 
-#: ask_alyf/ask_alyf/api.py:532 ask_alyf/ask_alyf/api.py:562
+#: ask_alyf/ask_alyf/api.py:534 ask_alyf/ask_alyf/api.py:564
 msgid "The background job does not match this message."
 msgstr "バックグラウンドジョブがこのメッセージと一致しません。"
 
-#: ask_alyf/ask_alyf/api.py:530 ask_alyf/ask_alyf/api.py:558
-#: ask_alyf/ask_alyf/api.py:584
+#: ask_alyf/ask_alyf/api.py:532 ask_alyf/ask_alyf/api.py:560
+#: ask_alyf/ask_alyf/api.py:586
 msgid "The message could not be found in this conversation."
 msgstr "この会話内にメッセージが見つかりませんでした。"
 
-#: ask_alyf/ask_alyf/agent.py:594
+#: ask_alyf/ask_alyf/agent.py:738
 msgid "The operation was completed, but the follow-up response could not be generated."
 msgstr "操作は完了しましたが、後続の応答を生成できませんでした。"
 
-#: ask_alyf/ask_alyf/api.py:903
+#: ask_alyf/ask_alyf/api.py:908
 msgid "The pending operation is not a frontend action."
 msgstr "保留中の操作はフロントエンドアクションではありません。"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:242
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:260
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support Reasoning Effort ({1})."
 msgstr "選択されたチャットモデル ({0}) は推論の強度 ({1}) をサポートしていません。"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:238
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:257
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support Reasoning Effort ({1}). Supported values: {2}."
 msgstr "選択されたチャットモデル ({0}) は推論の強度 ({1}) をサポートしていません。サポートされている値: {2}。"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:99
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:111
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support function calling."
 msgstr "選択されたチャットモデル ({0}) は関数呼び出しをサポートしていません。"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:107
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:122
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support vision. Choose a vision-capable chat model or configure a separate vision model."
 msgstr "選択されたチャットモデル ({0}) は画像認識をサポートしていません。画像認識に対応したチャットモデルを選択するか、別のビジョンモデルを設定してください。"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:116
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:130
 #, python-brace-format
 msgid "The selected Vision Model ({0}) does not support vision."
 msgstr "選択されたビジョンモデル ({0}) は画像認識をサポートしていません。"
@@ -1669,97 +1663,99 @@ msgstr "選択されたビジョンモデル ({0}) は画像認識をサポー�
 msgid "The user rejected this operation."
 msgstr "ユーザーがこの操作を拒否しました。"
 
-#: ask_alyf/ask_alyf/api.py:897
+#: ask_alyf/ask_alyf/api.py:902
 msgid "There is no pending frontend action to resolve."
 msgstr "解決すべき保留中のフロントエンドアクションはありません。"
 
-#: ask_alyf/ask_alyf/api.py:728
+#: ask_alyf/ask_alyf/api.py:733
 msgid "There is no pending operation to confirm."
 msgstr "確認すべき保留中の操作はありません。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:911
+#: ask_alyf/public/js/ask_alyf.bundle.js:1134
 msgid "Thinking..."
 msgstr "考えています..."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:654
-msgid "Table pagination"
-msgstr "表のページ送り"
 #: ask_alyf/public/js/field_agent.js:203
 msgid "This is taking a moment..."
 msgstr "少し時間がかかっています..."
 
 #. Label of a Data field in DocType 'Ask ALYF Checkpoint'
 #. Label of a Data field in DocType 'Ask ALYF Checkpoint Write'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json:23
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json:24
 msgid "Thread ID"
 msgstr "スレッドID"
 
-#: ask_alyf/ask_alyf/tools.py:1538
+#: ask_alyf/ask_alyf/tools.py:1458
 msgid "Too many chart datasets."
 msgstr "チャートのデータセットが多すぎます。"
 
-#: ask_alyf/ask_alyf/tools.py:1519
+#: ask_alyf/ask_alyf/tools.py:1439
 msgid "Too many chart labels."
 msgstr "チャートのラベルが多すぎます。"
 
-#: ask_alyf/ask_alyf/tools.py:1665
+#: ask_alyf/ask_alyf/tools.py:1585
 msgid "Too many charts in one request."
 msgstr "1つのリクエストにチャートが多すぎます。"
 
-#: ask_alyf/ask_alyf/agent.py:112
+#. Label of a Tab Break field in DocType 'Ask ALYF Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:189
+msgid "Tracing"
+msgstr "トレーシング"
+
+#: ask_alyf/ask_alyf/agent.py:117
 msgid "Translating labels"
 msgstr "ラベルを翻訳しています"
 
-#: ask_alyf/ask_alyf/tools.py:1268
+#: ask_alyf/ask_alyf/tools.py:1188
 msgid "Unknown error."
 msgstr "不明なエラー。"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:183
-#, python-brace-format
-msgid "Unsupported LLM provider: {0}"
-msgstr "サポートされていないLLMプロバイダー: {0}"
-
-#: ask_alyf/ask_alyf/tools.py:1369
+#: ask_alyf/ask_alyf/tools.py:1289
 #, python-brace-format
 msgid "Unsupported action '{0}'."
 msgstr "サポートされていないアクション '{0}'。"
 
-#: ask_alyf/ask_alyf/tools.py:945
+#: ask_alyf/ask_alyf/tools.py:865
 #, python-brace-format
 msgid "Unsupported file type '{0}'. Supported types: PDF, PNG, JPG, GIF, WebP."
 msgstr "サポートされていないファイルタイプ '{0}'。サポートされるタイプ: PDF、PNG、JPG、GIF、WebP。"
 
-#: ask_alyf/ask_alyf/tools.py:1680 ask_alyf/ask_alyf/tools.py:1743
+#: ask_alyf/ask_alyf/tools.py:1600 ask_alyf/ask_alyf/tools.py:1674
 #, python-brace-format
 msgid "Unsupported frontend action '{0}'."
 msgstr "サポートされていないフロントエンドアクション '{0}'。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2414
+#: ask_alyf/public/js/ask_alyf.bundle.js:2644
 #, python-brace-format
 msgid "Unsupported frontend action: {0}"
 msgstr "サポートされていないフロントエンドアクション: {0}"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:171
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:189
 #, python-brace-format
 msgid "Unsupported model configuration: {0}"
 msgstr "サポートされていないモデル構成: {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1210 ask_alyf/ask_alyf/tools.py:1230
+#: ask_alyf/ask_alyf/tools.py:1130 ask_alyf/ask_alyf/tools.py:1150
 #, python-brace-format
 msgid "Unsupported operation kind '{0}'."
 msgstr "サポートされていない操作の種類 '{0}'。"
 
-#: ask_alyf/ask_alyf/tools.py:1579
+#: ask_alyf/ask_alyf/tools.py:1499
 msgid "Unsupported or missing chart type."
 msgstr "サポートされていない、または不足しているチャートタイプ。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1427
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:142
+#, python-brace-format
+msgid "Unsupported {0}: {1}"
+msgstr "サポートされていない{0}: {1}"
+
+#: ask_alyf/public/js/ask_alyf.bundle.js:1653
 msgid "Untitled conversation"
 msgstr "無題の会話"
 
 #. Title of an Onboarding Step
-#: ask_alyf/ask_alyf/onboarding_step/update_ask_alyf_settings/update_ask_alyf_settings.json
+#: ask_alyf/ask_alyf/onboarding_step/update_ask_alyf_settings/update_ask_alyf_settings.json:18
 msgid "Update Ask ALYF Settings"
 msgstr "Ask ALYF 設定を更新"
 
@@ -1773,239 +1769,207 @@ msgid "Update {0} {1}"
 msgstr "{0} {1} を更新"
 
 #. Label of a Long Text field in DocType 'Ask ALYF Checkpoint Write'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json:71
 msgid "Value Data (base64)"
 msgstr "値データ (base64)"
 
 #. Label of a Data field in DocType 'Ask ALYF Checkpoint Write'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint_write/ask_alyf_checkpoint_write.json:66
 msgid "Value Type"
 msgstr "値の型"
 
 #. Label of a Password field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:170
 msgid "Vision API Key"
 msgstr "Vision API キー"
 
 #. Label of a Data field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:164
 msgid "Vision Base URL"
 msgstr "Vision ベース URL"
 
-#. Label of a Select field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:155
 msgid "Vision LLM Provider"
 msgstr "Vision LLM プロバイダー"
 
 #. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:176
 msgid "Vision Model"
 msgstr "Vision モデル"
 
 #. Label of a Tab Break field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:143
 msgid "Vision Provider"
 msgstr "Vision プロバイダー"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:823
-#: ask_alyf/public/js/ask_alyf.bundle.js:825
+#: ask_alyf/public/js/ask_alyf.bundle.js:1046
+#: ask_alyf/public/js/ask_alyf.bundle.js:1048
 msgid "Voice input"
 msgstr "音声入力"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2911
+#: ask_alyf/public/js/ask_alyf.bundle.js:3141
 #, python-brace-format
 msgid "Voice input language: {0}"
 msgstr "音声入力言語: {0}"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2073
+#: ask_alyf/public/js/ask_alyf.bundle.js:2299
 msgid "Waiting for response..."
 msgstr "応答を待っています..."
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1455
+#: ask_alyf/public/js/ask_alyf.bundle.js:1681
 msgid "What Sales Orders are pending delivery?"
 msgstr "配送待ちの販売オーダーは何ですか？"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1527
+#: ask_alyf/public/js/ask_alyf.bundle.js:1753
 msgid "What are the recent Error Logs?"
 msgstr "最近の Error Logs は何ですか？"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1509
+#: ask_alyf/public/js/ask_alyf.bundle.js:1735
 msgid "What open tasks are assigned to me?"
 msgstr "私に割り当てられているオープンなタスクは何ですか？"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1492
+#: ask_alyf/public/js/ask_alyf.bundle.js:1718
 msgid "What were the top 10 most moved items this month?"
 msgstr "今月最も動いた上位10アイテムは何でしたか？"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1519
+#: ask_alyf/public/js/ask_alyf.bundle.js:1745
 msgid "What's the average resolution time for issues?"
 msgstr "Issues の平均解決時間はどれくらいですか？"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1474
+#: ask_alyf/public/js/ask_alyf.bundle.js:1700
 msgid "What's the total outstanding receivables?"
 msgstr "未収金の合計はいくらですか？"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1464
+#: ask_alyf/public/js/ask_alyf.bundle.js:1690
 msgid "Which Purchase Orders are overdue?"
 msgstr "期限超過の購買オーダーはどれですか？"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1482
+#: ask_alyf/public/js/ask_alyf.bundle.js:1708
 msgid "Which employees are on leave today?"
 msgstr "今日休暇中の従業員は誰ですか？"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1491
+#: ask_alyf/public/js/ask_alyf.bundle.js:1717
 msgid "Which items are below their reorder level?"
 msgstr "再発注レベルを下回っているアイテムはどれですか？"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1510
+#: ask_alyf/public/js/ask_alyf.bundle.js:1736
 msgid "Which project tasks are overdue?"
 msgstr "期限超過のプロジェクトタスクはどれですか？"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1528
+#: ask_alyf/public/js/ask_alyf.bundle.js:1754
 msgid "Which users logged in today?"
 msgstr "本日ログインしたユーザーは誰ですか？"
 
-#: ask_alyf/ask_alyf/api.py:364 ask_alyf/ask_alyf/api.py:376
-#: ask_alyf/ask_alyf/api.py:393 ask_alyf/ask_alyf/api.py:423
-#: ask_alyf/ask_alyf/api.py:449 ask_alyf/ask_alyf/api.py:517
-#: ask_alyf/ask_alyf/api.py:541 ask_alyf/ask_alyf/api.py:718
-#: ask_alyf/ask_alyf/api.py:786 ask_alyf/ask_alyf/api.py:891
-#: ask_alyf/ask_alyf/api.py:1010 ask_alyf/ask_alyf/api.py:1048
+#: ask_alyf/ask_alyf/api.py:366 ask_alyf/ask_alyf/api.py:378
+#: ask_alyf/ask_alyf/api.py:395 ask_alyf/ask_alyf/api.py:425
+#: ask_alyf/ask_alyf/api.py:451 ask_alyf/ask_alyf/api.py:519
+#: ask_alyf/ask_alyf/api.py:543 ask_alyf/ask_alyf/api.py:723
+#: ask_alyf/ask_alyf/api.py:791 ask_alyf/ask_alyf/api.py:896
+#: ask_alyf/ask_alyf/api.py:1020 ask_alyf/ask_alyf/api.py:1058
 msgid "You do not have access to Ask ALYF."
 msgstr "Ask ALYF へのアクセス権限がありません。"
 
-#: ask_alyf/ask_alyf/api.py:1017
+#: ask_alyf/ask_alyf/api.py:1027
 #, python-brace-format
 msgid "You do not have read permission on {0}."
 msgstr "{0} に対する読み取り権限がありません。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2852
+#: ask_alyf/public/js/ask_alyf.bundle.js:3082
 msgid "Your browser does not support voice input."
 msgstr "お使いのブラウザは音声入力に対応していません。"
 
-#: ask_alyf/ask_alyf/agent.py:154
+#: ask_alyf/ask_alyf/agent.py:159
 msgid "an action"
 msgstr "アクション"
 
-#: ask_alyf/ask_alyf/agent.py:131
+#: ask_alyf/ask_alyf/agent.py:136
 msgid "assistant"
 msgstr "アシスタント"
 
-#: ask_alyf/ask_alyf/api.py:862
+#: ask_alyf/ask_alyf/api.py:867
 msgid "chart"
 msgstr "グラフ"
 
 #. Description of a DocType
-#: ask_alyf/ask_alyf/doctype/ask_alyf_skill/ask_alyf_skill.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_skill/ask_alyf_skill.json:6
 msgid "debug session"
 msgstr "デバッグセッション"
 
-#: ask_alyf/ask_alyf/agent.py:93
+#: ask_alyf/ask_alyf/agent.py:98
 msgid "doctype"
 msgstr "DocType"
 
-#: ask_alyf/ask_alyf/api.py:942
+#: ask_alyf/ask_alyf/api.py:947
 msgid "frontend action"
 msgstr "フロントエンドアクション"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
 msgid "high"
 msgstr "高"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
 msgid "low"
 msgstr "低"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
 msgid "max"
 msgstr "最大"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
 msgid "medium"
 msgstr "中"
 
-#: ask_alyf/ask_alyf/tools.py:1425
+#: ask_alyf/ask_alyf/tools.py:1345
 #, python-brace-format
 msgid "row {0}"
 msgstr "行 {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1423
+#: ask_alyf/ask_alyf/tools.py:1343
 #, python-brace-format
 msgid "row {0}: {1}"
 msgstr "行 {0}: {1}"
 
-#: ask_alyf/ask_alyf/toolset.py:1105
+#: ask_alyf/ask_alyf/toolset.py:1106
 msgid "target route"
 msgstr "ターゲットルート"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
 msgid "xhigh"
 msgstr "超高"
 
-#: ask_alyf/ask_alyf/tools.py:997
+#: ask_alyf/ask_alyf/tools.py:917
 #, python-brace-format
 msgid "{0} '{1}' was not found."
 msgstr "{0} '{1}' は見つかりませんでした。"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:371
+#: ask_alyf/public/js/ask_alyf.bundle.js:401
 #, python-brace-format
 msgid "{0} failed"
 msgstr "{0} 件失敗"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2322
+#: ask_alyf/public/js/ask_alyf.bundle.js:2548
 #, python-brace-format
 msgid "{0} items"
 msgstr "{0} 件"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:2316
+#: ask_alyf/public/js/ask_alyf.bundle.js:2542
 #, python-brace-format
 msgid "{0} rows"
 msgstr "{0} 行"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:302
+#: ask_alyf/public/js/ask_alyf.bundle.js:344
 #, python-brace-format
 msgid "{0} steps"
 msgstr "{0} ステップ"
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:998
-msgid "Ask ALYF uses AI and can make mistakes, including with numbers and information about people."
-msgstr "Ask ALYF は AI を利用しており、数値や人物に関する情報などについて誤りを犯す可能性があります。"
-
-#. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
-msgid "Enable Tracing"
-msgstr "トレーシングを有効にする"
-
-#. Label of a Password field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
-msgid "LangSmith API Key"
-msgstr "LangSmith API キー"
-
-#. Label of a Data field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
-msgid "LangSmith Endpoint"
-msgstr "LangSmith エンドポイント"
-
-#. Label of a Data field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
-msgid "LangSmith Project"
-msgstr "LangSmith プロジェクト"
-
-#: ask_alyf/public/js/ask_alyf.bundle.js:2191
-msgid "Sending..."
-msgstr "送信中..."
-
-#. Label of a Tab Break field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json
-msgid "Tracing"
-msgstr "トレーシング"
