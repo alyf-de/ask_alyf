@@ -639,12 +639,19 @@ def process_message_job(
 		document_extractions = None
 		attached_files = None
 		tool_calls = None
-	except Exception:
-		frappe.log_error(
+	except Exception as exc:
+		error_log = frappe.log_error(
 			"Ask ALYF Agent Error", frappe.get_traceback()
 		)  # traceback intentionally without context
 		frappe.clear_messages()
-		response = _("I hit an error while processing that request. Please try again.")
+		# Only the exception type is safe to show to the user; its message
+		# can carry provider or credential detail, which belongs in the
+		# Error Log (referenced by name so support can find the traceback).
+		response = _(
+			"I hit an error while processing that request. Please try again. (Error: {0})"
+		).format(type(exc).__name__)
+		if isinstance(error_log, str) and error_log:
+			response += " " + _("Error Log reference: {0}.").format(error_log)
 		pending_operations = []
 		document_extractions = None
 		attached_files = None
