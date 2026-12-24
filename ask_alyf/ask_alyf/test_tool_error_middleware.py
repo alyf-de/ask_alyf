@@ -135,13 +135,16 @@ class UnitTestToolErrorMiddleware(UnitTestCase):
 			side_effect=RuntimeError("secret internal detail"),
 		):
 			with patch("ask_alyf.ask_alyf.api.frappe.publish_realtime"):
-				api.process_message_job(
-					conversation_name=conversation.name,
-					message="Break please",
-					mode=api.MODE_ASK,
-					context_data={},
-					user_message_id=user_message["id"],
-				)
+				with patch(
+					"ask_alyf.ask_alyf.api.frappe.log_error", return_value="TEST-ERROR-LOG-1"
+				):
+					api.process_message_job(
+						conversation_name=conversation.name,
+						message="Break please",
+						mode=api.MODE_ASK,
+						context_data={},
+						user_message_id=user_message["id"],
+					)
 
 		conversation.reload()
 		messages = loads(conversation.messages_json, [])
@@ -150,6 +153,11 @@ class UnitTestToolErrorMiddleware(UnitTestCase):
 		self.assertEqual(assistant["role"], "assistant")
 		self.assertEqual(
 			assistant["content"],
-			_("I hit an error while processing that request. Please try again."),
+			_(
+				"I hit an error while processing that request. Please try again. (Error: {0})"
+			).format("RuntimeError")
+			+ " "
+			+ _("Error Log reference: {0}.").format("TEST-ERROR-LOG-1"),
 		)
+		self.assertIn("RuntimeError", assistant["content"])
 		self.assertNotIn("secret", assistant["content"])
