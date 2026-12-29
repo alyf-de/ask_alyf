@@ -123,6 +123,12 @@ def ensure_code_search_enabled():
 		frappe.throw(_("Code search is disabled in Ask ALYF Settings."))
 
 
+def ensure_method_calls_allowed():
+	settings = get_settings()
+	if not settings.are_method_calls_allowed():
+		frappe.throw(_("Method calls are disabled in Ask ALYF Settings."))
+
+
 def is_path_within(base_path: Path, target_path: Path) -> bool:
 	return base_path == target_path or base_path in target_path.parents
 
@@ -1281,6 +1287,7 @@ def execute_action(action: dict[str, Any]) -> dict[str, Any]:
 		return attached.as_dict()
 
 	if action_type == "run_method":
+		ensure_method_calls_allowed()
 		method_path = action["method"]
 		method = frappe.get_attr(method_path)
 		frappe.is_whitelisted(method)

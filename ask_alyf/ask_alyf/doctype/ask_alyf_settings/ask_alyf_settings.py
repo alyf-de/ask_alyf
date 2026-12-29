@@ -80,6 +80,7 @@ class AskALYFSettings(Document):
 		allow_conversation_deletion: DF.Check
 		allow_field_agent: DF.Check
 		allow_file_upload: DF.Check
+		allow_method_calls: DF.Check
 		api_key: DF.Password | None
 		base_url: DF.Data | None
 		enable_tracing: DF.Check
@@ -102,6 +103,9 @@ class AskALYFSettings(Document):
 
 	def is_code_search_enabled(self) -> bool:
 		return bool(self.allow_code_search)
+
+	def are_method_calls_allowed(self) -> bool:
+		return bool(self.allow_method_calls)
 
 	def validate(self):
 		self.validate_llm_providers()

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ask ALYF VERSION\n"
 "Report-Msgid-Bugs-To: hallo@alyf.de\n"
-"POT-Creation-Date: 2026-12-18 00:59+0053\n"
+"POT-Creation-Date: 2026-12-29 22:48+0053\n"
 "PO-Revision-Date: 2026-05-02 19:04+0053\n"
 "Last-Translator: hallo@alyf.de\n"
 "Language: ru\n"
@@ -24,7 +24,7 @@ msgstr "1 шаг"
 
 #. Label of a Tab Break field in DocType 'Ask ALYF Settings'
 #. Label of a Tab Break field in DocType 'Ask ALYF Skill'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:128
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:129
 #: ask_alyf/ask_alyf/doctype/ask_alyf_skill/ask_alyf_skill.json:34
 msgid "Access"
 msgstr "Доступ"
@@ -37,32 +37,32 @@ msgstr "Доступ к скрытым путям не разрешён"
 msgid "Accounts"
 msgstr "Учёт"
 
-#: ask_alyf/ask_alyf/tools.py:1397
+#: ask_alyf/ask_alyf/tools.py:1404
 msgid "Action field 'args' must be an object."
 msgstr "Поле действия 'args' должно быть объектом."
 
-#: ask_alyf/ask_alyf/tools.py:1363 ask_alyf/ask_alyf/tools.py:1374
+#: ask_alyf/ask_alyf/tools.py:1370 ask_alyf/ask_alyf/tools.py:1381
 msgid "Action field 'doctype' is required."
 msgstr "Поле действия 'doctype' обязательно."
 
-#: ask_alyf/ask_alyf/tools.py:1392
+#: ask_alyf/ask_alyf/tools.py:1399
 msgid "Action field 'file_id' is required."
 msgstr "Поле действия 'file_id' обязательно."
 
-#: ask_alyf/ask_alyf/tools.py:1378
+#: ask_alyf/ask_alyf/tools.py:1385
 msgid "Action field 'records' must be a non-empty list."
 msgstr "Поле действия 'records' должно быть непустым списком."
 
-#: ask_alyf/ask_alyf/tools.py:1382
+#: ask_alyf/ask_alyf/tools.py:1389
 #, python-brace-format
 msgid "Action field 'records' row #{0} must be an object."
 msgstr "Строка #{0} поля действия 'records' должна быть объектом."
 
-#: ask_alyf/ask_alyf/tools.py:1367
+#: ask_alyf/ask_alyf/tools.py:1374
 msgid "Action field 'values' must be an object."
 msgstr "Поле действия 'values' должно быть объектом."
 
-#: ask_alyf/ask_alyf/tools.py:1307
+#: ask_alyf/ask_alyf/tools.py:1314
 #, python-brace-format
 msgid "Action field '{0}' must be an object."
 msgstr "Поле действия '{0}' должно быть объектом."
@@ -81,34 +81,45 @@ msgstr "Действие добавления дочерней строки тр
 msgid "Agent"
 msgstr "Агент"
 
-#: ask_alyf/ask_alyf/api.py:157
+#. Description of the 'Allow Method Calls' (Check) field in DocType 'Ask ALYF
+#. Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:219
+msgid "Agent mode can call whitelisted methods after confirmation. These methods can also change Excluded DocTypes."
+msgstr ""
+
+#: ask_alyf/ask_alyf/api.py:158
 msgid "Agent mode is disabled or not available for your user."
 msgstr "Режим агента отключён или недоступен для вашего пользователя."
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:91
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:92
 msgid "Allow Agent Mode"
 msgstr "Разрешить режим агента"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:106
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:107
 msgid "Allow Code Search"
 msgstr "Разрешить поиск по коду"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:118
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:119
 msgid "Allow Conversation Deletion"
 msgstr "Разрешить удаление разговора"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:134
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:135
 msgid "Allow Field Agent"
 msgstr "Разрешить полевого агента"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:112
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:113
 msgid "Allow File Upload"
 msgstr "Разрешить загрузку файлов"
+
+#. Label of a Check field in DocType 'Ask ALYF Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:222
+msgid "Allow Method Calls"
+msgstr ""
 
 #: ask_alyf/ask_alyf/toolset.py:973
 msgid "Amend proposal needs correction."
@@ -124,18 +135,18 @@ msgstr "Внести изменения в {0} {1}"
 msgid "Amending {0}"
 msgstr "Внесение дополнений в {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1355
+#: ask_alyf/ask_alyf/tools.py:1362
 #, python-brace-format
 msgid "And {0} more."
 msgstr "И ещё {0}."
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:100 ask_alyf/ask_alyf/tools.py:152
-#: ask_alyf/ask_alyf/tools.py:975
+#: ask_alyf/ask_alyf/deep_agent_backend.py:100 ask_alyf/ask_alyf/tools.py:158
+#: ask_alyf/ask_alyf/tools.py:981
 #, python-brace-format
 msgid "App '{0}' is not installed."
 msgstr "Приложение '{0}' не установлено."
 
-#: ask_alyf/ask_alyf/tools.py:148 ask_alyf/ask_alyf/tools.py:972
+#: ask_alyf/ask_alyf/tools.py:154 ask_alyf/ask_alyf/tools.py:978
 msgid "App name is required."
 msgstr "Необходимо указать название приложения."
 
@@ -184,7 +195,7 @@ msgstr "Начало работы с Ask ALYF"
 
 #. Name of a DocType
 #. Label of a Link in the Ask ALYF Workspace
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:223
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:232
 #: ask_alyf/ask_alyf/workspace/ask_alyf/ask_alyf.json:27
 msgid "Ask ALYF Settings"
 msgstr "Настройки Ask ALYF"
@@ -205,11 +216,11 @@ msgstr "Пользователь Ask ALYF"
 msgid "Ask ALYF could not finish processing this message. Please try again."
 msgstr "Ask ALYF не смог завершить обработку этого сообщения. Пожалуйста, попробуйте ещё раз."
 
-#: ask_alyf/ask_alyf/api.py:435
+#: ask_alyf/ask_alyf/api.py:436
 msgid "Ask ALYF is still working on a message in this conversation. Stop it or wait for it to finish before deleting."
 msgstr "Ask ALYF всё ещё обрабатывает сообщение в этой беседе. Остановите его или дождитесь завершения перед удалением."
 
-#: ask_alyf/ask_alyf/api.py:465
+#: ask_alyf/ask_alyf/api.py:466
 msgid "Ask ALYF is still working on the previous message in this conversation."
 msgstr "Ask ALYF всё ещё обрабатывает предыдущее сообщение в этой беседе."
 
@@ -302,17 +313,17 @@ msgstr "Предложение об отмене требует исправле
 msgid "Cancel {0} {1}"
 msgstr "Отменить {0} {1}"
 
-#: ask_alyf/ask_alyf/api.py:979
+#: ask_alyf/ask_alyf/api.py:985
 #, python-brace-format
 msgid "Cancelled frontend action: {0}"
 msgstr "Действие интерфейса отменено: {0}"
 
-#: ask_alyf/ask_alyf/api.py:867
+#: ask_alyf/ask_alyf/api.py:873
 #, python-brace-format
 msgid "Cancelled showing chart: {0}."
 msgstr "Отображение диаграммы отменено: {0}."
 
-#: ask_alyf/ask_alyf/api.py:828
+#: ask_alyf/ask_alyf/api.py:834
 #, python-brace-format
 msgid "Cancelled the pending operation: {0}."
 msgstr "Ожидающая операция отменена: {0}."
@@ -325,23 +336,23 @@ msgstr "Предпросмотр изменений"
 msgid "Chart action needs correction."
 msgstr "Действие диаграммы требует исправления."
 
-#: ask_alyf/ask_alyf/tools.py:1529
+#: ask_alyf/ask_alyf/tools.py:1536
 msgid "Chart data must be an object."
 msgstr "Данные диаграммы должны быть объектом."
 
-#: ask_alyf/ask_alyf/tools.py:1455
+#: ask_alyf/ask_alyf/tools.py:1462
 msgid "Chart data requires a non-empty datasets array."
 msgstr "Для данных диаграммы требуется непустой массив наборов данных."
 
-#: ask_alyf/ask_alyf/tools.py:1436
+#: ask_alyf/ask_alyf/tools.py:1443
 msgid "Chart data requires a non-empty labels array."
 msgstr "Для данных диаграммы требуется непустой массив меток."
 
-#: ask_alyf/ask_alyf/tools.py:1515
+#: ask_alyf/ask_alyf/tools.py:1522
 msgid "Chart height is out of range."
 msgstr "Высота диаграммы вне допустимого диапазона."
 
-#: ask_alyf/ask_alyf/tools.py:1445
+#: ask_alyf/ask_alyf/tools.py:1452
 msgid "Chart labels must be numbers or strings."
 msgstr "Метки диаграммы должны быть числами или строками."
 
@@ -370,12 +381,12 @@ msgid "Chart stock value by warehouse"
 msgstr "Диаграмма стоимости запасов по складам"
 
 #. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:72
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:73
 msgid "Chat Model"
 msgstr "Модель чата"
 
 #. Label of a Tab Break field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:123
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:124
 msgid "Chat Provider"
 msgstr "Поставщик чата"
 
@@ -413,7 +424,7 @@ msgstr "Пространство имён контрольной точки"
 msgid "Checkpoint Type"
 msgstr "Тип контрольной точки"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:104 ask_alyf/ask_alyf/tools.py:181
+#: ask_alyf/ask_alyf/deep_agent_backend.py:104 ask_alyf/ask_alyf/tools.py:187
 msgid "Code access is restricted to installed app directories."
 msgstr "Доступ к коду ограничен каталогами установленных приложений."
 
@@ -421,11 +432,11 @@ msgstr "Доступ к коду ограничен каталогами уст�
 msgid "Code search is disabled in Ask ALYF Settings."
 msgstr "Поиск по коду отключен в настройках Ask ALYF."
 
-#: ask_alyf/ask_alyf/agent.py:324
+#: ask_alyf/ask_alyf/agent.py:337
 msgid "Configure a model in Ask ALYF Settings before sending messages."
 msgstr "Настройте модель в настройках Ask ALYF перед отправкой сообщений."
 
-#: ask_alyf/ask_alyf/tools.py:748
+#: ask_alyf/ask_alyf/tools.py:754
 msgid "Configure a vision model in Ask ALYF Settings."
 msgstr "Настройте модель зрения в настройках Ask ALYF."
 
@@ -437,15 +448,15 @@ msgstr "Настройте API-ключ в настройках Ask ALYF пер�
 msgid "Confirm all"
 msgstr "Подтвердить все"
 
-#: ask_alyf/ask_alyf/api.py:745 ask_alyf/public/js/ask_alyf.bundle.js:2730
+#: ask_alyf/ask_alyf/api.py:751 ask_alyf/public/js/ask_alyf.bundle.js:2730
 msgid "Confirming action..."
 msgstr "Подтверждение действия..."
 
-#: ask_alyf/ask_alyf/api.py:428
+#: ask_alyf/ask_alyf/api.py:429
 msgid "Conversation deletion is not allowed."
 msgstr "Удаление бесед не разрешено."
 
-#: ask_alyf/ask_alyf/tools.py:915
+#: ask_alyf/ask_alyf/tools.py:921
 msgid "Conversation name is required."
 msgstr "Имя беседы обязательно."
 
@@ -457,16 +468,16 @@ msgstr "Беседа не найдена. Начните новую беседу
 msgid "Copy as Markdown"
 msgstr "Копировать как Markdown"
 
-#: ask_alyf/ask_alyf/api.py:861
+#: ask_alyf/ask_alyf/api.py:867
 msgid "Could not attach charts to the assistant message."
 msgstr "Не удалось прикрепить диаграммы к сообщению ассистента."
 
-#: ask_alyf/ask_alyf/api.py:775
+#: ask_alyf/ask_alyf/api.py:781
 #, python-brace-format
 msgid "Could not complete the operation: {0}."
 msgstr "Не удалось завершить операцию: {0}."
 
-#: ask_alyf/ask_alyf/api.py:869
+#: ask_alyf/ask_alyf/api.py:875
 msgid "Could not display chart."
 msgstr "Не удалось отобразить диаграмму."
 
@@ -474,7 +485,7 @@ msgstr "Не удалось отобразить диаграмму."
 msgid "Could not download chart."
 msgstr "Не удалось скачать диаграмму."
 
-#: ask_alyf/ask_alyf/tools.py:662
+#: ask_alyf/ask_alyf/tools.py:668
 msgid "Could not extract visual content from the file."
 msgstr "Не удалось извлечь визуальное содержимое из файла."
 
@@ -514,7 +525,7 @@ msgstr "Создать {0}"
 msgid "Create {0} {1} records"
 msgstr "Создать {0} записей {1}"
 
-#: ask_alyf/ask_alyf/tools.py:1319
+#: ask_alyf/ask_alyf/tools.py:1326
 #, python-brace-format
 msgid "Created {0} of {1} {2} records."
 msgstr "Создано {0} из {1} записей {2}."
@@ -534,12 +545,12 @@ msgstr "Текущий документ — {0}, ожидался {1}."
 msgid "Current form is {0}, expected {1}."
 msgstr "Текущая форма — {0}, ожидалась {1}."
 
-#: ask_alyf/ask_alyf/tools.py:1473 ask_alyf/ask_alyf/tools.py:1476
-#: ask_alyf/ask_alyf/tools.py:1479
+#: ask_alyf/ask_alyf/tools.py:1480 ask_alyf/ask_alyf/tools.py:1483
+#: ask_alyf/ask_alyf/tools.py:1486
 msgid "Dataset values must be numeric."
 msgstr "Значения набора данных должны быть числовыми."
 
-#: ask_alyf/ask_alyf/tools.py:1468
+#: ask_alyf/ask_alyf/tools.py:1475
 msgid "Dataset values must match labels length."
 msgstr "Значения набора данных должны соответствовать длине меток."
 
@@ -562,7 +573,7 @@ msgstr "Предложение об удалении требует исправ
 msgid "Delete {0} {1}"
 msgstr "Удалить {0} {1}"
 
-#: ask_alyf/ask_alyf/tools.py:1253
+#: ask_alyf/ask_alyf/tools.py:1259
 #, python-brace-format
 msgid "Deleted {0} {1}"
 msgstr "Удалено {0} {1}"
@@ -571,7 +582,7 @@ msgstr "Удалено {0} {1}"
 msgid "Describe what you want..."
 msgstr "Опишите, что вы хотите..."
 
-#: ask_alyf/ask_alyf/tools.py:300
+#: ask_alyf/ask_alyf/tools.py:306
 #, python-brace-format
 msgid "DocType '{0}' is excluded from Agent mode."
 msgstr "Тип документа '{0}' исключён из режима агента."
@@ -581,23 +592,23 @@ msgstr "Тип документа '{0}' исключён из режима аг�
 msgid "DocType is excluded"
 msgstr "Тип документа исключён"
 
-#: ask_alyf/ask_alyf/tools.py:911
+#: ask_alyf/ask_alyf/tools.py:917
 msgid "DocType is required."
 msgstr "Тип документа обязателен."
 
-#: ask_alyf/ask_alyf/tools.py:828
+#: ask_alyf/ask_alyf/tools.py:834
 msgid "Document extraction did not return text."
 msgstr "Извлечение документа не вернуло текст."
 
-#: ask_alyf/ask_alyf/tools.py:852
+#: ask_alyf/ask_alyf/tools.py:858
 msgid "Document extraction did not return valid JSON."
 msgstr "Извлечение документа не вернуло корректный JSON."
 
-#: ask_alyf/ask_alyf/tools.py:832
+#: ask_alyf/ask_alyf/tools.py:838
 msgid "Document extraction returned an empty response."
 msgstr "Извлечение документа вернуло пустой ответ."
 
-#: ask_alyf/ask_alyf/tools.py:913
+#: ask_alyf/ask_alyf/tools.py:919
 msgid "Document name is required."
 msgstr "Название документа обязательно."
 
@@ -613,28 +624,28 @@ msgstr "Составление черновика..."
 msgid "ERPNext assistant"
 msgstr "Ассистент ERPNext"
 
-#: ask_alyf/ask_alyf/tools.py:1495
+#: ask_alyf/ask_alyf/tools.py:1502
 msgid "Each chart must be an object."
 msgstr "Каждая диаграмма должна быть объектом."
 
-#: ask_alyf/ask_alyf/tools.py:1463
+#: ask_alyf/ask_alyf/tools.py:1470
 msgid "Each dataset must be an object."
 msgstr "Каждый набор данных должен быть объектом."
 
-#: ask_alyf/ask_alyf/tools.py:1466
+#: ask_alyf/ask_alyf/tools.py:1473
 msgid "Each dataset needs a values array."
 msgstr "Каждому набору данных требуется массив значений."
 
-#: ask_alyf/ask_alyf/tools.py:439
+#: ask_alyf/ask_alyf/tools.py:445
 msgid "Each label must be a string."
 msgstr "Каждая метка должна быть строкой."
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:201
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:202
 msgid "Enable Tracing"
 msgstr "Включить трассировку"
 
-#: ask_alyf/ask_alyf/tools.py:557
+#: ask_alyf/ask_alyf/tools.py:563
 msgid "Entry type must be one of any, file, or directory."
 msgstr "Тип записи должен быть одним из: any, file или directory."
 
@@ -644,16 +655,16 @@ msgid "Excluded DocType"
 msgstr "Исключенный DocType"
 
 #. Label of a Table MultiSelect field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:78
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:79
 msgid "Excluded DocTypes"
 msgstr "Исключенные DocTypes"
 
-#: ask_alyf/ask_alyf/api.py:972
+#: ask_alyf/ask_alyf/api.py:978
 #, python-brace-format
 msgid "Executed frontend action: {0}"
 msgstr "Выполнено действие фронтенда: {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1352
+#: ask_alyf/ask_alyf/tools.py:1359
 #, python-brace-format
 msgid "Failed rows: {0}"
 msgstr "Неуспешные строки: {0}"
@@ -690,22 +701,22 @@ msgstr "Не удалось отправить сообщение."
 msgid "Failed to stop the run."
 msgstr "Не удалось остановить выполнение."
 
-#: ask_alyf/ask_alyf/tools.py:1720
+#: ask_alyf/ask_alyf/tools.py:1727
 #, python-brace-format
 msgid "Field '{0}' does not exist in {1}."
 msgstr "Поле '{0}' не существует в {1}."
 
-#: ask_alyf/ask_alyf/tools.py:1696
+#: ask_alyf/ask_alyf/tools.py:1703
 #, python-brace-format
 msgid "Field '{0}' in {1} is a child table ({2}) and must be a list of row objects."
 msgstr "Поле '{0}' в {1} является дочерней таблицей ({2}) и должно быть списком объектов строк."
 
-#: ask_alyf/ask_alyf/tools.py:1704
+#: ask_alyf/ask_alyf/tools.py:1711
 #, python-brace-format
 msgid "Field '{0}' row #{1} in {2} must be an object."
 msgstr "Поле '{0}' строка №{1} в {2} должно быть объектом."
 
-#: ask_alyf/ask_alyf/api.py:1024
+#: ask_alyf/ask_alyf/api.py:1030
 msgid "Field Agent is not enabled."
 msgstr "Полевой Agent не включён."
 
@@ -719,16 +730,16 @@ msgstr "Поле обновлено."
 msgid "Field {0} does not exist on this form."
 msgstr "Поле {0} не существует в этой форме."
 
-#: ask_alyf/ask_alyf/api.py:1077 ask_alyf/ask_alyf/tools.py:688
+#: ask_alyf/ask_alyf/api.py:1083 ask_alyf/ask_alyf/tools.py:694
 #, python-brace-format
 msgid "File '{0}' was not found."
 msgstr "Файл '{0}' не найден."
 
-#: ask_alyf/ask_alyf/tools.py:686
+#: ask_alyf/ask_alyf/tools.py:692
 msgid "File ID is required."
 msgstr "Требуется File ID."
 
-#: ask_alyf/ask_alyf/api.py:1062
+#: ask_alyf/ask_alyf/api.py:1068
 msgid "File upload is not enabled."
 msgstr "Загрузка файлов не включена."
 
@@ -746,63 +757,63 @@ msgstr "Поиск файлов {0}"
 msgid "Finding {0} in {1}"
 msgstr "Поиск файлов {0} в {1}"
 
-#: ask_alyf/ask_alyf/tools.py:1667
+#: ask_alyf/ask_alyf/tools.py:1674
 msgid "Frontend action 'frm_add_child' field 'docname' must be a string."
 msgstr "В действии интерфейса 'frm_add_child' поле 'docname' должно быть строкой."
 
-#: ask_alyf/ask_alyf/tools.py:1665
+#: ask_alyf/ask_alyf/tools.py:1672
 msgid "Frontend action 'frm_add_child' field 'doctype' must be a string."
 msgstr "В действии интерфейса 'frm_add_child' поле 'doctype' должно быть строкой."
 
-#: ask_alyf/ask_alyf/tools.py:1661
+#: ask_alyf/ask_alyf/tools.py:1668
 msgid "Frontend action 'frm_add_child' field 'values' must be an object."
 msgstr "Поле 'values' фронтенд-действия 'frm_add_child' должно быть объектом."
 
-#: ask_alyf/ask_alyf/tools.py:1658
+#: ask_alyf/ask_alyf/tools.py:1665
 msgid "Frontend action 'frm_add_child' requires a fieldname."
 msgstr "Фронтенд-действию 'frm_add_child' требуется имя поля."
 
-#: ask_alyf/ask_alyf/tools.py:1652
+#: ask_alyf/ask_alyf/tools.py:1659
 msgid "Frontend action 'frm_set_value' field 'docname' must be a string."
 msgstr "Поле 'docname' фронтенд-действия 'frm_set_value' должно быть строкой."
 
-#: ask_alyf/ask_alyf/tools.py:1650
+#: ask_alyf/ask_alyf/tools.py:1657
 msgid "Frontend action 'frm_set_value' field 'doctype' must be a string."
 msgstr "Поле 'doctype' фронтенд-действия 'frm_set_value' должно быть строкой."
 
-#: ask_alyf/ask_alyf/tools.py:1646
+#: ask_alyf/ask_alyf/tools.py:1653
 msgid "Frontend action 'frm_set_value' requires a fieldname."
 msgstr "Фронтенд-действию 'frm_set_value' требуется имя поля."
 
-#: ask_alyf/ask_alyf/tools.py:1623
+#: ask_alyf/ask_alyf/tools.py:1630
 msgid "Frontend action 'new_doc' field 'route_options' must be an object."
 msgstr "Поле 'route_options' фронтенд-действия 'new_doc' должно быть объектом."
 
-#: ask_alyf/ask_alyf/tools.py:1620
+#: ask_alyf/ask_alyf/tools.py:1627
 msgid "Frontend action 'new_doc' requires a DocType."
 msgstr "Фронтенд-действию 'new_doc' требуется Тип документа."
 
-#: ask_alyf/ask_alyf/tools.py:1634
+#: ask_alyf/ask_alyf/tools.py:1641
 msgid "Frontend action 'open_prefilled_doc' doc DocType must match."
 msgstr "Тип документа во фронтенд-действии 'open_prefilled_doc' должен совпадать."
 
-#: ask_alyf/ask_alyf/tools.py:1632
+#: ask_alyf/ask_alyf/tools.py:1639
 msgid "Frontend action 'open_prefilled_doc' field 'doc' must be an object."
 msgstr "Поле 'doc' фронтенд-действия 'open_prefilled_doc' должно быть объектом."
 
-#: ask_alyf/ask_alyf/tools.py:1629
+#: ask_alyf/ask_alyf/tools.py:1636
 msgid "Frontend action 'open_prefilled_doc' requires a DocType."
 msgstr "Фронтенд-действию 'open_prefilled_doc' требуется Тип документа."
 
-#: ask_alyf/ask_alyf/tools.py:1640
+#: ask_alyf/ask_alyf/tools.py:1647
 msgid "Frontend action 'scroll_to_field' requires a fieldname."
 msgstr "Фронтенд-действию 'scroll_to_field' требуется имя поля."
 
-#: ask_alyf/ask_alyf/tools.py:1611
+#: ask_alyf/ask_alyf/tools.py:1618
 msgid "Frontend action 'set_route' requires a non-empty route list."
 msgstr "Фронтенд-действию 'set_route' требуется непустой список маршрутов."
 
-#: ask_alyf/ask_alyf/api.py:981
+#: ask_alyf/ask_alyf/api.py:987
 #, python-brace-format
 msgid "Frontend action failed: {0}"
 msgstr "Фронтенд-действие не выполнено: {0}"
@@ -811,21 +822,21 @@ msgstr "Фронтенд-действие не выполнено: {0}"
 msgid "Frontend action is missing a call ID."
 msgstr "У фронтенд-действия отсутствует идентификатор звонка (Call ID)."
 
-#: ask_alyf/ask_alyf/tools.py:1606
+#: ask_alyf/ask_alyf/tools.py:1613
 msgid "Frontend action payload contains an unsafe key."
 msgstr "Полезная нагрузка фронтенд-действия содержит небезопасный ключ."
 
-#: ask_alyf/ask_alyf/tools.py:1603
+#: ask_alyf/ask_alyf/tools.py:1610
 msgid "Frontend action payload must be an object."
 msgstr "Полезная нагрузка фронтенд-действия должна быть объектом."
 
-#: ask_alyf/ask_alyf/tools.py:1148
+#: ask_alyf/ask_alyf/tools.py:1154
 msgid "Frontend actions must be executed in the browser."
 msgstr "Фронтенд-действия должны выполняться в браузере."
 
 #. Description of the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:180
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:181
 msgid "Gemini uses \"high\" for \"xhigh\" and \"max\"."
 msgstr "Gemini использует \"high\" вместо \"xhigh\" и \"max\"."
 
@@ -837,7 +848,7 @@ msgstr "Сгенерировать"
 msgid "Generate with AI"
 msgstr "Сгенерировать с помощью ИИ"
 
-#: ask_alyf/ask_alyf/api.py:808 ask_alyf/ask_alyf/api.py:925
+#: ask_alyf/ask_alyf/api.py:814 ask_alyf/ask_alyf/api.py:931
 msgid "Generating response..."
 msgstr "Создание ответа..."
 
@@ -873,28 +884,28 @@ msgstr "Сколько у меня ожидающих приходных нак�
 msgid "How many quotations were sent this month?"
 msgstr "Сколько коммерческих предложений было отправлено в этом месяце?"
 
-#: ask_alyf/ask_alyf/api.py:646
+#: ask_alyf/ask_alyf/api.py:647
 #: ask_alyf/ask_alyf/test_tool_error_middleware.py:153
 msgid "I hit an error while processing that request. Please try again."
 msgstr "Произошла ошибка при обработке этого запроса. Пожалуйста, попробуйте ещё раз."
 
-#: ask_alyf/ask_alyf/api.py:212 ask_alyf/ask_alyf/api.py:633
+#: ask_alyf/ask_alyf/api.py:213 ask_alyf/ask_alyf/api.py:634
 msgid "I've prepared the operation. Please review and confirm."
 msgstr "Я подготовил операцию. Пожалуйста, проверьте и подтвердите."
 
-#: ask_alyf/ask_alyf/tools.py:1155
+#: ask_alyf/ask_alyf/tools.py:1161
 msgid "Invalid action payload."
 msgstr "Недопустимые данные действия."
 
-#: ask_alyf/ask_alyf/tools.py:1533 ask_alyf/public/js/ask_alyf.bundle.js:2989
+#: ask_alyf/ask_alyf/tools.py:1540 ask_alyf/public/js/ask_alyf.bundle.js:2989
 msgid "Invalid chart data."
 msgstr "Недопустимые данные диаграммы."
 
-#: ask_alyf/ask_alyf/tools.py:1591
+#: ask_alyf/ask_alyf/tools.py:1598
 msgid "Invalid chart specification."
 msgstr "Недопустимая спецификация диаграммы."
 
-#: ask_alyf/ask_alyf/tools.py:1135
+#: ask_alyf/ask_alyf/tools.py:1141
 msgid "Invalid pending operation payload."
 msgstr "Недопустимые данные ожидающей операции."
 
@@ -904,26 +915,26 @@ msgid "Invalid regex pattern: {0}"
 msgstr "Недопустимый шаблон regex: {0}"
 
 #. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:52
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:53
 msgid "LLM Provider"
 msgstr "Поставщик LLM"
 
-#: ask_alyf/ask_alyf/tools.py:434
+#: ask_alyf/ask_alyf/tools.py:440
 msgid "Labels must be provided as a list of strings."
 msgstr "Метки должны быть предоставлены в виде списка строк."
 
 #. Label of a Password field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:194
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:195
 msgid "LangSmith API Key"
 msgstr "API-ключ LangSmith"
 
 #. Label of a Data field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:206
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:207
 msgid "LangSmith Endpoint"
 msgstr "Конечная точка LangSmith"
 
 #. Label of a Data field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:213
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:214
 msgid "LangSmith Project"
 msgstr "Проект LangSmith"
 
@@ -983,12 +994,16 @@ msgstr "Тип метаданных"
 msgid "Method call proposal needs correction."
 msgstr "Предложение вызова метода требует исправления."
 
+#: ask_alyf/ask_alyf/tools.py:129
+msgid "Method calls are disabled in Ask ALYF Settings."
+msgstr ""
+
 #: ask_alyf/public/js/ask_alyf.bundle.js:1610
 #, python-brace-format
 msgid "Mode: {0}"
 msgstr "Режим: {0}"
 
-#: ask_alyf/ask_alyf/tools.py:424
+#: ask_alyf/ask_alyf/tools.py:430
 msgid "Multiple matching files were found. Provide reference_field, file_url, or file_name."
 msgstr "Найдено несколько совпадающих файлов. Укажите reference_field, file_url или file_name."
 
@@ -997,8 +1012,8 @@ msgstr "Найдено несколько совпадающих файлов. �
 msgid "Navigate to {0}"
 msgstr "Перейти к {0}"
 
-#: ask_alyf/ask_alyf/api.py:295 ask_alyf/ask_alyf/api.py:399
-#: ask_alyf/ask_alyf/api.py:476
+#: ask_alyf/ask_alyf/api.py:296 ask_alyf/ask_alyf/api.py:400
+#: ask_alyf/ask_alyf/api.py:477
 msgid "New Conversation"
 msgstr "Новый разговор"
 
@@ -1022,7 +1037,7 @@ msgstr "Активная форма не найдена."
 msgid "No conversations yet."
 msgstr "Пока нет разговоров."
 
-#: ask_alyf/ask_alyf/tools.py:1087
+#: ask_alyf/ask_alyf/tools.py:1093
 #, python-brace-format
 msgid "No documentation URL was found for app '{0}'."
 msgstr "URL-адрес документации для приложения '{0}' не найден."
@@ -1031,48 +1046,48 @@ msgstr "URL-адрес документации для приложения '{0}
 msgid "No form is currently open."
 msgstr "В настоящее время ни одна форма не открыта."
 
-#: ask_alyf/ask_alyf/tools.py:190
+#: ask_alyf/ask_alyf/tools.py:196
 msgid "No installed app code roots were found."
 msgstr "Корни кода установленных приложений не найдены."
 
-#: ask_alyf/ask_alyf/tools.py:420
+#: ask_alyf/ask_alyf/tools.py:426
 msgid "No matching file was found."
 msgstr "Совпадающий файл не найден."
 
-#: ask_alyf/ask_alyf/api.py:248
+#: ask_alyf/ask_alyf/api.py:249
 #, python-brace-format
 msgid "No pending operation matches call_id '{0}'."
 msgstr "Ни одна ожидающая операция не соответствует call_id '{0}'."
 
-#: ask_alyf/ask_alyf/tools.py:1104
+#: ask_alyf/ask_alyf/tools.py:1110
 #, python-brace-format
 msgid "No pyproject.toml was found for app '{0}'."
 msgstr "pyproject.toml для приложения '{0}' не найден."
 
-#: ask_alyf/ask_alyf/tools.py:1002
+#: ask_alyf/ask_alyf/tools.py:1008
 #, python-brace-format
 msgid "No repository URL was found for app '{0}'."
 msgstr "URL-адрес репозитория для приложения '{0}' не найден."
 
-#: ask_alyf/ask_alyf/api.py:1075
+#: ask_alyf/ask_alyf/api.py:1081
 msgid "No valid file provided."
 msgstr "Не предоставлен действительный файл."
 
-#: ask_alyf/ask_alyf/tools.py:992
+#: ask_alyf/ask_alyf/tools.py:998
 #, python-brace-format
 msgid "No version was found for app '{0}'."
 msgstr "Не найдена версия для приложения '{0}'."
 
-#: ask_alyf/ask_alyf/api.py:977
+#: ask_alyf/ask_alyf/api.py:983
 #, python-brace-format
 msgid "Not set: {0}"
 msgstr "Не применено: {0}"
 
 #. Description of the 'Excluded DocTypes' (Table MultiSelect) field in DocType
 #. 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:75
-msgid "One DocType per line. These DocTypes stay read-only in Agent mode."
-msgstr "Один DocType в строке. Эти DocTypes остаются только для чтения в режиме агента."
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:76
+msgid "One DocType per line. Document actions in Agent mode cannot change these DocTypes. This does not apply to method calls."
+msgstr ""
 
 #. Description of a DocType
 #: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json:4
@@ -1084,23 +1099,23 @@ msgstr "Одна контрольная точка LangGraph. Записывае
 msgid "One pending write of a LangGraph checkpoint. Written by FrappeCheckpointSaver, not by users."
 msgstr "Одна ожидающая запись контрольной точки LangGraph. Записывается FrappeCheckpointSaver, а не пользователями."
 
-#: ask_alyf/ask_alyf/tools.py:958
+#: ask_alyf/ask_alyf/tools.py:964
 msgid "Only Administrator and System Manager can run SQL queries."
 msgstr "Только Администратор и Системный менеджер могут выполнять SQL-запросы."
 
-#: ask_alyf/ask_alyf/tools.py:1007
+#: ask_alyf/ask_alyf/tools.py:1013
 msgid "Only GitHub repositories are supported for release lookup."
 msgstr "Для поиска релизов поддерживаются только репозитории GitHub."
 
-#: ask_alyf/ask_alyf/tools.py:961
+#: ask_alyf/ask_alyf/tools.py:967
 msgid "Only a single read-only SQL statement is allowed."
 msgstr "Разрешено только одно SQL-выражение только для чтения."
 
-#: ask_alyf/ask_alyf/api.py:741
+#: ask_alyf/ask_alyf/api.py:742
 msgid "Only backend actions can be confirmed by this endpoint."
 msgstr "Этой конечной точкой могут быть подтверждены только backend actions."
 
-#: ask_alyf/ask_alyf/tools.py:964
+#: ask_alyf/ask_alyf/tools.py:970
 msgid "Only read-only SQL statements are allowed."
 msgstr "Разрешены только SQL-выражения только для чтения."
 
@@ -1139,7 +1154,7 @@ msgstr "Открытие несохранённого {0}"
 #. Description of the 'Base URL' (Data) field in DocType 'Ask ALYF Settings'
 #. Description of the 'Vision Base URL' (Data) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:57
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:58
 msgid "Optional. Overrides the provider's default endpoint, e.g. for OpenAI-compatible APIs."
 msgstr "Необязательно. Переопределяет конечную точку провайдера по умолчанию, например для API, совместимых с OpenAI."
 
@@ -1148,12 +1163,12 @@ msgstr "Необязательно. Переопределяет конечну�
 msgid "Parent Checkpoint ID"
 msgstr "ID родительской контрольной точки"
 
-#: ask_alyf/ask_alyf/tools.py:501
+#: ask_alyf/ask_alyf/tools.py:507
 #, python-brace-format
 msgid "Path '{0}' must point to a file inside an installed app."
 msgstr "Путь '{0}' должен указывать на файл внутри установленного приложения."
 
-#: ask_alyf/ask_alyf/tools.py:263
+#: ask_alyf/ask_alyf/tools.py:269
 #, python-brace-format
 msgid "Path '{0}' was not found in app '{1}'."
 msgstr "Путь '{0}' не найден в приложении '{1}'."
@@ -1163,7 +1178,7 @@ msgstr "Путь '{0}' не найден в приложении '{1}'."
 msgid "Path is not a file: {0}"
 msgstr "Путь не является файлом: {0}"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:93 ask_alyf/ask_alyf/tools.py:212
+#: ask_alyf/ask_alyf/deep_agent_backend.py:93 ask_alyf/ask_alyf/tools.py:218
 msgid "Path must start with an installed app name."
 msgstr "Путь должен начинаться с имени установленного приложения."
 
@@ -1180,7 +1195,7 @@ msgstr "Ожидающая операция"
 msgid "Planning the next steps"
 msgstr "Планирование следующих шагов"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:161
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:165
 msgid "Please configure an API key first and save the settings, then we can fetch available models."
 msgstr "Сначала настройте API-ключ и сохраните настройки, затем мы сможем получить доступные модели."
 
@@ -1272,15 +1287,15 @@ msgstr "Предыдущая страница"
 msgid "Projects"
 msgstr "Проекты"
 
-#: ask_alyf/ask_alyf/tools.py:1582
+#: ask_alyf/ask_alyf/tools.py:1589
 msgid "Provide at least one chart in frappe_charts."
 msgstr "Укажите хотя бы одну диаграмму в frappe_charts."
 
-#: ask_alyf/ask_alyf/tools.py:445
+#: ask_alyf/ask_alyf/tools.py:451
 msgid "Provide at least one label to translate."
 msgstr "Укажите хотя бы одну метку для перевода."
 
-#: ask_alyf/ask_alyf/tools.py:464 ask_alyf/ask_alyf/tools.py:603
+#: ask_alyf/ask_alyf/tools.py:470 ask_alyf/ask_alyf/tools.py:609
 msgid "Query is required."
 msgstr "Запрос обязателен."
 
@@ -1311,13 +1326,13 @@ msgstr "Чтение списка {0}"
 msgid "Reading {0}, lines {1}-{2}"
 msgstr "Чтение {0}, строки {1}-{2}"
 
-#: ask_alyf/ask_alyf/api.py:871 ask_alyf/ask_alyf/api.py:983
+#: ask_alyf/ask_alyf/api.py:877 ask_alyf/ask_alyf/api.py:989
 #, python-brace-format
 msgid "Reason: {0}"
 msgstr "Причина: {0}"
 
 #. Label of a Select field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:183
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
 msgid "Reasoning Effort"
 msgstr "Уровень рассуждений"
 
@@ -1326,11 +1341,11 @@ msgstr "Уровень рассуждений"
 msgid "Records to create ({0})"
 msgstr "Записи для создания ({0})"
 
-#: ask_alyf/ask_alyf/tools.py:706
+#: ask_alyf/ask_alyf/tools.py:712
 msgid "Reference doctype is required."
 msgstr "Справочный тип документа обязателен."
 
-#: ask_alyf/ask_alyf/tools.py:710
+#: ask_alyf/ask_alyf/tools.py:716
 msgid "Reference name is required."
 msgstr "Имя ссылки обязательно."
 
@@ -1368,7 +1383,7 @@ msgstr "Возвращено."
 msgid "Route action needs correction."
 msgstr "Действие маршрута требует исправления."
 
-#: ask_alyf/ask_alyf/tools.py:1614
+#: ask_alyf/ask_alyf/tools.py:1621
 #, python-brace-format
 msgid "Route part #{0} must be a non-empty string."
 msgstr "Часть маршрута #{0} должна быть непустой строкой."
@@ -1383,7 +1398,7 @@ msgid "Running {0}"
 msgstr "Выполнение {0}"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:149
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:150
 msgid "Same as Chat"
 msgstr "Так же, как Чат"
 
@@ -1507,7 +1522,7 @@ msgstr "Предложение навыка требует исправлени�
 msgid "Skill title is required."
 msgstr "Заголовок навыка обязателен."
 
-#: ask_alyf/ask_alyf/tools.py:1350
+#: ask_alyf/ask_alyf/tools.py:1357
 msgid "Some rows failed."
 msgstr "Некоторые строки завершились с ошибкой."
 
@@ -1540,11 +1555,11 @@ msgstr "Начать новый разговор"
 
 #. Description of the 'Chat Model' (Autocomplete) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:69
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:70
 msgid "Start typing to choose a model. Available models are loaded from the configured provider."
 msgstr "Начните вводить, чтобы выбрать модель. Доступные модели загружаются из настроенного провайдера."
 
-#: ask_alyf/ask_alyf/api.py:914
+#: ask_alyf/ask_alyf/api.py:920
 msgid "Status must be one of success, failed, or rejected."
 msgstr "Статус должен быть одним из: success, failed или rejected."
 
@@ -1560,7 +1575,7 @@ msgstr "Склад"
 msgid "Stop this run"
 msgstr "Остановить этот запуск"
 
-#: ask_alyf/ask_alyf/api.py:631
+#: ask_alyf/ask_alyf/api.py:632
 msgid "Stopped. Send a message to pick up from here."
 msgstr "Приостановлено. Отправьте сообщение, чтобы продолжить с этого места."
 
@@ -1582,12 +1597,12 @@ msgid "Support"
 msgstr "Поддержка"
 
 #. Label of a Phone field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:96
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:97
 msgid "Support Phone Number"
 msgstr "Телефонный номер поддержки"
 
 #. Label of a Code field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:84
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:85
 msgid "System Prompt"
 msgstr "Системный промпт"
 
@@ -1609,7 +1624,7 @@ msgstr "Путь задачи"
 msgid "That confirmation did not match this operation. Propose it again on its own."
 msgstr "Это подтверждение не соответствует данной операции. Предложите её снова отдельно."
 
-#: ask_alyf/ask_alyf/tools.py:1030
+#: ask_alyf/ask_alyf/tools.py:1036
 msgid "The Compendium app is not installed."
 msgstr "Приложение Compendium не установлено."
 
@@ -1617,44 +1632,44 @@ msgstr "Приложение Compendium не установлено."
 msgid "The action could not be completed."
 msgstr "Не удалось завершить действие."
 
-#: ask_alyf/ask_alyf/api.py:534 ask_alyf/ask_alyf/api.py:564
+#: ask_alyf/ask_alyf/api.py:535 ask_alyf/ask_alyf/api.py:565
 msgid "The background job does not match this message."
 msgstr "Фоновое задание не соответствует этому сообщению."
 
-#: ask_alyf/ask_alyf/api.py:532 ask_alyf/ask_alyf/api.py:560
-#: ask_alyf/ask_alyf/api.py:586
+#: ask_alyf/ask_alyf/api.py:533 ask_alyf/ask_alyf/api.py:561
+#: ask_alyf/ask_alyf/api.py:587
 msgid "The message could not be found in this conversation."
 msgstr "Сообщение не найдено в этой беседе."
 
-#: ask_alyf/ask_alyf/agent.py:738
+#: ask_alyf/ask_alyf/agent.py:752
 msgid "The operation was completed, but the follow-up response could not be generated."
 msgstr "Операция завершена, но не удалось сформировать последующий ответ."
 
-#: ask_alyf/ask_alyf/api.py:908
+#: ask_alyf/ask_alyf/api.py:914
 msgid "The pending operation is not a frontend action."
 msgstr "Ожидающая операция не является действием фронтенда."
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:260
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:264
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support Reasoning Effort ({1})."
 msgstr "Выбранная модель чата ({0}) не поддерживает интенсивность рассуждений ({1})."
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:257
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:261
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support Reasoning Effort ({1}). Supported values: {2}."
 msgstr "Выбранная модель чата ({0}) не поддерживает интенсивность рассуждений ({1}). Поддерживаемые значения: {2}."
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:111
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:115
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support function calling."
 msgstr "Выбранная модель чата ({0}) не поддерживает вызов функций."
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:122
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:126
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support vision. Choose a vision-capable chat model or configure a separate vision model."
 msgstr "Выбранная модель чата ({0}) не поддерживает распознавание изображений. Выберите модель чата с поддержкой изображений или настройте отдельную модель зрения."
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:130
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:134
 #, python-brace-format
 msgid "The selected Vision Model ({0}) does not support vision."
 msgstr "Выбранная модель зрения ({0}) не поддерживает распознавание изображений."
@@ -1663,11 +1678,11 @@ msgstr "Выбранная модель зрения ({0}) не поддержи
 msgid "The user rejected this operation."
 msgstr "Пользователь отклонил эту операцию."
 
-#: ask_alyf/ask_alyf/api.py:902
+#: ask_alyf/ask_alyf/api.py:908
 msgid "There is no pending frontend action to resolve."
 msgstr "Нет ожидающих действий фронтенда для разрешения."
 
-#: ask_alyf/ask_alyf/api.py:733
+#: ask_alyf/ask_alyf/api.py:734
 msgid "There is no pending operation to confirm."
 msgstr "Нет ожидающих операций для подтверждения."
 
@@ -1686,20 +1701,20 @@ msgstr "Это занимает некоторое время..."
 msgid "Thread ID"
 msgstr "ID потока"
 
-#: ask_alyf/ask_alyf/tools.py:1458
+#: ask_alyf/ask_alyf/tools.py:1465
 msgid "Too many chart datasets."
 msgstr "Слишком много наборов данных диаграммы."
 
-#: ask_alyf/ask_alyf/tools.py:1439
+#: ask_alyf/ask_alyf/tools.py:1446
 msgid "Too many chart labels."
 msgstr "Слишком много меток диаграммы."
 
-#: ask_alyf/ask_alyf/tools.py:1585
+#: ask_alyf/ask_alyf/tools.py:1592
 msgid "Too many charts in one request."
 msgstr "Слишком много графиков в одном запросе."
 
 #. Label of a Tab Break field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:189
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:190
 msgid "Tracing"
 msgstr "Трассировка"
 
@@ -1707,21 +1722,21 @@ msgstr "Трассировка"
 msgid "Translating labels"
 msgstr "Перевод меток"
 
-#: ask_alyf/ask_alyf/tools.py:1188
+#: ask_alyf/ask_alyf/tools.py:1194
 msgid "Unknown error."
 msgstr "Неизвестная ошибка."
 
-#: ask_alyf/ask_alyf/tools.py:1289
+#: ask_alyf/ask_alyf/tools.py:1296
 #, python-brace-format
 msgid "Unsupported action '{0}'."
 msgstr "Неподдерживаемое действие '{0}'."
 
-#: ask_alyf/ask_alyf/tools.py:865
+#: ask_alyf/ask_alyf/tools.py:871
 #, python-brace-format
 msgid "Unsupported file type '{0}'. Supported types: PDF, PNG, JPG, GIF, WebP."
 msgstr "Неподдерживаемый тип файла '{0}'. Поддерживаемые типы: PDF, PNG, JPG, GIF, WebP."
 
-#: ask_alyf/ask_alyf/tools.py:1600 ask_alyf/ask_alyf/tools.py:1674
+#: ask_alyf/ask_alyf/tools.py:1607 ask_alyf/ask_alyf/tools.py:1681
 #, python-brace-format
 msgid "Unsupported frontend action '{0}'."
 msgstr "Неподдерживаемое действие фронтенда '{0}'."
@@ -1731,21 +1746,21 @@ msgstr "Неподдерживаемое действие фронтенда '{0
 msgid "Unsupported frontend action: {0}"
 msgstr "Неподдерживаемое действие фронтенда: {0}"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:189
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:193
 #, python-brace-format
 msgid "Unsupported model configuration: {0}"
 msgstr "Неподдерживаемая конфигурация модели: {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1130 ask_alyf/ask_alyf/tools.py:1150
+#: ask_alyf/ask_alyf/tools.py:1136 ask_alyf/ask_alyf/tools.py:1156
 #, python-brace-format
 msgid "Unsupported operation kind '{0}'."
 msgstr "Неподдерживаемый вид операции '{0}'."
 
-#: ask_alyf/ask_alyf/tools.py:1499
+#: ask_alyf/ask_alyf/tools.py:1506
 msgid "Unsupported or missing chart type."
 msgstr "Неподдерживаемый или отсутствующий тип диаграммы."
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:142
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:146
 #, python-brace-format
 msgid "Unsupported {0}: {1}"
 msgstr "Неподдерживаемое значение поля «{0}»: {1}"
@@ -1779,27 +1794,27 @@ msgid "Value Type"
 msgstr "Тип значения"
 
 #. Label of a Password field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:170
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:171
 msgid "Vision API Key"
 msgstr "Ключ API Vision"
 
 #. Label of a Data field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:164
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:165
 msgid "Vision Base URL"
 msgstr "Базовый URL Vision"
 
 #. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:155
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:156
 msgid "Vision LLM Provider"
 msgstr "Провайдер Vision LLM"
 
 #. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:176
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:177
 msgid "Vision Model"
 msgstr "Модель Vision"
 
 #. Label of a Tab Break field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:143
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:144
 msgid "Vision Provider"
 msgstr "Провайдер Vision"
 
@@ -1861,16 +1876,16 @@ msgstr "Какие задачи проекта просрочены?"
 msgid "Which users logged in today?"
 msgstr "Какие пользователи вошли в систему сегодня?"
 
-#: ask_alyf/ask_alyf/api.py:366 ask_alyf/ask_alyf/api.py:378
-#: ask_alyf/ask_alyf/api.py:395 ask_alyf/ask_alyf/api.py:425
-#: ask_alyf/ask_alyf/api.py:451 ask_alyf/ask_alyf/api.py:519
-#: ask_alyf/ask_alyf/api.py:543 ask_alyf/ask_alyf/api.py:723
-#: ask_alyf/ask_alyf/api.py:791 ask_alyf/ask_alyf/api.py:896
-#: ask_alyf/ask_alyf/api.py:1020 ask_alyf/ask_alyf/api.py:1058
+#: ask_alyf/ask_alyf/api.py:367 ask_alyf/ask_alyf/api.py:379
+#: ask_alyf/ask_alyf/api.py:396 ask_alyf/ask_alyf/api.py:426
+#: ask_alyf/ask_alyf/api.py:452 ask_alyf/ask_alyf/api.py:520
+#: ask_alyf/ask_alyf/api.py:544 ask_alyf/ask_alyf/api.py:724
+#: ask_alyf/ask_alyf/api.py:797 ask_alyf/ask_alyf/api.py:902
+#: ask_alyf/ask_alyf/api.py:1026 ask_alyf/ask_alyf/api.py:1064
 msgid "You do not have access to Ask ALYF."
 msgstr "У вас нет доступа к Ask ALYF."
 
-#: ask_alyf/ask_alyf/api.py:1027
+#: ask_alyf/ask_alyf/api.py:1033
 #, python-brace-format
 msgid "You do not have read permission on {0}."
 msgstr "У вас нет разрешения на чтение для {0}."
@@ -1887,7 +1902,7 @@ msgstr "действие"
 msgid "assistant"
 msgstr "ассистент"
 
-#: ask_alyf/ask_alyf/api.py:867
+#: ask_alyf/ask_alyf/api.py:873
 msgid "chart"
 msgstr "диаграмма"
 
@@ -1900,40 +1915,40 @@ msgstr "сеанс отладки"
 msgid "doctype"
 msgstr "тип документа"
 
-#: ask_alyf/ask_alyf/api.py:947
+#: ask_alyf/ask_alyf/api.py:953
 msgid "frontend action"
 msgstr "действие интерфейса"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "high"
 msgstr "Высокий"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "low"
 msgstr "Низкий"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "max"
 msgstr "Максимальный"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "medium"
 msgstr "Средний"
 
-#: ask_alyf/ask_alyf/tools.py:1345
+#: ask_alyf/ask_alyf/tools.py:1352
 #, python-brace-format
 msgid "row {0}"
 msgstr "строка {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1343
+#: ask_alyf/ask_alyf/tools.py:1350
 #, python-brace-format
 msgid "row {0}: {1}"
 msgstr "строка {0}: {1}"
@@ -1944,11 +1959,11 @@ msgstr "целевой маршрут"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "xhigh"
 msgstr "Очень высокий"
 
-#: ask_alyf/ask_alyf/tools.py:917
+#: ask_alyf/ask_alyf/tools.py:923
 #, python-brace-format
 msgid "{0} '{1}' was not found."
 msgstr "{0} «{1}» не найден."

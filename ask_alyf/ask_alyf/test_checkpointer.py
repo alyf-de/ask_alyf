@@ -310,6 +310,46 @@ class IntegrationTestFrappeCheckpointSaver(FrappeTestCase):
 			[("set_value", "success")],
 		)
 
+	def test_rejecting_a_method_call_after_the_tool_was_disabled(self):
+		"""An administrator can turn method calls off while a proposal is pending."""
+		runtime = ask_alyfRuntime(conversation_name=THREAD, mode="Agent", request_context={})
+		toolset = ask_alyfToolset(runtime)
+		method_tool = in_private_frappe_context(toolset.run_whitelisted_method)
+		other_tool = in_private_frappe_context(toolset.set_value)
+		tool_call = {
+			"name": "run_whitelisted_method",
+			"args": {"method": "frappe.ping"},
+			"id": "call-1",
+		}
+		config = {"configurable": {"thread_id": THREAD}}
+
+		proposing = create_agent(
+			model=_ScriptedModel(responses=[AIMessage(content="", tool_calls=[tool_call])]),
+			tools=[method_tool, other_tool],
+			middleware=[ToolCallLogMiddleware(runtime)],
+			checkpointer=self.saver,
+		)
+		result = proposing.invoke({"messages": [HumanMessage("ping the server")]}, config)
+		self.saver.flush()
+		operation = result["__interrupt__"][0].value[OPERATION_INTERRUPT_KEY]
+
+		# The setting is off now, so the rebuilt agent has no method tool.
+		resuming = create_agent(
+			model=_ScriptedModel(responses=[AIMessage(content="Okay, I did not call it.")]),
+			tools=[other_tool],
+			middleware=[ToolCallLogMiddleware(runtime)],
+			checkpointer=FrappeCheckpointSaver(),
+		)
+		resumed = resuming.invoke(
+			Command(resume={"call_id": operation["call_id"], "status": "rejected"}), config
+		)
+
+		tool_result = next(m for m in resumed["messages"] if isinstance(m, ToolMessage))
+		self.assertIn("did not run", tool_result.content)
+		# LangGraph's own answer would invite the model to use another tool.
+		self.assertNotIn("try one of", tool_result.content)
+		self.assertEqual(runtime.tool_calls, [])
+
 	def _make_conversation(self):
 		return frappe.get_doc(
 			doctype="Ask ALYF Conversation",

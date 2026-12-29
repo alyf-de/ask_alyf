@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ask ALYF VERSION\n"
 "Report-Msgid-Bugs-To: hallo@alyf.de\n"
-"POT-Creation-Date: 2026-12-18 00:59+0053\n"
+"POT-Creation-Date: 2026-12-29 22:48+0053\n"
 "PO-Revision-Date: 2026-05-02 19:04+0053\n"
 "Last-Translator: hallo@alyf.de\n"
 "Language: zh_CN\n"
@@ -24,7 +24,7 @@ msgstr "1 个步骤"
 
 #. Label of a Tab Break field in DocType 'Ask ALYF Settings'
 #. Label of a Tab Break field in DocType 'Ask ALYF Skill'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:128
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:129
 #: ask_alyf/ask_alyf/doctype/ask_alyf_skill/ask_alyf_skill.json:34
 msgid "Access"
 msgstr "访问权限"
@@ -37,32 +37,32 @@ msgstr "不允许访问隐藏路径"
 msgid "Accounts"
 msgstr "会计"
 
-#: ask_alyf/ask_alyf/tools.py:1397
+#: ask_alyf/ask_alyf/tools.py:1404
 msgid "Action field 'args' must be an object."
 msgstr "操作字段 'args' 必须是一个对象。"
 
-#: ask_alyf/ask_alyf/tools.py:1363 ask_alyf/ask_alyf/tools.py:1374
+#: ask_alyf/ask_alyf/tools.py:1370 ask_alyf/ask_alyf/tools.py:1381
 msgid "Action field 'doctype' is required."
 msgstr "操作字段 'doctype' 为必填项。"
 
-#: ask_alyf/ask_alyf/tools.py:1392
+#: ask_alyf/ask_alyf/tools.py:1399
 msgid "Action field 'file_id' is required."
 msgstr "操作字段 'file_id' 为必填项。"
 
-#: ask_alyf/ask_alyf/tools.py:1378
+#: ask_alyf/ask_alyf/tools.py:1385
 msgid "Action field 'records' must be a non-empty list."
 msgstr "操作字段 'records' 必须是非空列表。"
 
-#: ask_alyf/ask_alyf/tools.py:1382
+#: ask_alyf/ask_alyf/tools.py:1389
 #, python-brace-format
 msgid "Action field 'records' row #{0} must be an object."
 msgstr "操作字段 'records' 第 #{0} 行必须是一个对象。"
 
-#: ask_alyf/ask_alyf/tools.py:1367
+#: ask_alyf/ask_alyf/tools.py:1374
 msgid "Action field 'values' must be an object."
 msgstr "操作字段 'values' 必须是一个对象。"
 
-#: ask_alyf/ask_alyf/tools.py:1307
+#: ask_alyf/ask_alyf/tools.py:1314
 #, python-brace-format
 msgid "Action field '{0}' must be an object."
 msgstr "操作字段 '{0}' 必须是一个对象。"
@@ -81,34 +81,45 @@ msgstr "添加子行操作需要修正。"
 msgid "Agent"
 msgstr "代理"
 
-#: ask_alyf/ask_alyf/api.py:157
+#. Description of the 'Allow Method Calls' (Check) field in DocType 'Ask ALYF
+#. Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:219
+msgid "Agent mode can call whitelisted methods after confirmation. These methods can also change Excluded DocTypes."
+msgstr ""
+
+#: ask_alyf/ask_alyf/api.py:158
 msgid "Agent mode is disabled or not available for your user."
 msgstr "代理模式已停用或对您的用户不可用。"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:91
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:92
 msgid "Allow Agent Mode"
 msgstr "允许代理模式"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:106
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:107
 msgid "Allow Code Search"
 msgstr "允许代码搜索"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:118
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:119
 msgid "Allow Conversation Deletion"
 msgstr "允许删除对话"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:134
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:135
 msgid "Allow Field Agent"
 msgstr "允许字段代理"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:112
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:113
 msgid "Allow File Upload"
 msgstr "允许文件上传"
+
+#. Label of a Check field in DocType 'Ask ALYF Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:222
+msgid "Allow Method Calls"
+msgstr ""
 
 #: ask_alyf/ask_alyf/toolset.py:973
 msgid "Amend proposal needs correction."
@@ -124,18 +135,18 @@ msgstr "修订 {0} {1}"
 msgid "Amending {0}"
 msgstr "正在修订 {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1355
+#: ask_alyf/ask_alyf/tools.py:1362
 #, python-brace-format
 msgid "And {0} more."
 msgstr "还有 {0} 个。"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:100 ask_alyf/ask_alyf/tools.py:152
-#: ask_alyf/ask_alyf/tools.py:975
+#: ask_alyf/ask_alyf/deep_agent_backend.py:100 ask_alyf/ask_alyf/tools.py:158
+#: ask_alyf/ask_alyf/tools.py:981
 #, python-brace-format
 msgid "App '{0}' is not installed."
 msgstr "应用 '{0}' 未安装。"
 
-#: ask_alyf/ask_alyf/tools.py:148 ask_alyf/ask_alyf/tools.py:972
+#: ask_alyf/ask_alyf/tools.py:154 ask_alyf/ask_alyf/tools.py:978
 msgid "App name is required."
 msgstr "应用名称为必填项。"
 
@@ -184,7 +195,7 @@ msgstr "Ask ALYF 入门引导"
 
 #. Name of a DocType
 #. Label of a Link in the Ask ALYF Workspace
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:223
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:232
 #: ask_alyf/ask_alyf/workspace/ask_alyf/ask_alyf.json:27
 msgid "Ask ALYF Settings"
 msgstr "Ask ALYF 设置"
@@ -205,11 +216,11 @@ msgstr "Ask ALYF 用户"
 msgid "Ask ALYF could not finish processing this message. Please try again."
 msgstr "Ask ALYF 无法完成此消息的处理。请重试。"
 
-#: ask_alyf/ask_alyf/api.py:435
+#: ask_alyf/ask_alyf/api.py:436
 msgid "Ask ALYF is still working on a message in this conversation. Stop it or wait for it to finish before deleting."
 msgstr "Ask ALYF 仍在处理此对话中的一条消息。删除前请先停止或等待其完成。"
 
-#: ask_alyf/ask_alyf/api.py:465
+#: ask_alyf/ask_alyf/api.py:466
 msgid "Ask ALYF is still working on the previous message in this conversation."
 msgstr "Ask ALYF 仍在处理此对话中的上一条消息。"
 
@@ -302,17 +313,17 @@ msgstr "取消提案需要修正。"
 msgid "Cancel {0} {1}"
 msgstr "取消 {0} {1}"
 
-#: ask_alyf/ask_alyf/api.py:979
+#: ask_alyf/ask_alyf/api.py:985
 #, python-brace-format
 msgid "Cancelled frontend action: {0}"
 msgstr "已取消前端操作：{0}"
 
-#: ask_alyf/ask_alyf/api.py:867
+#: ask_alyf/ask_alyf/api.py:873
 #, python-brace-format
 msgid "Cancelled showing chart: {0}."
 msgstr "已取消显示图表：{0}。"
 
-#: ask_alyf/ask_alyf/api.py:828
+#: ask_alyf/ask_alyf/api.py:834
 #, python-brace-format
 msgid "Cancelled the pending operation: {0}."
 msgstr "已取消挂起的操作：{0}。"
@@ -325,23 +336,23 @@ msgstr "变更预览"
 msgid "Chart action needs correction."
 msgstr "图表操作需要修正。"
 
-#: ask_alyf/ask_alyf/tools.py:1529
+#: ask_alyf/ask_alyf/tools.py:1536
 msgid "Chart data must be an object."
 msgstr "图表数据必须是一个对象。"
 
-#: ask_alyf/ask_alyf/tools.py:1455
+#: ask_alyf/ask_alyf/tools.py:1462
 msgid "Chart data requires a non-empty datasets array."
 msgstr "图表数据需要一个非空的数据集数组。"
 
-#: ask_alyf/ask_alyf/tools.py:1436
+#: ask_alyf/ask_alyf/tools.py:1443
 msgid "Chart data requires a non-empty labels array."
 msgstr "图表数据需要一个非空的标签数组。"
 
-#: ask_alyf/ask_alyf/tools.py:1515
+#: ask_alyf/ask_alyf/tools.py:1522
 msgid "Chart height is out of range."
 msgstr "图表高度超出范围。"
 
-#: ask_alyf/ask_alyf/tools.py:1445
+#: ask_alyf/ask_alyf/tools.py:1452
 msgid "Chart labels must be numbers or strings."
 msgstr "图表标签必须是数字或字符串。"
 
@@ -370,12 +381,12 @@ msgid "Chart stock value by warehouse"
 msgstr "按仓库绘制库存价值图表"
 
 #. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:72
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:73
 msgid "Chat Model"
 msgstr "聊天模型"
 
 #. Label of a Tab Break field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:123
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:124
 msgid "Chat Provider"
 msgstr "聊天提供商"
 
@@ -413,7 +424,7 @@ msgstr "检查点命名空间"
 msgid "Checkpoint Type"
 msgstr "检查点类型"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:104 ask_alyf/ask_alyf/tools.py:181
+#: ask_alyf/ask_alyf/deep_agent_backend.py:104 ask_alyf/ask_alyf/tools.py:187
 msgid "Code access is restricted to installed app directories."
 msgstr "代码访问仅限于已安装的应用目录。"
 
@@ -421,11 +432,11 @@ msgstr "代码访问仅限于已安装的应用目录。"
 msgid "Code search is disabled in Ask ALYF Settings."
 msgstr "代码搜索在 Ask ALYF 设置中已禁用。"
 
-#: ask_alyf/ask_alyf/agent.py:324
+#: ask_alyf/ask_alyf/agent.py:337
 msgid "Configure a model in Ask ALYF Settings before sending messages."
 msgstr "发送消息前，请在 Ask ALYF 设置中配置模型。"
 
-#: ask_alyf/ask_alyf/tools.py:748
+#: ask_alyf/ask_alyf/tools.py:754
 msgid "Configure a vision model in Ask ALYF Settings."
 msgstr "请在 Ask ALYF 设置中配置视觉模型。"
 
@@ -437,15 +448,15 @@ msgstr "发送消息前，请在 Ask ALYF 设置中配置 API 密钥。"
 msgid "Confirm all"
 msgstr "全部确认"
 
-#: ask_alyf/ask_alyf/api.py:745 ask_alyf/public/js/ask_alyf.bundle.js:2730
+#: ask_alyf/ask_alyf/api.py:751 ask_alyf/public/js/ask_alyf.bundle.js:2730
 msgid "Confirming action..."
 msgstr "正在确认操作..."
 
-#: ask_alyf/ask_alyf/api.py:428
+#: ask_alyf/ask_alyf/api.py:429
 msgid "Conversation deletion is not allowed."
 msgstr "不允许删除对话。"
 
-#: ask_alyf/ask_alyf/tools.py:915
+#: ask_alyf/ask_alyf/tools.py:921
 msgid "Conversation name is required."
 msgstr "对话名称为必填项。"
 
@@ -457,16 +468,16 @@ msgstr "未找到对话。请开始新的对话。"
 msgid "Copy as Markdown"
 msgstr "复制为 Markdown"
 
-#: ask_alyf/ask_alyf/api.py:861
+#: ask_alyf/ask_alyf/api.py:867
 msgid "Could not attach charts to the assistant message."
 msgstr "无法将图表附加到助手消息。"
 
-#: ask_alyf/ask_alyf/api.py:775
+#: ask_alyf/ask_alyf/api.py:781
 #, python-brace-format
 msgid "Could not complete the operation: {0}."
 msgstr "无法完成操作：{0}。"
 
-#: ask_alyf/ask_alyf/api.py:869
+#: ask_alyf/ask_alyf/api.py:875
 msgid "Could not display chart."
 msgstr "无法显示图表。"
 
@@ -474,7 +485,7 @@ msgstr "无法显示图表。"
 msgid "Could not download chart."
 msgstr "无法下载图表。"
 
-#: ask_alyf/ask_alyf/tools.py:662
+#: ask_alyf/ask_alyf/tools.py:668
 msgid "Could not extract visual content from the file."
 msgstr "无法从文件中提取视觉内容。"
 
@@ -514,7 +525,7 @@ msgstr "创建 {0}"
 msgid "Create {0} {1} records"
 msgstr "创建 {0} 条 {1} 记录"
 
-#: ask_alyf/ask_alyf/tools.py:1319
+#: ask_alyf/ask_alyf/tools.py:1326
 #, python-brace-format
 msgid "Created {0} of {1} {2} records."
 msgstr "已创建 {1} 条 {2} 记录中的 {0} 条。"
@@ -534,12 +545,12 @@ msgstr "当前单据为 {0},预期为 {1}。"
 msgid "Current form is {0}, expected {1}."
 msgstr "当前表单为 {0},预期为 {1}。"
 
-#: ask_alyf/ask_alyf/tools.py:1473 ask_alyf/ask_alyf/tools.py:1476
-#: ask_alyf/ask_alyf/tools.py:1479
+#: ask_alyf/ask_alyf/tools.py:1480 ask_alyf/ask_alyf/tools.py:1483
+#: ask_alyf/ask_alyf/tools.py:1486
 msgid "Dataset values must be numeric."
 msgstr "数据集的值必须为数字。"
 
-#: ask_alyf/ask_alyf/tools.py:1468
+#: ask_alyf/ask_alyf/tools.py:1475
 msgid "Dataset values must match labels length."
 msgstr "数据集的值必须与标签长度匹配。"
 
@@ -562,7 +573,7 @@ msgstr "删除提案需要更正。"
 msgid "Delete {0} {1}"
 msgstr "删除 {0} {1}"
 
-#: ask_alyf/ask_alyf/tools.py:1253
+#: ask_alyf/ask_alyf/tools.py:1259
 #, python-brace-format
 msgid "Deleted {0} {1}"
 msgstr "已删除 {0} {1}"
@@ -571,7 +582,7 @@ msgstr "已删除 {0} {1}"
 msgid "Describe what you want..."
 msgstr "描述您想要的内容..."
 
-#: ask_alyf/ask_alyf/tools.py:300
+#: ask_alyf/ask_alyf/tools.py:306
 #, python-brace-format
 msgid "DocType '{0}' is excluded from Agent mode."
 msgstr "单据类型 '{0}' 已从代理模式中排除。"
@@ -581,23 +592,23 @@ msgstr "单据类型 '{0}' 已从代理模式中排除。"
 msgid "DocType is excluded"
 msgstr "单据类型已被排除"
 
-#: ask_alyf/ask_alyf/tools.py:911
+#: ask_alyf/ask_alyf/tools.py:917
 msgid "DocType is required."
 msgstr "单据类型是必填的。"
 
-#: ask_alyf/ask_alyf/tools.py:828
+#: ask_alyf/ask_alyf/tools.py:834
 msgid "Document extraction did not return text."
 msgstr "单据提取未返回文本。"
 
-#: ask_alyf/ask_alyf/tools.py:852
+#: ask_alyf/ask_alyf/tools.py:858
 msgid "Document extraction did not return valid JSON."
 msgstr "单据提取未返回有效的 JSON。"
 
-#: ask_alyf/ask_alyf/tools.py:832
+#: ask_alyf/ask_alyf/tools.py:838
 msgid "Document extraction returned an empty response."
 msgstr "单据提取返回了空响应。"
 
-#: ask_alyf/ask_alyf/tools.py:913
+#: ask_alyf/ask_alyf/tools.py:919
 msgid "Document name is required."
 msgstr "单据编号为必填项。"
 
@@ -613,28 +624,28 @@ msgstr "正在起草..."
 msgid "ERPNext assistant"
 msgstr "ERPNext 助手"
 
-#: ask_alyf/ask_alyf/tools.py:1495
+#: ask_alyf/ask_alyf/tools.py:1502
 msgid "Each chart must be an object."
 msgstr "每个图表必须是一个对象。"
 
-#: ask_alyf/ask_alyf/tools.py:1463
+#: ask_alyf/ask_alyf/tools.py:1470
 msgid "Each dataset must be an object."
 msgstr "每个数据集必须是一个对象。"
 
-#: ask_alyf/ask_alyf/tools.py:1466
+#: ask_alyf/ask_alyf/tools.py:1473
 msgid "Each dataset needs a values array."
 msgstr "每个数据集需要一个值数组。"
 
-#: ask_alyf/ask_alyf/tools.py:439
+#: ask_alyf/ask_alyf/tools.py:445
 msgid "Each label must be a string."
 msgstr "每个标签必须是字符串。"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:201
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:202
 msgid "Enable Tracing"
 msgstr "启用追踪"
 
-#: ask_alyf/ask_alyf/tools.py:557
+#: ask_alyf/ask_alyf/tools.py:563
 msgid "Entry type must be one of any, file, or directory."
 msgstr "条目类型必须是 any、file 或 directory 之一。"
 
@@ -644,16 +655,16 @@ msgid "Excluded DocType"
 msgstr "已排除的单据类型"
 
 #. Label of a Table MultiSelect field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:78
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:79
 msgid "Excluded DocTypes"
 msgstr "已排除的单据类型"
 
-#: ask_alyf/ask_alyf/api.py:972
+#: ask_alyf/ask_alyf/api.py:978
 #, python-brace-format
 msgid "Executed frontend action: {0}"
 msgstr "已执行前端操作:{0}"
 
-#: ask_alyf/ask_alyf/tools.py:1352
+#: ask_alyf/ask_alyf/tools.py:1359
 #, python-brace-format
 msgid "Failed rows: {0}"
 msgstr "失败的行:{0}"
@@ -690,22 +701,22 @@ msgstr "发送消息失败。"
 msgid "Failed to stop the run."
 msgstr "无法停止本次运行。"
 
-#: ask_alyf/ask_alyf/tools.py:1720
+#: ask_alyf/ask_alyf/tools.py:1727
 #, python-brace-format
 msgid "Field '{0}' does not exist in {1}."
 msgstr "{1} 中不存在字段 '{0}'。"
 
-#: ask_alyf/ask_alyf/tools.py:1696
+#: ask_alyf/ask_alyf/tools.py:1703
 #, python-brace-format
 msgid "Field '{0}' in {1} is a child table ({2}) and must be a list of row objects."
 msgstr "{1} 中的字段 '{0}' 是子表 ({2})，必须是行对象的列表。"
 
-#: ask_alyf/ask_alyf/tools.py:1704
+#: ask_alyf/ask_alyf/tools.py:1711
 #, python-brace-format
 msgid "Field '{0}' row #{1} in {2} must be an object."
 msgstr "{2} 中字段 '{0}' 的第 {1} 行必须是对象。"
 
-#: ask_alyf/ask_alyf/api.py:1024
+#: ask_alyf/ask_alyf/api.py:1030
 msgid "Field Agent is not enabled."
 msgstr "字段 Agent 未启用。"
 
@@ -719,16 +730,16 @@ msgstr "字段已更新。"
 msgid "Field {0} does not exist on this form."
 msgstr "此表单上不存在字段 {0}。"
 
-#: ask_alyf/ask_alyf/api.py:1077 ask_alyf/ask_alyf/tools.py:688
+#: ask_alyf/ask_alyf/api.py:1083 ask_alyf/ask_alyf/tools.py:694
 #, python-brace-format
 msgid "File '{0}' was not found."
 msgstr "未找到文件 '{0}'。"
 
-#: ask_alyf/ask_alyf/tools.py:686
+#: ask_alyf/ask_alyf/tools.py:692
 msgid "File ID is required."
 msgstr "需要 File ID。"
 
-#: ask_alyf/ask_alyf/api.py:1062
+#: ask_alyf/ask_alyf/api.py:1068
 msgid "File upload is not enabled."
 msgstr "文件上传未启用。"
 
@@ -746,63 +757,63 @@ msgstr "正在查找 {0}"
 msgid "Finding {0} in {1}"
 msgstr "正在 {1} 中查找 {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1667
+#: ask_alyf/ask_alyf/tools.py:1674
 msgid "Frontend action 'frm_add_child' field 'docname' must be a string."
 msgstr "前端操作 'frm_add_child' 的字段 'docname' 必须是字符串。"
 
-#: ask_alyf/ask_alyf/tools.py:1665
+#: ask_alyf/ask_alyf/tools.py:1672
 msgid "Frontend action 'frm_add_child' field 'doctype' must be a string."
 msgstr "前端操作 'frm_add_child' 的字段 'doctype' 必须是字符串。"
 
-#: ask_alyf/ask_alyf/tools.py:1661
+#: ask_alyf/ask_alyf/tools.py:1668
 msgid "Frontend action 'frm_add_child' field 'values' must be an object."
 msgstr "前端操作 'frm_add_child' 的字段 'values' 必须是一个对象。"
 
-#: ask_alyf/ask_alyf/tools.py:1658
+#: ask_alyf/ask_alyf/tools.py:1665
 msgid "Frontend action 'frm_add_child' requires a fieldname."
 msgstr "前端操作 'frm_add_child' 需要一个字段名称。"
 
-#: ask_alyf/ask_alyf/tools.py:1652
+#: ask_alyf/ask_alyf/tools.py:1659
 msgid "Frontend action 'frm_set_value' field 'docname' must be a string."
 msgstr "前端操作 'frm_set_value' 的字段 'docname' 必须是字符串。"
 
-#: ask_alyf/ask_alyf/tools.py:1650
+#: ask_alyf/ask_alyf/tools.py:1657
 msgid "Frontend action 'frm_set_value' field 'doctype' must be a string."
 msgstr "前端操作 'frm_set_value' 的字段 'doctype' 必须是字符串。"
 
-#: ask_alyf/ask_alyf/tools.py:1646
+#: ask_alyf/ask_alyf/tools.py:1653
 msgid "Frontend action 'frm_set_value' requires a fieldname."
 msgstr "前端操作 'frm_set_value' 需要一个字段名称。"
 
-#: ask_alyf/ask_alyf/tools.py:1623
+#: ask_alyf/ask_alyf/tools.py:1630
 msgid "Frontend action 'new_doc' field 'route_options' must be an object."
 msgstr "前端操作 'new_doc' 的字段 'route_options' 必须是一个对象。"
 
-#: ask_alyf/ask_alyf/tools.py:1620
+#: ask_alyf/ask_alyf/tools.py:1627
 msgid "Frontend action 'new_doc' requires a DocType."
 msgstr "前端操作 'new_doc' 需要一个单据类型。"
 
-#: ask_alyf/ask_alyf/tools.py:1634
+#: ask_alyf/ask_alyf/tools.py:1641
 msgid "Frontend action 'open_prefilled_doc' doc DocType must match."
 msgstr "前端操作 'open_prefilled_doc' 的单据类型必须一致。"
 
-#: ask_alyf/ask_alyf/tools.py:1632
+#: ask_alyf/ask_alyf/tools.py:1639
 msgid "Frontend action 'open_prefilled_doc' field 'doc' must be an object."
 msgstr "前端操作 'open_prefilled_doc' 的字段 'doc' 必须是一个对象。"
 
-#: ask_alyf/ask_alyf/tools.py:1629
+#: ask_alyf/ask_alyf/tools.py:1636
 msgid "Frontend action 'open_prefilled_doc' requires a DocType."
 msgstr "前端操作 'open_prefilled_doc' 需要一个单据类型。"
 
-#: ask_alyf/ask_alyf/tools.py:1640
+#: ask_alyf/ask_alyf/tools.py:1647
 msgid "Frontend action 'scroll_to_field' requires a fieldname."
 msgstr "前端操作 'scroll_to_field' 需要一个字段名称。"
 
-#: ask_alyf/ask_alyf/tools.py:1611
+#: ask_alyf/ask_alyf/tools.py:1618
 msgid "Frontend action 'set_route' requires a non-empty route list."
 msgstr "前端操作 'set_route' 需要一个非空的路由列表。"
 
-#: ask_alyf/ask_alyf/api.py:981
+#: ask_alyf/ask_alyf/api.py:987
 #, python-brace-format
 msgid "Frontend action failed: {0}"
 msgstr "前端操作失败:{0}"
@@ -811,21 +822,21 @@ msgstr "前端操作失败:{0}"
 msgid "Frontend action is missing a call ID."
 msgstr "前端操作缺少通话 ID。"
 
-#: ask_alyf/ask_alyf/tools.py:1606
+#: ask_alyf/ask_alyf/tools.py:1613
 msgid "Frontend action payload contains an unsafe key."
 msgstr "前端操作负载包含不安全的键。"
 
-#: ask_alyf/ask_alyf/tools.py:1603
+#: ask_alyf/ask_alyf/tools.py:1610
 msgid "Frontend action payload must be an object."
 msgstr "前端操作负载必须是一个对象。"
 
-#: ask_alyf/ask_alyf/tools.py:1148
+#: ask_alyf/ask_alyf/tools.py:1154
 msgid "Frontend actions must be executed in the browser."
 msgstr "前端操作必须在浏览器中执行。"
 
 #. Description of the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:180
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:181
 msgid "Gemini uses \"high\" for \"xhigh\" and \"max\"."
 msgstr "Gemini 对 \"xhigh\" 和 \"max\" 使用 \"high\"。"
 
@@ -837,7 +848,7 @@ msgstr "生成"
 msgid "Generate with AI"
 msgstr "使用 AI 生成"
 
-#: ask_alyf/ask_alyf/api.py:808 ask_alyf/ask_alyf/api.py:925
+#: ask_alyf/ask_alyf/api.py:814 ask_alyf/ask_alyf/api.py:931
 msgid "Generating response..."
 msgstr "正在生成回复..."
 
@@ -873,28 +884,28 @@ msgstr "我有多少待处理的采购收据?"
 msgid "How many quotations were sent this month?"
 msgstr "本月发送了多少报价单?"
 
-#: ask_alyf/ask_alyf/api.py:646
+#: ask_alyf/ask_alyf/api.py:647
 #: ask_alyf/ask_alyf/test_tool_error_middleware.py:153
 msgid "I hit an error while processing that request. Please try again."
 msgstr "处理该请求时遇到错误。请重试。"
 
-#: ask_alyf/ask_alyf/api.py:212 ask_alyf/ask_alyf/api.py:633
+#: ask_alyf/ask_alyf/api.py:213 ask_alyf/ask_alyf/api.py:634
 msgid "I've prepared the operation. Please review and confirm."
 msgstr "我已准备好该操作。请审核并确认。"
 
-#: ask_alyf/ask_alyf/tools.py:1155
+#: ask_alyf/ask_alyf/tools.py:1161
 msgid "Invalid action payload."
 msgstr "无效的操作负载。"
 
-#: ask_alyf/ask_alyf/tools.py:1533 ask_alyf/public/js/ask_alyf.bundle.js:2989
+#: ask_alyf/ask_alyf/tools.py:1540 ask_alyf/public/js/ask_alyf.bundle.js:2989
 msgid "Invalid chart data."
 msgstr "无效的图表数据。"
 
-#: ask_alyf/ask_alyf/tools.py:1591
+#: ask_alyf/ask_alyf/tools.py:1598
 msgid "Invalid chart specification."
 msgstr "无效的图表规范。"
 
-#: ask_alyf/ask_alyf/tools.py:1135
+#: ask_alyf/ask_alyf/tools.py:1141
 msgid "Invalid pending operation payload."
 msgstr "无效的待处理操作负载。"
 
@@ -904,26 +915,26 @@ msgid "Invalid regex pattern: {0}"
 msgstr "无效的正则表达式模式：{0}"
 
 #. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:52
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:53
 msgid "LLM Provider"
 msgstr "LLM 提供商"
 
-#: ask_alyf/ask_alyf/tools.py:434
+#: ask_alyf/ask_alyf/tools.py:440
 msgid "Labels must be provided as a list of strings."
 msgstr "标签必须以字符串列表形式提供。"
 
 #. Label of a Password field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:194
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:195
 msgid "LangSmith API Key"
 msgstr "LangSmith API 密钥"
 
 #. Label of a Data field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:206
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:207
 msgid "LangSmith Endpoint"
 msgstr "LangSmith 端点"
 
 #. Label of a Data field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:213
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:214
 msgid "LangSmith Project"
 msgstr "LangSmith 项目"
 
@@ -983,12 +994,16 @@ msgstr "元数据类型"
 msgid "Method call proposal needs correction."
 msgstr "方法调用提案需要更正。"
 
+#: ask_alyf/ask_alyf/tools.py:129
+msgid "Method calls are disabled in Ask ALYF Settings."
+msgstr ""
+
 #: ask_alyf/public/js/ask_alyf.bundle.js:1610
 #, python-brace-format
 msgid "Mode: {0}"
 msgstr "模式：{0}"
 
-#: ask_alyf/ask_alyf/tools.py:424
+#: ask_alyf/ask_alyf/tools.py:430
 msgid "Multiple matching files were found. Provide reference_field, file_url, or file_name."
 msgstr "找到多个匹配的文件。请提供 reference_field、file_url 或 file_name。"
 
@@ -997,8 +1012,8 @@ msgstr "找到多个匹配的文件。请提供 reference_field、file_url 或 f
 msgid "Navigate to {0}"
 msgstr "导航至 {0}"
 
-#: ask_alyf/ask_alyf/api.py:295 ask_alyf/ask_alyf/api.py:399
-#: ask_alyf/ask_alyf/api.py:476
+#: ask_alyf/ask_alyf/api.py:296 ask_alyf/ask_alyf/api.py:400
+#: ask_alyf/ask_alyf/api.py:477
 msgid "New Conversation"
 msgstr "新对话"
 
@@ -1022,7 +1037,7 @@ msgstr "未找到活动表单。"
 msgid "No conversations yet."
 msgstr "暂无对话。"
 
-#: ask_alyf/ask_alyf/tools.py:1087
+#: ask_alyf/ask_alyf/tools.py:1093
 #, python-brace-format
 msgid "No documentation URL was found for app '{0}'."
 msgstr "未找到应用 '{0}' 的文档URL。"
@@ -1031,48 +1046,48 @@ msgstr "未找到应用 '{0}' 的文档URL。"
 msgid "No form is currently open."
 msgstr "当前没有打开的表单。"
 
-#: ask_alyf/ask_alyf/tools.py:190
+#: ask_alyf/ask_alyf/tools.py:196
 msgid "No installed app code roots were found."
 msgstr "未找到已安装应用的代码根目录。"
 
-#: ask_alyf/ask_alyf/tools.py:420
+#: ask_alyf/ask_alyf/tools.py:426
 msgid "No matching file was found."
 msgstr "未找到匹配的文件。"
 
-#: ask_alyf/ask_alyf/api.py:248
+#: ask_alyf/ask_alyf/api.py:249
 #, python-brace-format
 msgid "No pending operation matches call_id '{0}'."
 msgstr "没有待处理操作匹配 call_id '{0}'。"
 
-#: ask_alyf/ask_alyf/tools.py:1104
+#: ask_alyf/ask_alyf/tools.py:1110
 #, python-brace-format
 msgid "No pyproject.toml was found for app '{0}'."
 msgstr "未找到应用 '{0}' 的 pyproject.toml。"
 
-#: ask_alyf/ask_alyf/tools.py:1002
+#: ask_alyf/ask_alyf/tools.py:1008
 #, python-brace-format
 msgid "No repository URL was found for app '{0}'."
 msgstr "未找到应用 '{0}' 的仓库URL。"
 
-#: ask_alyf/ask_alyf/api.py:1075
+#: ask_alyf/ask_alyf/api.py:1081
 msgid "No valid file provided."
 msgstr "未提供有效的文件。"
 
-#: ask_alyf/ask_alyf/tools.py:992
+#: ask_alyf/ask_alyf/tools.py:998
 #, python-brace-format
 msgid "No version was found for app '{0}'."
 msgstr "未找到应用 '{0}' 的版本。"
 
-#: ask_alyf/ask_alyf/api.py:977
+#: ask_alyf/ask_alyf/api.py:983
 #, python-brace-format
 msgid "Not set: {0}"
 msgstr "未应用：{0}"
 
 #. Description of the 'Excluded DocTypes' (Table MultiSelect) field in DocType
 #. 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:75
-msgid "One DocType per line. These DocTypes stay read-only in Agent mode."
-msgstr "每行一个 DocType。这些 DocTypes 在 Agent 模式下保持只读。"
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:76
+msgid "One DocType per line. Document actions in Agent mode cannot change these DocTypes. This does not apply to method calls."
+msgstr ""
 
 #. Description of a DocType
 #: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json:4
@@ -1084,23 +1099,23 @@ msgstr "单个 LangGraph 检查点。由 FrappeCheckpointSaver 写入，而非�
 msgid "One pending write of a LangGraph checkpoint. Written by FrappeCheckpointSaver, not by users."
 msgstr "LangGraph 检查点的一次待处理写入。由 FrappeCheckpointSaver 写入，而非由用户写入。"
 
-#: ask_alyf/ask_alyf/tools.py:958
+#: ask_alyf/ask_alyf/tools.py:964
 msgid "Only Administrator and System Manager can run SQL queries."
 msgstr "只有管理员和系统经理才能运行 SQL 查询。"
 
-#: ask_alyf/ask_alyf/tools.py:1007
+#: ask_alyf/ask_alyf/tools.py:1013
 msgid "Only GitHub repositories are supported for release lookup."
 msgstr "版本查找仅支持 GitHub 仓库。"
 
-#: ask_alyf/ask_alyf/tools.py:961
+#: ask_alyf/ask_alyf/tools.py:967
 msgid "Only a single read-only SQL statement is allowed."
 msgstr "仅允许单个只读 SQL 语句。"
 
-#: ask_alyf/ask_alyf/api.py:741
+#: ask_alyf/ask_alyf/api.py:742
 msgid "Only backend actions can be confirmed by this endpoint."
 msgstr "此端点仅可确认 backend actions。"
 
-#: ask_alyf/ask_alyf/tools.py:964
+#: ask_alyf/ask_alyf/tools.py:970
 msgid "Only read-only SQL statements are allowed."
 msgstr "仅允许只读 SQL 语句。"
 
@@ -1139,7 +1154,7 @@ msgstr "正在打开未保存的 {0}"
 #. Description of the 'Base URL' (Data) field in DocType 'Ask ALYF Settings'
 #. Description of the 'Vision Base URL' (Data) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:57
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:58
 msgid "Optional. Overrides the provider's default endpoint, e.g. for OpenAI-compatible APIs."
 msgstr "可选。覆盖提供商的默认端点，例如用于兼容 OpenAI 的 API。"
 
@@ -1148,12 +1163,12 @@ msgstr "可选。覆盖提供商的默认端点，例如用于兼容 OpenAI 的 
 msgid "Parent Checkpoint ID"
 msgstr "父检查点 ID"
 
-#: ask_alyf/ask_alyf/tools.py:501
+#: ask_alyf/ask_alyf/tools.py:507
 #, python-brace-format
 msgid "Path '{0}' must point to a file inside an installed app."
 msgstr "路径 '{0}' 必须指向已安装应用内的文件。"
 
-#: ask_alyf/ask_alyf/tools.py:263
+#: ask_alyf/ask_alyf/tools.py:269
 #, python-brace-format
 msgid "Path '{0}' was not found in app '{1}'."
 msgstr "在应用 '{1}' 中未找到路径 '{0}'。"
@@ -1163,7 +1178,7 @@ msgstr "在应用 '{1}' 中未找到路径 '{0}'。"
 msgid "Path is not a file: {0}"
 msgstr "路径不是文件：{0}"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:93 ask_alyf/ask_alyf/tools.py:212
+#: ask_alyf/ask_alyf/deep_agent_backend.py:93 ask_alyf/ask_alyf/tools.py:218
 msgid "Path must start with an installed app name."
 msgstr "路径必须以已安装的应用名称开头。"
 
@@ -1180,7 +1195,7 @@ msgstr "待处理操作"
 msgid "Planning the next steps"
 msgstr "正在规划后续步骤"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:161
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:165
 msgid "Please configure an API key first and save the settings, then we can fetch available models."
 msgstr "请先配置 API 密钥并保存设置，然后我们才能获取可用的模型。"
 
@@ -1272,15 +1287,15 @@ msgstr "上一页"
 msgid "Projects"
 msgstr "项目"
 
-#: ask_alyf/ask_alyf/tools.py:1582
+#: ask_alyf/ask_alyf/tools.py:1589
 msgid "Provide at least one chart in frappe_charts."
 msgstr "请在 frappe_charts 中至少提供一个图表。"
 
-#: ask_alyf/ask_alyf/tools.py:445
+#: ask_alyf/ask_alyf/tools.py:451
 msgid "Provide at least one label to translate."
 msgstr "请至少提供一个要翻译的标签。"
 
-#: ask_alyf/ask_alyf/tools.py:464 ask_alyf/ask_alyf/tools.py:603
+#: ask_alyf/ask_alyf/tools.py:470 ask_alyf/ask_alyf/tools.py:609
 msgid "Query is required."
 msgstr "查询为必填项。"
 
@@ -1311,13 +1326,13 @@ msgstr "正在读取 {0} 列表"
 msgid "Reading {0}, lines {1}-{2}"
 msgstr "正在读取 {0} 的第 {1}-{2} 行"
 
-#: ask_alyf/ask_alyf/api.py:871 ask_alyf/ask_alyf/api.py:983
+#: ask_alyf/ask_alyf/api.py:877 ask_alyf/ask_alyf/api.py:989
 #, python-brace-format
 msgid "Reason: {0}"
 msgstr "原因：{0}"
 
 #. Label of a Select field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:183
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
 msgid "Reasoning Effort"
 msgstr "推理强度"
 
@@ -1326,11 +1341,11 @@ msgstr "推理强度"
 msgid "Records to create ({0})"
 msgstr "要创建的记录 ({0})"
 
-#: ask_alyf/ask_alyf/tools.py:706
+#: ask_alyf/ask_alyf/tools.py:712
 msgid "Reference doctype is required."
 msgstr "源单据类型为必填项。"
 
-#: ask_alyf/ask_alyf/tools.py:710
+#: ask_alyf/ask_alyf/tools.py:716
 msgid "Reference name is required."
 msgstr "源单据为必填项。"
 
@@ -1368,7 +1383,7 @@ msgstr "已还原。"
 msgid "Route action needs correction."
 msgstr "路由操作需要更正。"
 
-#: ask_alyf/ask_alyf/tools.py:1614
+#: ask_alyf/ask_alyf/tools.py:1621
 #, python-brace-format
 msgid "Route part #{0} must be a non-empty string."
 msgstr "路由部分 #{0} 必须是非空字符串。"
@@ -1383,7 +1398,7 @@ msgid "Running {0}"
 msgstr "正在运行 {0}"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:149
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:150
 msgid "Same as Chat"
 msgstr "与聊天相同"
 
@@ -1507,7 +1522,7 @@ msgstr "技能提案需要修正。"
 msgid "Skill title is required."
 msgstr "技能标题为必填项。"
 
-#: ask_alyf/ask_alyf/tools.py:1350
+#: ask_alyf/ask_alyf/tools.py:1357
 msgid "Some rows failed."
 msgstr "部分行失败。"
 
@@ -1540,11 +1555,11 @@ msgstr "开始新的对话"
 
 #. Description of the 'Chat Model' (Autocomplete) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:69
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:70
 msgid "Start typing to choose a model. Available models are loaded from the configured provider."
 msgstr "开始输入以选择模型。可用模型从已配置的供应商加载。"
 
-#: ask_alyf/ask_alyf/api.py:914
+#: ask_alyf/ask_alyf/api.py:920
 msgid "Status must be one of success, failed, or rejected."
 msgstr "状态必须是 success、failed 或 rejected 之一。"
 
@@ -1560,7 +1575,7 @@ msgstr "库存"
 msgid "Stop this run"
 msgstr "停止本次运行"
 
-#: ask_alyf/ask_alyf/api.py:631
+#: ask_alyf/ask_alyf/api.py:632
 msgid "Stopped. Send a message to pick up from here."
 msgstr "已停止。发送消息即可从此处继续。"
 
@@ -1582,12 +1597,12 @@ msgid "Support"
 msgstr "支持"
 
 #. Label of a Phone field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:96
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:97
 msgid "Support Phone Number"
 msgstr "支持电话号码"
 
 #. Label of a Code field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:84
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:85
 msgid "System Prompt"
 msgstr "系统提示"
 
@@ -1609,7 +1624,7 @@ msgstr "任务路径"
 msgid "That confirmation did not match this operation. Propose it again on its own."
 msgstr "该确认与此操作不匹配。请单独重新提出该操作。"
 
-#: ask_alyf/ask_alyf/tools.py:1030
+#: ask_alyf/ask_alyf/tools.py:1036
 msgid "The Compendium app is not installed."
 msgstr "未安装 Compendium 应用。"
 
@@ -1617,44 +1632,44 @@ msgstr "未安装 Compendium 应用。"
 msgid "The action could not be completed."
 msgstr "无法完成该操作。"
 
-#: ask_alyf/ask_alyf/api.py:534 ask_alyf/ask_alyf/api.py:564
+#: ask_alyf/ask_alyf/api.py:535 ask_alyf/ask_alyf/api.py:565
 msgid "The background job does not match this message."
 msgstr "后台作业与此消息不匹配。"
 
-#: ask_alyf/ask_alyf/api.py:532 ask_alyf/ask_alyf/api.py:560
-#: ask_alyf/ask_alyf/api.py:586
+#: ask_alyf/ask_alyf/api.py:533 ask_alyf/ask_alyf/api.py:561
+#: ask_alyf/ask_alyf/api.py:587
 msgid "The message could not be found in this conversation."
 msgstr "在此对话中找不到该消息。"
 
-#: ask_alyf/ask_alyf/agent.py:738
+#: ask_alyf/ask_alyf/agent.py:752
 msgid "The operation was completed, but the follow-up response could not be generated."
 msgstr "操作已完成，但无法生成后续回复。"
 
-#: ask_alyf/ask_alyf/api.py:908
+#: ask_alyf/ask_alyf/api.py:914
 msgid "The pending operation is not a frontend action."
 msgstr "待处理操作不是前端操作。"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:260
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:264
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support Reasoning Effort ({1})."
 msgstr "所选聊天模型（{0}）不支持推理强度（{1}）。"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:257
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:261
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support Reasoning Effort ({1}). Supported values: {2}."
 msgstr "所选聊天模型（{0}）不支持推理强度（{1}）。支持的值：{2}。"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:111
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:115
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support function calling."
 msgstr "所选聊天模型（{0}）不支持函数调用。"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:122
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:126
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support vision. Choose a vision-capable chat model or configure a separate vision model."
 msgstr "所选聊天模型（{0}）不支持视觉功能。请选择支持视觉的聊天模型，或配置单独的视觉模型。"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:130
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:134
 #, python-brace-format
 msgid "The selected Vision Model ({0}) does not support vision."
 msgstr "所选视觉模型（{0}）不支持视觉功能。"
@@ -1663,11 +1678,11 @@ msgstr "所选视觉模型（{0}）不支持视觉功能。"
 msgid "The user rejected this operation."
 msgstr "用户拒绝了此操作。"
 
-#: ask_alyf/ask_alyf/api.py:902
+#: ask_alyf/ask_alyf/api.py:908
 msgid "There is no pending frontend action to resolve."
 msgstr "没有待解决的前端操作。"
 
-#: ask_alyf/ask_alyf/api.py:733
+#: ask_alyf/ask_alyf/api.py:734
 msgid "There is no pending operation to confirm."
 msgstr "没有待确认的待处理操作。"
 
@@ -1686,20 +1701,20 @@ msgstr "这需要一点时间..."
 msgid "Thread ID"
 msgstr "线程 ID"
 
-#: ask_alyf/ask_alyf/tools.py:1458
+#: ask_alyf/ask_alyf/tools.py:1465
 msgid "Too many chart datasets."
 msgstr "图表数据集过多。"
 
-#: ask_alyf/ask_alyf/tools.py:1439
+#: ask_alyf/ask_alyf/tools.py:1446
 msgid "Too many chart labels."
 msgstr "图表标签过多。"
 
-#: ask_alyf/ask_alyf/tools.py:1585
+#: ask_alyf/ask_alyf/tools.py:1592
 msgid "Too many charts in one request."
 msgstr "一个请求中的图表过多。"
 
 #. Label of a Tab Break field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:189
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:190
 msgid "Tracing"
 msgstr "追踪"
 
@@ -1707,21 +1722,21 @@ msgstr "追踪"
 msgid "Translating labels"
 msgstr "正在翻译标签"
 
-#: ask_alyf/ask_alyf/tools.py:1188
+#: ask_alyf/ask_alyf/tools.py:1194
 msgid "Unknown error."
 msgstr "未知错误。"
 
-#: ask_alyf/ask_alyf/tools.py:1289
+#: ask_alyf/ask_alyf/tools.py:1296
 #, python-brace-format
 msgid "Unsupported action '{0}'."
 msgstr "不支持的操作 '{0}'。"
 
-#: ask_alyf/ask_alyf/tools.py:865
+#: ask_alyf/ask_alyf/tools.py:871
 #, python-brace-format
 msgid "Unsupported file type '{0}'. Supported types: PDF, PNG, JPG, GIF, WebP."
 msgstr "不支持的文件类型 '{0}'。支持的类型：PDF、PNG、JPG、GIF、WebP。"
 
-#: ask_alyf/ask_alyf/tools.py:1600 ask_alyf/ask_alyf/tools.py:1674
+#: ask_alyf/ask_alyf/tools.py:1607 ask_alyf/ask_alyf/tools.py:1681
 #, python-brace-format
 msgid "Unsupported frontend action '{0}'."
 msgstr "不支持的前端操作 '{0}'。"
@@ -1731,21 +1746,21 @@ msgstr "不支持的前端操作 '{0}'。"
 msgid "Unsupported frontend action: {0}"
 msgstr "不支持的前端操作：{0}"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:189
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:193
 #, python-brace-format
 msgid "Unsupported model configuration: {0}"
 msgstr "不支持的模型配置：{0}"
 
-#: ask_alyf/ask_alyf/tools.py:1130 ask_alyf/ask_alyf/tools.py:1150
+#: ask_alyf/ask_alyf/tools.py:1136 ask_alyf/ask_alyf/tools.py:1156
 #, python-brace-format
 msgid "Unsupported operation kind '{0}'."
 msgstr "不支持的操作类型 '{0}'。"
 
-#: ask_alyf/ask_alyf/tools.py:1499
+#: ask_alyf/ask_alyf/tools.py:1506
 msgid "Unsupported or missing chart type."
 msgstr "不支持或缺少的图表类型。"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:142
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:146
 #, python-brace-format
 msgid "Unsupported {0}: {1}"
 msgstr "不支持的{0}：{1}"
@@ -1779,27 +1794,27 @@ msgid "Value Type"
 msgstr "值类型"
 
 #. Label of a Password field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:170
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:171
 msgid "Vision API Key"
 msgstr "Vision API 密钥"
 
 #. Label of a Data field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:164
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:165
 msgid "Vision Base URL"
 msgstr "Vision 基础 URL"
 
 #. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:155
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:156
 msgid "Vision LLM Provider"
 msgstr "Vision LLM 提供商"
 
 #. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:176
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:177
 msgid "Vision Model"
 msgstr "Vision 模型"
 
 #. Label of a Tab Break field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:143
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:144
 msgid "Vision Provider"
 msgstr "Vision 提供商"
 
@@ -1861,16 +1876,16 @@ msgstr "哪些项目任务已逾期？"
 msgid "Which users logged in today?"
 msgstr "今天哪些用户已登录？"
 
-#: ask_alyf/ask_alyf/api.py:366 ask_alyf/ask_alyf/api.py:378
-#: ask_alyf/ask_alyf/api.py:395 ask_alyf/ask_alyf/api.py:425
-#: ask_alyf/ask_alyf/api.py:451 ask_alyf/ask_alyf/api.py:519
-#: ask_alyf/ask_alyf/api.py:543 ask_alyf/ask_alyf/api.py:723
-#: ask_alyf/ask_alyf/api.py:791 ask_alyf/ask_alyf/api.py:896
-#: ask_alyf/ask_alyf/api.py:1020 ask_alyf/ask_alyf/api.py:1058
+#: ask_alyf/ask_alyf/api.py:367 ask_alyf/ask_alyf/api.py:379
+#: ask_alyf/ask_alyf/api.py:396 ask_alyf/ask_alyf/api.py:426
+#: ask_alyf/ask_alyf/api.py:452 ask_alyf/ask_alyf/api.py:520
+#: ask_alyf/ask_alyf/api.py:544 ask_alyf/ask_alyf/api.py:724
+#: ask_alyf/ask_alyf/api.py:797 ask_alyf/ask_alyf/api.py:902
+#: ask_alyf/ask_alyf/api.py:1026 ask_alyf/ask_alyf/api.py:1064
 msgid "You do not have access to Ask ALYF."
 msgstr "您无权访问 Ask ALYF。"
 
-#: ask_alyf/ask_alyf/api.py:1027
+#: ask_alyf/ask_alyf/api.py:1033
 #, python-brace-format
 msgid "You do not have read permission on {0}."
 msgstr "您没有 {0} 的读取权限。"
@@ -1887,7 +1902,7 @@ msgstr "操作"
 msgid "assistant"
 msgstr "助手"
 
-#: ask_alyf/ask_alyf/api.py:867
+#: ask_alyf/ask_alyf/api.py:873
 msgid "chart"
 msgstr "图表"
 
@@ -1900,40 +1915,40 @@ msgstr "调试会话"
 msgid "doctype"
 msgstr "单据类型"
 
-#: ask_alyf/ask_alyf/api.py:947
+#: ask_alyf/ask_alyf/api.py:953
 msgid "frontend action"
 msgstr "前端操作"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "high"
 msgstr "高"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "low"
 msgstr "低"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "max"
 msgstr "最高"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "medium"
 msgstr "中"
 
-#: ask_alyf/ask_alyf/tools.py:1345
+#: ask_alyf/ask_alyf/tools.py:1352
 #, python-brace-format
 msgid "row {0}"
 msgstr "第 {0} 行"
 
-#: ask_alyf/ask_alyf/tools.py:1343
+#: ask_alyf/ask_alyf/tools.py:1350
 #, python-brace-format
 msgid "row {0}: {1}"
 msgstr "第 {0} 行：{1}"
@@ -1944,11 +1959,11 @@ msgstr "目标路由"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "xhigh"
 msgstr "超高"
 
-#: ask_alyf/ask_alyf/tools.py:917
+#: ask_alyf/ask_alyf/tools.py:923
 #, python-brace-format
 msgid "{0} '{1}' was not found."
 msgstr "未找到 {0} '{1}'。"
