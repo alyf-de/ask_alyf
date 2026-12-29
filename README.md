@@ -97,7 +97,8 @@ Agent mode has additional guardrails:
 - Every write operation requires explicit user confirmation before execution.
 - Bulk writes are intentionally limited. `batch_insert` can create multiple records of the same DocType, but each row still goes through framework validation.
 - Framework rules are respected. For example, submitted documents must be cancelled before they can be deleted.
-- Administrators can exclude selected DocTypes from Agent mode in **Ask ALYF Settings**.
+- Administrators can add DocTypes to _Excluded DocTypes_ in **Ask ALYF Settings**. Document actions in Agent mode cannot change these DocTypes. This does not apply to method calls.
+- Agent mode can call whitelisted methods only if _Allow Method Calls_ is enabled in **Ask ALYF Settings**. It is off by default. A method can change any record that its own checks allow, including records of _Excluded DocTypes_.
 
 Read-only SQL is available only to Administrator and System Manager users.
 
@@ -115,6 +116,7 @@ Common settings include:
 - _Chat Model_
 - _Allow Agent Mode_
 - _Allow Code Search_
+- _Allow Method Calls_
 - _Allow File Upload_
 - _Allow Field Agent_
 - _Excluded DocTypes_
@@ -213,7 +215,7 @@ Agent mode includes the Ask mode tools plus tools that prepare confirmed actions
 - `delete` deletes a document when framework rules allow it
 - `rename_doc` renames a document
 - `attach_file` attaches a **File** to a document
-- `run_whitelisted_method` calls an accessible `@frappe.whitelist()` method (pass keyword arguments as `method_kwargs`)
+- `run_whitelisted_method` calls an accessible `@frappe.whitelist()` method (pass keyword arguments as `method_kwargs`). It is registered only when _Allow Method Calls_ is enabled
 - `write_skill` proposes a new **Ask ALYF Skill**, for users who may create one
 - `frm_set_value` sets a field on the active form in the browser
 - `frm_add_child` adds a child table row on the active form in the browser

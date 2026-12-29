@@ -13,6 +13,7 @@
   "enabled",
   "allow_agent_mode",
   "allow_code_search",
+  "allow_method_calls",
   "allow_file_upload",
   "allow_field_agent",
   "allow_conversation_deletion",
@@ -72,7 +73,7 @@
    "label": "Chat Model"
   },
   {
-   "description": "One DocType per line. These DocTypes stay read-only in Agent mode.",
+   "description": "One DocType per line. Document actions in Agent mode cannot change these DocTypes. This does not apply to method calls.",
    "fieldname": "excluded_doctypes",
    "fieldtype": "Table MultiSelect",
    "label": "Excluded DocTypes",
@@ -212,12 +213,20 @@
    "fieldtype": "Data",
    "label": "LangSmith Project",
    "mandatory_depends_on": "enable_tracing"
+  },
+  {
+   "default": "0",
+   "description": "Agent mode can call whitelisted methods after confirmation. These methods can also change Excluded DocTypes.",
+   "fieldname": "allow_method_calls",
+   "fieldtype": "Check",
+   "label": "Allow Method Calls"
   }
  ],
  "grid_page_length": 50,
  "issingle": 1,
+ "link_display_mode": "Search",
  "links": [],
- "modified": "2026-10-12 04:05:12.521622",
+ "modified": "2026-12-30 02:07:35.567331",
  "modified_by": "Administrator",
  "module": "Ask ALYF",
  "name": "Ask ALYF Settings",

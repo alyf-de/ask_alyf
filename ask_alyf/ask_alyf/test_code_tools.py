@@ -50,6 +50,7 @@ class FakeSettings(SimpleNamespace):
 		self,
 		*,
 		allow_code_search: bool,
+		allow_method_calls: bool = False,
 		reasoning_effort: str = "",
 		enable_tracing: int = 0,
 		langsmith_endpoint: str = "",
@@ -58,6 +59,7 @@ class FakeSettings(SimpleNamespace):
 	):
 		super().__init__(
 			allow_code_search=allow_code_search,
+			allow_method_calls=allow_method_calls,
 			system_prompt="",
 			model="gpt-test",
 			llm_provider="openai",
@@ -71,6 +73,9 @@ class FakeSettings(SimpleNamespace):
 
 	def is_code_search_enabled(self) -> bool:
 		return bool(self.allow_code_search)
+
+	def are_method_calls_allowed(self) -> bool:
+		return bool(self.allow_method_calls)
 
 	def get_password(self, fieldname, raise_exception=False):
 		return self._passwords.get(fieldname) or ""
@@ -1031,7 +1036,6 @@ class UnitTestCodeTools(UnitTestCase):
 			"delete",
 			"rename_doc",
 			"attach_file",
-			"run_whitelisted_method",
 		}
 
 		agent_runner = self.make_runner(allow_code_search=False, mode="Agent")
@@ -1040,6 +1044,35 @@ class UnitTestCodeTools(UnitTestCase):
 		self.assertTrue(proposal_tools.issubset(agent_tool_names))
 		# No host filesystem, shell, or direct execution capability leaks in.
 		self.assertFalse(host_mutation_tools.intersection(agent_tool_names))
+
+	def test_method_call_tool_is_registered_only_in_agent_mode_when_allowed(self):
+		for mode, allow_method_calls, expected in (
+			("Agent", True, True),
+			("Agent", False, False),
+			("Ask", True, False),
+		):
+			with self.subTest(mode=mode, allow_method_calls=allow_method_calls):
+				runner = self.make_runner(allow_code_search=False, mode=mode)
+				runner.settings.allow_method_calls = allow_method_calls
+				tool_names = {tool.__name__ for tool in runner._build_tools()}
+				self.assertEqual("run_whitelisted_method" in tool_names, expected)
+
+	def test_execute_action_runs_a_method_only_when_allowed(self):
+		action = {"action": "run_method", "method": "frappe.ping", "args": {}}
+
+		allowed = FakeSettings(allow_code_search=False, allow_method_calls=True)
+		with patch("ask_alyf.ask_alyf.tools.get_settings", return_value=allowed):
+			self.assertEqual(tools.execute_action(action), "pong")
+
+		disallowed = FakeSettings(allow_code_search=False, allow_method_calls=False)
+		with (
+			patch("ask_alyf.ask_alyf.tools.get_settings", return_value=disallowed),
+			patch("ask_alyf.ask_alyf.tools.frappe.call") as call_method,
+			self.assertRaisesRegex(frappe.ValidationError, "Method calls are disabled"),
+		):
+			tools.execute_action(action)
+
+		call_method.assert_not_called()
 
 	def test_compendium_tools_are_registered_only_when_the_app_is_installed(self):
 		compendium_tools = {"search_compendium", "read_compendium_page"}
