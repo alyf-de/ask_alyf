@@ -17,6 +17,7 @@ from ask_alyf.ask_alyf.checkpointer import delete_checkpoints
 from ask_alyf.ask_alyf.tools import (
 	OPERATION_KIND_BACKEND,
 	OPERATION_KIND_FRONTEND,
+	ensure_method_calls_allowed,
 	get_settings,
 	validate_frappe_charts_payload,
 )
@@ -739,6 +740,11 @@ def confirm_pending_operation(conversation: str, call_id: str = "", mode: str = 
 	normalized_mode = normalize_mode(mode)
 	if pending_operation.get("kind") != OPERATION_KIND_BACKEND:
 		frappe.throw(_("Only backend actions can be confirmed by this endpoint."))
+
+	# If the setting was turned off after the proposal, the resumed agent no
+	# longer has the tool, so it would never reach the check in execute_action.
+	if pending_operation.get("tool") == "run_method":
+		ensure_method_calls_allowed()
 
 	remaining = [op for op in all_operations if op.get("call_id") != pending_operation.get("call_id")]
 
