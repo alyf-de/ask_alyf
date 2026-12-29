@@ -267,6 +267,19 @@ class ToolCallLogMiddleware(AgentMiddleware):
 				tool_call_id=call_id,
 			)
 
+		# The user turned down a method call, or moved on from it, after an
+		# administrator had disabled method calls. The rebuilt agent has no such
+		# tool, and LangGraph would tell the model to try one of the others.
+		if call.get("name") == "run_whitelisted_method" and request.tool is None:
+			return ToolMessage(
+				content=(
+					"This method call did not run, and the tool is no longer available. "
+					"Do not try to do the same in another way unless the user asks for it."
+				),
+				name="run_whitelisted_method",
+				tool_call_id=call_id,
+			)
+
 		args = _summarize_tool_args(call.get("args"))
 		self.runtime.begin_tool_call(
 			call_id,
