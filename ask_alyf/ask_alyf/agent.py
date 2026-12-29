@@ -574,11 +574,12 @@ Mode awareness and behavior:
 					self.toolset.rename_doc,
 					self.toolset.attach_file,
 					self.toolset.open_prefilled_doc,
-					self.toolset.run_whitelisted_method,
 					self.toolset.frm_set_value,
 					self.toolset.frm_add_child,
 				]
 			)
+			if self.settings.are_method_calls_allowed():
+				tool_defs.append(self.toolset.run_whitelisted_method)
 
 		return [in_private_frappe_context(fn) for fn in tool_defs]
 

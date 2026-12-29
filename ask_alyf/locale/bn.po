@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ask ALYF VERSION\n"
 "Report-Msgid-Bugs-To: hallo@alyf.de\n"
-"POT-Creation-Date: 2026-12-17 18:07+0053\n"
+"POT-Creation-Date: 2026-12-29 21:39+0053\n"
 "PO-Revision-Date: 2026-05-02 19:04+0053\n"
 "Last-Translator: hallo@alyf.de\n"
 "Language: bn\n"
@@ -30,74 +30,85 @@ msgstr "লুকানো পাথে অ্যাক্সেস অনুম
 msgid "Accounts"
 msgstr "অ্যাকাউন্টস"
 
-#: ask_alyf/ask_alyf/tools.py:1520
+#: ask_alyf/ask_alyf/tools.py:1527
 msgid "Action field 'args' must be an object."
 msgstr "অ্যাকশন ফিল্ড 'args' একটি অবজেক্ট হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1486 ask_alyf/ask_alyf/tools.py:1497
+#: ask_alyf/ask_alyf/tools.py:1493 ask_alyf/ask_alyf/tools.py:1504
 msgid "Action field 'doctype' is required."
 msgstr "অ্যাকশন ফিল্ড 'doctype' প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:1515
+#: ask_alyf/ask_alyf/tools.py:1522
 msgid "Action field 'file_id' is required."
 msgstr "অ্যাকশন ফিল্ড 'file_id' প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:1501
+#: ask_alyf/ask_alyf/tools.py:1508
 msgid "Action field 'records' must be a non-empty list."
 msgstr "অ্যাকশন ফিল্ড 'records' একটি অ-খালি তালিকা হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1505
+#: ask_alyf/ask_alyf/tools.py:1512
 #, python-brace-format
 msgid "Action field 'records' row #{0} must be an object."
 msgstr "অ্যাকশন ফিল্ড 'records' এর সারি #{0} একটি অবজেক্ট হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1490
+#: ask_alyf/ask_alyf/tools.py:1497
 msgid "Action field 'values' must be an object."
 msgstr "অ্যাকশন ফিল্ড 'values' একটি অবজেক্ট হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1430
+#: ask_alyf/ask_alyf/tools.py:1437
 #, python-brace-format
 msgid "Action field '{0}' must be an object."
 msgstr "অ্যাকশন ফিল্ড '{0}' একটি অবজেক্ট হতে হবে।"
 
-#: ask_alyf/ask_alyf/toolset.py:1269
+#: ask_alyf/ask_alyf/toolset.py:1270
 #, python-brace-format
 msgid "Add a row to {0} on current form"
 msgstr "বর্তমান ফর্মে {0}-এ একটি সারি যোগ করুন"
 
-#: ask_alyf/ask_alyf/toolset.py:1271
+#: ask_alyf/ask_alyf/toolset.py:1272
 msgid "Add child row action needs correction."
 msgstr "চাইল্ড সারি যোগ করার অ্যাকশনের সংশোধন প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/api.py:158
+#. Description of the 'Allow Method Calls' (Check) field in DocType 'Ask ALYF
+#. Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:219
+msgid "Agent mode can call whitelisted methods after confirmation. These methods can also change Excluded DocTypes."
+msgstr ""
+
+#: ask_alyf/ask_alyf/api.py:159
 msgid "Agent mode is disabled or not available for your user."
 msgstr "এজেন্ট মোড নিষ্ক্রিয় বা আপনার ব্যবহারকারীর জন্য উপলব্ধ নয়।"
 
 #. Label of the allow_agent_mode (Check) field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:91
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:92
 msgid "Allow Agent Mode"
 msgstr "এজেন্ট মোড অনুমোদন করুন"
 
 #. Label of the allow_code_search (Check) field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:106
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:107
 msgid "Allow Code Search"
 msgstr "কোড অনুসন্ধান অনুমোদন করুন"
 
 #. Label of the allow_conversation_deletion (Check) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:118
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:119
 msgid "Allow Conversation Deletion"
 msgstr "কথোপকথন মুছে ফেলার অনুমতি দিন"
 
 #. Label of the allow_field_agent (Check) field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:134
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:135
 msgid "Allow Field Agent"
 msgstr "ফিল্ড এজেন্ট অনুমোদন করুন"
 
 #. Label of the allow_file_upload (Check) field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:112
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:113
 msgid "Allow File Upload"
 msgstr "ফাইল আপলোড অনুমোদন করুন"
+
+#. Label of the allow_method_calls (Check) field in DocType 'Ask ALYF Settings'
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:222
+msgid "Allow Method Calls"
+msgstr ""
 
 #: ask_alyf/ask_alyf/toolset.py:1001
 msgid "Amend proposal needs correction."
@@ -113,13 +124,13 @@ msgstr "{0} {1} সংশোধন করুন"
 msgid "Amending {0}"
 msgstr "{0} সংশোধন করা হচ্ছে"
 
-#: ask_alyf/ask_alyf/tools.py:1478
+#: ask_alyf/ask_alyf/tools.py:1485
 #, python-brace-format
 msgid "And {0} more."
 msgstr "এবং আরও {0} টি।"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:100 ask_alyf/ask_alyf/tools.py:151
-#: ask_alyf/ask_alyf/tools.py:1098
+#: ask_alyf/ask_alyf/deep_agent_backend.py:100 ask_alyf/ask_alyf/tools.py:157
+#: ask_alyf/ask_alyf/tools.py:1104
 #, python-brace-format
 msgid "App '{0}' is not installed."
 msgstr "অ্যাপ '{0}' ইনস্টল করা নেই।"
@@ -162,7 +173,7 @@ msgstr "Ask ALYF অনবোর্ডিং"
 
 #. Name of a DocType
 #. Label of a Workspace Sidebar Item
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:223
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:232
 #: ask_alyf/workspace_sidebar/ask_alyf.json:14
 msgid "Ask ALYF Settings"
 msgstr "Ask ALYF সেটিংস"
@@ -181,11 +192,11 @@ msgstr "Ask ALYF ব্যবহারকারী"
 msgid "Ask ALYF could not finish processing this message. Please try again."
 msgstr "Ask ALYF এই বার্তাটির প্রক্রিয়াকরণ শেষ করতে পারেনি। অনুগ্রহ করে আবার চেষ্টা করুন।"
 
-#: ask_alyf/ask_alyf/api.py:436
+#: ask_alyf/ask_alyf/api.py:437
 msgid "Ask ALYF is still working on a message in this conversation. Stop it or wait for it to finish before deleting."
 msgstr "Ask ALYF এই কথোপকথনে একটি বার্তা নিয়ে এখনও কাজ করছে। মুছে ফেলার আগে এটি থামান অথবা শেষ হওয়ার জন্য অপেক্ষা করুন।"
 
-#: ask_alyf/ask_alyf/api.py:466
+#: ask_alyf/ask_alyf/api.py:467
 msgid "Ask ALYF is still working on the previous message in this conversation."
 msgstr "Ask ALYF এই কথোপকথনের পূর্ববর্তী বার্তাটি নিয়ে এখনও কাজ করছে।"
 
@@ -278,17 +289,17 @@ msgstr "বাতিলের প্রস্তাব সংশোধন প্
 msgid "Cancel {0} {1}"
 msgstr "{0} {1} বাতিল করুন"
 
-#: ask_alyf/ask_alyf/api.py:980
+#: ask_alyf/ask_alyf/api.py:986
 #, python-brace-format
 msgid "Cancelled frontend action: {0}"
 msgstr "ফ্রন্টএন্ড অ্যাকশন বাতিল করা হয়েছে: {0}"
 
-#: ask_alyf/ask_alyf/api.py:868
+#: ask_alyf/ask_alyf/api.py:874
 #, python-brace-format
 msgid "Cancelled showing chart: {0}."
 msgstr "চার্ট দেখানো বাতিল করা হয়েছে: {0}।"
 
-#: ask_alyf/ask_alyf/api.py:829
+#: ask_alyf/ask_alyf/api.py:835
 #, python-brace-format
 msgid "Cancelled the pending operation: {0}."
 msgstr "মুলতুবি অপারেশন বাতিল করা হয়েছে: {0}।"
@@ -297,27 +308,27 @@ msgstr "মুলতুবি অপারেশন বাতিল করা �
 msgid "Changes preview"
 msgstr "পরিবর্তনের প্রিভিউ"
 
-#: ask_alyf/ask_alyf/toolset.py:1307
+#: ask_alyf/ask_alyf/toolset.py:1308
 msgid "Chart action needs correction."
 msgstr "চার্ট অ্যাকশন সংশোধন প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:1652
+#: ask_alyf/ask_alyf/tools.py:1659
 msgid "Chart data must be an object."
 msgstr "চার্ট ডেটা একটি অবজেক্ট হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1578
+#: ask_alyf/ask_alyf/tools.py:1585
 msgid "Chart data requires a non-empty datasets array."
 msgstr "চার্ট ডেটার জন্য একটি অ-খালি ডেটাসেট অ্যারে প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:1559
+#: ask_alyf/ask_alyf/tools.py:1566
 msgid "Chart data requires a non-empty labels array."
 msgstr "চার্ট ডেটার জন্য একটি অ-খালি লেবেল অ্যারে প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:1638
+#: ask_alyf/ask_alyf/tools.py:1645
 msgid "Chart height is out of range."
 msgstr "চার্টের উচ্চতা সীমার বাইরে।"
 
-#: ask_alyf/ask_alyf/tools.py:1568
+#: ask_alyf/ask_alyf/tools.py:1575
 msgid "Chart labels must be numbers or strings."
 msgstr "চার্ট লেবেল অবশ্যই সংখ্যা বা স্ট্রিং হতে হবে।"
 
@@ -346,13 +357,13 @@ msgid "Chart stock value by warehouse"
 msgstr "গুদাম অনুযায়ী স্টক মূল্যের চার্ট"
 
 #. Label of the model (Autocomplete) field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:72
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:73
 msgid "Chat Model"
 msgstr "চ্যাট মডেল"
 
 #. Label of the chat_provider_tab (Tab Break) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:123
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:124
 msgid "Chat Provider"
 msgstr "চ্যাট প্রদানকারী"
 
@@ -393,7 +404,7 @@ msgstr "চেকপয়েন্ট নেমস্পেস"
 msgid "Checkpoint Type"
 msgstr "চেকপয়েন্ট টাইপ"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:104 ask_alyf/ask_alyf/tools.py:180
+#: ask_alyf/ask_alyf/deep_agent_backend.py:104 ask_alyf/ask_alyf/tools.py:186
 msgid "Code access is restricted to installed app directories."
 msgstr "কোড অ্যাক্সেস ইনস্টল করা অ্যাপ ডিরেক্টরির মধ্যে সীমাবদ্ধ।"
 
@@ -405,7 +416,7 @@ msgstr "Ask ALYF সেটিংসে কোড অনুসন্ধান ন
 msgid "Configure a model in Ask ALYF Settings before sending messages."
 msgstr "বার্তা পাঠানোর আগে Ask ALYF সেটিংসে একটি মডেল কনফিগার করুন।"
 
-#: ask_alyf/ask_alyf/tools.py:871
+#: ask_alyf/ask_alyf/tools.py:877
 msgid "Configure a vision model in Ask ALYF Settings."
 msgstr "Ask ALYF সেটিংসে একটি ভিশন মডেল কনফিগার করুন।"
 
@@ -417,15 +428,15 @@ msgstr "বার্তা পাঠানোর আগে Ask ALYF সেটি
 msgid "Confirm all"
 msgstr "সব নিশ্চিত করুন"
 
-#: ask_alyf/ask_alyf/api.py:746 ask_alyf/public/js/ask_alyf.bundle.js:2743
+#: ask_alyf/ask_alyf/api.py:752 ask_alyf/public/js/ask_alyf.bundle.js:2743
 msgid "Confirming action..."
 msgstr "অ্যাকশন নিশ্চিত করা হচ্ছে..."
 
-#: ask_alyf/ask_alyf/api.py:429
+#: ask_alyf/ask_alyf/api.py:430
 msgid "Conversation deletion is not allowed."
 msgstr "কথোপকথন মুছে ফেলার অনুমতি নেই।"
 
-#: ask_alyf/ask_alyf/tools.py:1038
+#: ask_alyf/ask_alyf/tools.py:1044
 msgid "Conversation name is required."
 msgstr "কথোপকথনের নাম প্রয়োজন।"
 
@@ -437,16 +448,16 @@ msgstr "কথোপকথন পাওয়া যায়নি। অনু
 msgid "Copy as Markdown"
 msgstr "Markdown হিসেবে কপি করুন"
 
-#: ask_alyf/ask_alyf/api.py:862
+#: ask_alyf/ask_alyf/api.py:868
 msgid "Could not attach charts to the assistant message."
 msgstr "সহকারী বার্তায় চার্ট সংযুক্ত করা যায়নি।"
 
-#: ask_alyf/ask_alyf/api.py:776
+#: ask_alyf/ask_alyf/api.py:782
 #, python-brace-format
 msgid "Could not complete the operation: {0}."
 msgstr "অপারেশন সম্পন্ন করা যায়নি: {0}।"
 
-#: ask_alyf/ask_alyf/api.py:870
+#: ask_alyf/ask_alyf/api.py:876
 msgid "Could not display chart."
 msgstr "চার্ট প্রদর্শন করা যায়নি।"
 
@@ -454,7 +465,7 @@ msgstr "চার্ট প্রদর্শন করা যায়নি।
 msgid "Could not download chart."
 msgstr "চার্ট ডাউনলোড করা যায়নি।"
 
-#: ask_alyf/ask_alyf/tools.py:785
+#: ask_alyf/ask_alyf/tools.py:791
 msgid "Could not extract visual content from the file."
 msgstr "ফাইল থেকে ভিজ্যুয়াল কন্টেন্ট নিষ্কাশন করা যায়নি।"
 
@@ -494,7 +505,7 @@ msgstr "{0} তৈরি করুন"
 msgid "Create {0} {1} records"
 msgstr "{0} টি {1} রেকর্ড তৈরি করুন"
 
-#: ask_alyf/ask_alyf/tools.py:1442
+#: ask_alyf/ask_alyf/tools.py:1449
 #, python-brace-format
 msgid "Created {0} of {1} {2} records."
 msgstr "{1} টির মধ্যে {0} টি {2} রেকর্ড তৈরি হয়েছে।"
@@ -514,12 +525,12 @@ msgstr "বর্তমান নথি হল {0}, প্রত্যাশি�
 msgid "Current form is {0}, expected {1}."
 msgstr "বর্তমান ফর্ম হল {0}, প্রত্যাশিত {1}।"
 
-#: ask_alyf/ask_alyf/tools.py:1596 ask_alyf/ask_alyf/tools.py:1599
-#: ask_alyf/ask_alyf/tools.py:1602
+#: ask_alyf/ask_alyf/tools.py:1603 ask_alyf/ask_alyf/tools.py:1606
+#: ask_alyf/ask_alyf/tools.py:1609
 msgid "Dataset values must be numeric."
 msgstr "ডেটাসেটের মান অবশ্যই সংখ্যাসূচক হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1591
+#: ask_alyf/ask_alyf/tools.py:1598
 msgid "Dataset values must match labels length."
 msgstr "ডেটাসেটের মানগুলি অবশ্যই লেবেলের দৈর্ঘ্যের সাথে মিলতে হবে।"
 
@@ -542,7 +553,7 @@ msgstr "মুছে ফেলার প্রস্তাবনায় সং
 msgid "Delete {0} {1}"
 msgstr "{0} {1} মুছে ফেলুন"
 
-#: ask_alyf/ask_alyf/tools.py:1376
+#: ask_alyf/ask_alyf/tools.py:1382
 #, python-brace-format
 msgid "Deleted {0} {1}"
 msgstr "{0} {1} মুছে ফেলা হয়েছে"
@@ -551,7 +562,7 @@ msgstr "{0} {1} মুছে ফেলা হয়েছে"
 msgid "Describe what you want..."
 msgstr "আপনি কী চান তা বর্ণনা করুন..."
 
-#: ask_alyf/ask_alyf/tools.py:299
+#: ask_alyf/ask_alyf/tools.py:305
 #, python-brace-format
 msgid "DocType '{0}' is excluded from Agent mode."
 msgstr "DocType '{0}' এজেন্ট মোড থেকে বাদ দেওয়া হয়েছে।"
@@ -561,23 +572,23 @@ msgstr "DocType '{0}' এজেন্ট মোড থেকে বাদ দে
 msgid "DocType is excluded"
 msgstr "DocType বাদ দেওয়া হয়েছে"
 
-#: ask_alyf/ask_alyf/tools.py:1034
+#: ask_alyf/ask_alyf/tools.py:1040
 msgid "DocType is required."
 msgstr "DocType প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:951
+#: ask_alyf/ask_alyf/tools.py:957
 msgid "Document extraction did not return text."
 msgstr "নথি নিষ্কাশন কোনো টেক্সট ফেরত দেয়নি।"
 
-#: ask_alyf/ask_alyf/tools.py:975
+#: ask_alyf/ask_alyf/tools.py:981
 msgid "Document extraction did not return valid JSON."
 msgstr "নথি নিষ্কাশন বৈধ JSON ফেরত দেয়নি।"
 
-#: ask_alyf/ask_alyf/tools.py:955
+#: ask_alyf/ask_alyf/tools.py:961
 msgid "Document extraction returned an empty response."
 msgstr "ডকুমেন্ট নিষ্কাশন একটি খালি প্রতিক্রিয়া ফেরত দিয়েছে।"
 
-#: ask_alyf/ask_alyf/tools.py:1036
+#: ask_alyf/ask_alyf/tools.py:1042
 msgid "Document name is required."
 msgstr "ডকুমেন্টের নাম প্রয়োজন।"
 
@@ -593,28 +604,28 @@ msgstr "খসড়া তৈরি হচ্ছে..."
 msgid "ERPNext assistant"
 msgstr "ERPNext সহকারী"
 
-#: ask_alyf/ask_alyf/tools.py:1618
+#: ask_alyf/ask_alyf/tools.py:1625
 msgid "Each chart must be an object."
 msgstr "প্রতিটি চার্ট একটি অবজেক্ট হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1586
+#: ask_alyf/ask_alyf/tools.py:1593
 msgid "Each dataset must be an object."
 msgstr "প্রতিটি ডেটাসেট একটি অবজেক্ট হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1589
+#: ask_alyf/ask_alyf/tools.py:1596
 msgid "Each dataset needs a values array."
 msgstr "প্রতিটি ডেটাসেটের একটি মান অ্যারে প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:562
+#: ask_alyf/ask_alyf/tools.py:568
 msgid "Each label must be a string."
 msgstr "প্রতিটি লেবেল একটি স্ট্রিং হতে হবে।"
 
 #. Label of the enable_tracing (Check) field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:201
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:202
 msgid "Enable Tracing"
 msgstr "ট্রেসিং সক্ষম করুন"
 
-#: ask_alyf/ask_alyf/tools.py:680
+#: ask_alyf/ask_alyf/tools.py:686
 msgid "Entry type must be one of any, file, or directory."
 msgstr "এন্ট্রি টাইপ অবশ্যই any, file, অথবা directory-এর মধ্যে একটি হতে হবে।"
 
@@ -626,16 +637,16 @@ msgstr "বাদ দেওয়া DocType"
 
 #. Label of the excluded_doctypes (Table MultiSelect) field in DocType 'Ask
 #. ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:78
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:79
 msgid "Excluded DocTypes"
 msgstr "বাদ দেওয়া DocTypes"
 
-#: ask_alyf/ask_alyf/api.py:973
+#: ask_alyf/ask_alyf/api.py:979
 #, python-brace-format
 msgid "Executed frontend action: {0}"
 msgstr "ফ্রন্টএন্ড অ্যাকশন কার্যকর করা হয়েছে: {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1475
+#: ask_alyf/ask_alyf/tools.py:1482
 #, python-brace-format
 msgid "Failed rows: {0}"
 msgstr "ব্যর্থ সারি: {0}"
@@ -672,22 +683,22 @@ msgstr "বার্তা পাঠাতে ব্যর্থ হয়েছ
 msgid "Failed to stop the run."
 msgstr "রান বন্ধ করা যায়নি।"
 
-#: ask_alyf/ask_alyf/tools.py:1843
+#: ask_alyf/ask_alyf/tools.py:1850
 #, python-brace-format
 msgid "Field '{0}' does not exist in {1}."
 msgstr "{1}-এ '{0}' ফিল্ডটি বিদ্যমান নেই।"
 
-#: ask_alyf/ask_alyf/tools.py:1819
+#: ask_alyf/ask_alyf/tools.py:1826
 #, python-brace-format
 msgid "Field '{0}' in {1} is a child table ({2}) and must be a list of row objects."
 msgstr "{1}-এ '{0}' ফিল্ডটি একটি চাইল্ড টেবিল ({2}) এবং এটি অবশ্যই সারি অবজেক্টের একটি তালিকা হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1827
+#: ask_alyf/ask_alyf/tools.py:1834
 #, python-brace-format
 msgid "Field '{0}' row #{1} in {2} must be an object."
 msgstr "{2}-এ '{0}' ফিল্ডের সারি #{1} অবশ্যই একটি অবজেক্ট হতে হবে।"
 
-#: ask_alyf/ask_alyf/api.py:1025
+#: ask_alyf/ask_alyf/api.py:1031
 msgid "Field Agent is not enabled."
 msgstr "ফিল্ড Agent সক্ষম নয়।"
 
@@ -701,16 +712,16 @@ msgstr "ফিল্ড আপডেট করা হয়েছে।"
 msgid "Field {0} does not exist on this form."
 msgstr "এই ফর্মে {0} ফিল্ড বিদ্যমান নেই।"
 
-#: ask_alyf/ask_alyf/api.py:1078 ask_alyf/ask_alyf/tools.py:811
+#: ask_alyf/ask_alyf/api.py:1084 ask_alyf/ask_alyf/tools.py:817
 #, python-brace-format
 msgid "File '{0}' was not found."
 msgstr "'{0}' ফাইলটি পাওয়া যায়নি।"
 
-#: ask_alyf/ask_alyf/tools.py:809
+#: ask_alyf/ask_alyf/tools.py:815
 msgid "File ID is required."
 msgstr "File ID প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/api.py:1063
+#: ask_alyf/ask_alyf/api.py:1069
 msgid "File upload is not enabled."
 msgstr "ফাইল আপলোড সক্ষম নয়।"
 
@@ -728,63 +739,63 @@ msgstr "{0} ফাইল খোঁজা হচ্ছে"
 msgid "Finding {0} in {1}"
 msgstr "{1}-এ {0} ফাইল খোঁজা হচ্ছে"
 
-#: ask_alyf/ask_alyf/tools.py:1790
+#: ask_alyf/ask_alyf/tools.py:1797
 msgid "Frontend action 'frm_add_child' field 'docname' must be a string."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'frm_add_child'-এর 'docname' ফিল্ড অবশ্যই একটি স্ট্রিং হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1788
+#: ask_alyf/ask_alyf/tools.py:1795
 msgid "Frontend action 'frm_add_child' field 'doctype' must be a string."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'frm_add_child'-এর 'doctype' ফিল্ড অবশ্যই একটি স্ট্রিং হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1784
+#: ask_alyf/ask_alyf/tools.py:1791
 msgid "Frontend action 'frm_add_child' field 'values' must be an object."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'frm_add_child'-এর ফিল্ড 'values' একটি অবজেক্ট হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1781
+#: ask_alyf/ask_alyf/tools.py:1788
 msgid "Frontend action 'frm_add_child' requires a fieldname."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'frm_add_child'-এর জন্য একটি fieldname প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:1775
+#: ask_alyf/ask_alyf/tools.py:1782
 msgid "Frontend action 'frm_set_value' field 'docname' must be a string."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'frm_set_value'-এর ফিল্ড 'docname' একটি স্ট্রিং হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1773
+#: ask_alyf/ask_alyf/tools.py:1780
 msgid "Frontend action 'frm_set_value' field 'doctype' must be a string."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'frm_set_value'-এর ফিল্ড 'doctype' একটি স্ট্রিং হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1769
+#: ask_alyf/ask_alyf/tools.py:1776
 msgid "Frontend action 'frm_set_value' requires a fieldname."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'frm_set_value'-এর জন্য একটি fieldname প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:1746
+#: ask_alyf/ask_alyf/tools.py:1753
 msgid "Frontend action 'new_doc' field 'route_options' must be an object."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'new_doc'-এর ফিল্ড 'route_options' একটি অবজেক্ট হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1743
+#: ask_alyf/ask_alyf/tools.py:1750
 msgid "Frontend action 'new_doc' requires a DocType."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'new_doc'-এর জন্য একটি DocType প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:1757
+#: ask_alyf/ask_alyf/tools.py:1764
 msgid "Frontend action 'open_prefilled_doc' doc DocType must match."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'open_prefilled_doc'-এর ডকুমেন্ট DocType মিলতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1755
+#: ask_alyf/ask_alyf/tools.py:1762
 msgid "Frontend action 'open_prefilled_doc' field 'doc' must be an object."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'open_prefilled_doc'-এর ফিল্ড 'doc' একটি অবজেক্ট হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1752
+#: ask_alyf/ask_alyf/tools.py:1759
 msgid "Frontend action 'open_prefilled_doc' requires a DocType."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'open_prefilled_doc'-এর জন্য একটি DocType প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:1763
+#: ask_alyf/ask_alyf/tools.py:1770
 msgid "Frontend action 'scroll_to_field' requires a fieldname."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'scroll_to_field'-এর জন্য একটি fieldname প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:1734
+#: ask_alyf/ask_alyf/tools.py:1741
 msgid "Frontend action 'set_route' requires a non-empty route list."
 msgstr "ফ্রন্টএন্ড অ্যাকশন 'set_route'-এর জন্য একটি অ-খালি রুট তালিকা প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/api.py:982
+#: ask_alyf/ask_alyf/api.py:988
 #, python-brace-format
 msgid "Frontend action failed: {0}"
 msgstr "ফ্রন্টএন্ড অ্যাকশন ব্যর্থ হয়েছে: {0}"
@@ -793,21 +804,21 @@ msgstr "ফ্রন্টএন্ড অ্যাকশন ব্যর্থ 
 msgid "Frontend action is missing a call ID."
 msgstr "ফ্রন্টএন্ড অ্যাকশনে একটি কল ID অনুপস্থিত।"
 
-#: ask_alyf/ask_alyf/tools.py:1729
+#: ask_alyf/ask_alyf/tools.py:1736
 msgid "Frontend action payload contains an unsafe key."
 msgstr "ফ্রন্টএন্ড অ্যাকশন পেলোডে একটি অনিরাপদ কী রয়েছে।"
 
-#: ask_alyf/ask_alyf/tools.py:1726
+#: ask_alyf/ask_alyf/tools.py:1733
 msgid "Frontend action payload must be an object."
 msgstr "ফ্রন্টএন্ড অ্যাকশন পেলোড একটি অবজেক্ট হতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:1271
+#: ask_alyf/ask_alyf/tools.py:1277
 msgid "Frontend actions must be executed in the browser."
 msgstr "ফ্রন্টএন্ড অ্যাকশনগুলি অবশ্যই ব্রাউজারে কার্যকর করতে হবে।"
 
 #. Description of the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:180
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:181
 msgid "Gemini uses \"high\" for \"xhigh\" and \"max\"."
 msgstr "Gemini \"xhigh\" এবং \"max\"-এর জন্য \"high\" ব্যবহার করে।"
 
@@ -819,7 +830,7 @@ msgstr "তৈরি করুন"
 msgid "Generate with AI"
 msgstr "AI দিয়ে তৈরি করুন"
 
-#: ask_alyf/ask_alyf/api.py:809 ask_alyf/ask_alyf/api.py:926
+#: ask_alyf/ask_alyf/api.py:815 ask_alyf/ask_alyf/api.py:932
 msgid "Generating response..."
 msgstr "প্রতিক্রিয়া তৈরি করা হচ্ছে..."
 
@@ -855,28 +866,28 @@ msgstr "আমার কতগুলি ক্রয় রসিদ অপে�
 msgid "How many quotations were sent this month?"
 msgstr "এই মাসে কতগুলি কোটেশন পাঠানো হয়েছে?"
 
-#: ask_alyf/ask_alyf/api.py:647
+#: ask_alyf/ask_alyf/api.py:648
 #: ask_alyf/ask_alyf/test_tool_error_middleware.py:153
 msgid "I hit an error while processing that request. Please try again."
 msgstr "সেই অনুরোধটি প্রক্রিয়া করার সময় আমি একটি ত্রুটির সম্মুখীন হয়েছি। অনুগ্রহ করে আবার চেষ্টা করুন।"
 
-#: ask_alyf/ask_alyf/api.py:213 ask_alyf/ask_alyf/api.py:634
+#: ask_alyf/ask_alyf/api.py:214 ask_alyf/ask_alyf/api.py:635
 msgid "I've prepared the operation. Please review and confirm."
 msgstr "আমি অপারেশনটি প্রস্তুত করেছি। অনুগ্রহ করে পর্যালোচনা করে নিশ্চিত করুন।"
 
-#: ask_alyf/ask_alyf/tools.py:1278
+#: ask_alyf/ask_alyf/tools.py:1284
 msgid "Invalid action payload."
 msgstr "অবৈধ অ্যাকশন পেলোড।"
 
-#: ask_alyf/ask_alyf/tools.py:1656 ask_alyf/public/js/ask_alyf.bundle.js:3003
+#: ask_alyf/ask_alyf/tools.py:1663 ask_alyf/public/js/ask_alyf.bundle.js:3003
 msgid "Invalid chart data."
 msgstr "অবৈধ চার্ট ডেটা।"
 
-#: ask_alyf/ask_alyf/tools.py:1714
+#: ask_alyf/ask_alyf/tools.py:1721
 msgid "Invalid chart specification."
 msgstr "অবৈধ চার্ট স্পেসিফিকেশন।"
 
-#: ask_alyf/ask_alyf/tools.py:1258
+#: ask_alyf/ask_alyf/tools.py:1264
 msgid "Invalid pending operation payload."
 msgstr "অবৈধ অপেক্ষমাণ অপারেশন পেলোড।"
 
@@ -887,27 +898,27 @@ msgstr "অবৈধ regex প্যাটার্ন: {0}"
 
 #. Label of the llm_provider (Autocomplete) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:52
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:53
 msgid "LLM Provider"
 msgstr "LLM প্রদানকারী"
 
-#: ask_alyf/ask_alyf/tools.py:557
+#: ask_alyf/ask_alyf/tools.py:563
 msgid "Labels must be provided as a list of strings."
 msgstr "লেবেলগুলি স্ট্রিংয়ের একটি তালিকা হিসাবে প্রদান করতে হবে।"
 
 #. Label of the langsmith_api_key (Password) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:194
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:195
 msgid "LangSmith API Key"
 msgstr "LangSmith API কী"
 
 #. Label of the langsmith_endpoint (Data) field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:206
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:207
 msgid "LangSmith Endpoint"
 msgstr "LangSmith এন্ডপয়েন্ট"
 
 #. Label of the langsmith_project (Data) field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:213
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:214
 msgid "LangSmith Project"
 msgstr "LangSmith প্রকল্প"
 
@@ -974,26 +985,30 @@ msgstr "মেটাডেটা টাইপ"
 msgid "Method call proposal needs correction."
 msgstr "পদ্ধতি কল প্রস্তাবটির সংশোধন প্রয়োজন।"
 
+#: ask_alyf/ask_alyf/tools.py:128
+msgid "Method calls are disabled in Ask ALYF Settings."
+msgstr ""
+
 #: ask_alyf/public/js/ask_alyf.bundle.js:1626
 #, python-brace-format
 msgid "Mode: {0}"
 msgstr "মোড: {0}"
 
-#: ask_alyf/ask_alyf/tools.py:547
+#: ask_alyf/ask_alyf/tools.py:553
 msgid "Multiple matching files were found. Provide reference_field, file_url, or file_name."
 msgstr "একাধিক মিলে যাওয়া ফাইল পাওয়া গেছে। reference_field, file_url, অথবা file_name প্রদান করুন।"
 
-#: ask_alyf/ask_alyf/toolset.py:1133
+#: ask_alyf/ask_alyf/toolset.py:1134
 #, python-brace-format
 msgid "Navigate to {0}"
 msgstr "{0}-এ নেভিগেট করুন"
 
-#: ask_alyf/ask_alyf/api.py:296 ask_alyf/ask_alyf/api.py:400
-#: ask_alyf/ask_alyf/api.py:477
+#: ask_alyf/ask_alyf/api.py:297 ask_alyf/ask_alyf/api.py:401
+#: ask_alyf/ask_alyf/api.py:478
 msgid "New Conversation"
 msgstr "নতুন কথোপকথন"
 
-#: ask_alyf/ask_alyf/toolset.py:1160
+#: ask_alyf/ask_alyf/toolset.py:1161
 msgid "New document action needs correction."
 msgstr "নতুন ডকুমেন্ট অ্যাকশনের সংশোধন প্রয়োজন।"
 
@@ -1005,7 +1020,7 @@ msgstr "কোনো সক্রিয় ফর্ম পাওয়া য�
 msgid "No conversations yet."
 msgstr "এখনও কোনো কথোপকথন নেই।"
 
-#: ask_alyf/ask_alyf/tools.py:1210
+#: ask_alyf/ask_alyf/tools.py:1216
 #, python-brace-format
 msgid "No documentation URL was found for app '{0}'."
 msgstr "'{0}' অ্যাপের জন্য কোনো ডকুমেন্টেশন URL পাওয়া যায়নি।"
@@ -1014,48 +1029,48 @@ msgstr "'{0}' অ্যাপের জন্য কোনো ডকুমেন
 msgid "No form is currently open."
 msgstr "বর্তমানে কোনো ফর্ম খোলা নেই।"
 
-#: ask_alyf/ask_alyf/tools.py:189
+#: ask_alyf/ask_alyf/tools.py:195
 msgid "No installed app code roots were found."
 msgstr "কোনো ইনস্টল করা অ্যাপ কোড রুট পাওয়া যায়নি।"
 
-#: ask_alyf/ask_alyf/tools.py:543
+#: ask_alyf/ask_alyf/tools.py:549
 msgid "No matching file was found."
 msgstr "কোনো মিলে যাওয়া ফাইল পাওয়া যায়নি।"
 
-#: ask_alyf/ask_alyf/api.py:249
+#: ask_alyf/ask_alyf/api.py:250
 #, python-brace-format
 msgid "No pending operation matches call_id '{0}'."
 msgstr "call_id '{0}' এর সাথে মিলে এমন কোনো মুলতুবি অপারেশন নেই।"
 
-#: ask_alyf/ask_alyf/tools.py:1227
+#: ask_alyf/ask_alyf/tools.py:1233
 #, python-brace-format
 msgid "No pyproject.toml was found for app '{0}'."
 msgstr "'{0}' অ্যাপের জন্য কোনো pyproject.toml পাওয়া যায়নি।"
 
-#: ask_alyf/ask_alyf/tools.py:1125
+#: ask_alyf/ask_alyf/tools.py:1131
 #, python-brace-format
 msgid "No repository URL was found for app '{0}'."
 msgstr "'{0}' অ্যাপের জন্য কোনো রিপোজিটরি URL পাওয়া যায়নি।"
 
-#: ask_alyf/ask_alyf/api.py:1076
+#: ask_alyf/ask_alyf/api.py:1082
 msgid "No valid file provided."
 msgstr "কোনো বৈধ ফাইল প্রদান করা হয়নি।"
 
-#: ask_alyf/ask_alyf/tools.py:1115
+#: ask_alyf/ask_alyf/tools.py:1121
 #, python-brace-format
 msgid "No version was found for app '{0}'."
 msgstr "অ্যাপ '{0}' এর জন্য কোনো সংস্করণ পাওয়া যায়নি।"
 
-#: ask_alyf/ask_alyf/api.py:978
+#: ask_alyf/ask_alyf/api.py:984
 #, python-brace-format
 msgid "Not set: {0}"
 msgstr "প্রয়োগ করা হয়নি: {0}"
 
 #. Description of the 'Excluded DocTypes' (Table MultiSelect) field in DocType
 #. 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:75
-msgid "One DocType per line. These DocTypes stay read-only in Agent mode."
-msgstr "প্রতি লাইনে একটি DocType। Agent mode-এ এই DocTypes-গুলি কেবল-পাঠযোগ্য থাকে।"
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:76
+msgid "One DocType per line. Document actions in Agent mode cannot change these DocTypes. This does not apply to method calls."
+msgstr ""
 
 #. Description of a DocType
 #: ask_alyf/ask_alyf/doctype/ask_alyf_checkpoint/ask_alyf_checkpoint.json:4
@@ -1067,23 +1082,23 @@ msgstr "একটি একক LangGraph চেকপয়েন্ট। এ�
 msgid "One pending write of a LangGraph checkpoint. Written by FrappeCheckpointSaver, not by users."
 msgstr "একটি LangGraph চেকপয়েন্টের একটি মুলতুবি রাইট। এটি FrappeCheckpointSaver দ্বারা লেখা হয়, ব্যবহারকারীদের দ্বারা নয়।"
 
-#: ask_alyf/ask_alyf/tools.py:1081
+#: ask_alyf/ask_alyf/tools.py:1087
 msgid "Only Administrator and System Manager can run SQL queries."
 msgstr "শুধুমাত্র Administrator এবং System Manager SQL queries চালাতে পারেন।"
 
-#: ask_alyf/ask_alyf/tools.py:1130
+#: ask_alyf/ask_alyf/tools.py:1136
 msgid "Only GitHub repositories are supported for release lookup."
 msgstr "release lookup-এর জন্য শুধুমাত্র GitHub repositories সমর্থিত।"
 
-#: ask_alyf/ask_alyf/tools.py:1084
+#: ask_alyf/ask_alyf/tools.py:1090
 msgid "Only a single read-only SQL statement is allowed."
 msgstr "শুধুমাত্র একটি একক read-only SQL statement অনুমোদিত।"
 
-#: ask_alyf/ask_alyf/api.py:742
+#: ask_alyf/ask_alyf/api.py:743
 msgid "Only backend actions can be confirmed by this endpoint."
 msgstr "এই endpoint দ্বারা শুধুমাত্র backend actions নিশ্চিত করা যেতে পারে।"
 
-#: ask_alyf/ask_alyf/tools.py:1087
+#: ask_alyf/ask_alyf/tools.py:1093
 msgid "Only read-only SQL statements are allowed."
 msgstr "শুধুমাত্র read-only SQL statements অনুমোদিত।"
 
@@ -1091,16 +1106,16 @@ msgstr "শুধুমাত্র read-only SQL statements অনুমোদ�
 msgid "Open Ask ALYF"
 msgstr "Ask ALYF খুলুন"
 
-#: ask_alyf/ask_alyf/toolset.py:1181
+#: ask_alyf/ask_alyf/toolset.py:1182
 msgid "Open document action needs correction."
 msgstr "ডকুমেন্ট খোলার অ্যাকশনের সংশোধন প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/toolset.py:1158
+#: ask_alyf/ask_alyf/toolset.py:1159
 #, python-brace-format
 msgid "Open new {0}"
 msgstr "নতুন {0} খুলুন"
 
-#: ask_alyf/ask_alyf/toolset.py:1179
+#: ask_alyf/ask_alyf/toolset.py:1180
 #, python-brace-format
 msgid "Open unsaved {0}"
 msgstr "অসংরক্ষিত {0} খুলুন"
@@ -1122,7 +1137,7 @@ msgstr "একটি অসংরক্ষিত {0} খোলা হচ্ছ�
 #. Description of the 'Base URL' (Data) field in DocType 'Ask ALYF Settings'
 #. Description of the 'Vision Base URL' (Data) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:57
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:58
 msgid "Optional. Overrides the provider's default endpoint, e.g. for OpenAI-compatible APIs."
 msgstr "ঐচ্ছিক। প্রদানকারীর ডিফল্ট এন্ডপয়েন্ট ওভাররাইড করে, যেমন OpenAI-সামঞ্জস্যপূর্ণ API-এর জন্য।"
 
@@ -1132,12 +1147,12 @@ msgstr "ঐচ্ছিক। প্রদানকারীর ডিফল্�
 msgid "Parent Checkpoint ID"
 msgstr "প্যারেন্ট চেকপয়েন্ট ID"
 
-#: ask_alyf/ask_alyf/tools.py:624
+#: ask_alyf/ask_alyf/tools.py:630
 #, python-brace-format
 msgid "Path '{0}' must point to a file inside an installed app."
 msgstr "Path '{0}' একটি ইনস্টল করা অ্যাপের ভিতরের ফাইলের দিকে নির্দেশ করতে হবে।"
 
-#: ask_alyf/ask_alyf/tools.py:262
+#: ask_alyf/ask_alyf/tools.py:268
 #, python-brace-format
 msgid "Path '{0}' was not found in app '{1}'."
 msgstr "অ্যাপ '{1}'-এ Path '{0}' পাওয়া যায়নি।"
@@ -1147,7 +1162,7 @@ msgstr "অ্যাপ '{1}'-এ Path '{0}' পাওয়া যায়ন�
 msgid "Path is not a file: {0}"
 msgstr "পাথটি একটি ফাইল নয়: {0}"
 
-#: ask_alyf/ask_alyf/deep_agent_backend.py:93 ask_alyf/ask_alyf/tools.py:211
+#: ask_alyf/ask_alyf/deep_agent_backend.py:93 ask_alyf/ask_alyf/tools.py:217
 msgid "Path must start with an installed app name."
 msgstr "Path অবশ্যই একটি ইনস্টল করা অ্যাপের নাম দিয়ে শুরু হতে হবে।"
 
@@ -1165,11 +1180,11 @@ msgstr "মুলতুবি কার্যক্রম"
 msgid "Planning the next steps"
 msgstr "পরবর্তী পদক্ষেপগুলির পরিকল্পনা করা হচ্ছে"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:161
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:165
 msgid "Please configure an API key first and save the settings, then we can fetch available models."
 msgstr "অনুগ্রহ করে প্রথমে একটি API key কনফিগার করুন এবং সেটিংস সংরক্ষণ করুন, তারপর আমরা উপলব্ধ মডেলগুলি আনতে পারি।"
 
-#: ask_alyf/ask_alyf/toolset.py:1272
+#: ask_alyf/ask_alyf/toolset.py:1273
 msgid "Prepared add child row action."
 msgstr "চাইল্ড সারি যোগ করার অ্যাকশন প্রস্তুত করা হয়েছে।"
 
@@ -1189,7 +1204,7 @@ msgstr "ব্যাচ তৈরির প্রস্তাব প্রস্
 msgid "Prepared cancel proposal."
 msgstr "বাতিলের প্রস্তাব প্রস্তুত করা হয়েছে।"
 
-#: ask_alyf/ask_alyf/toolset.py:1308
+#: ask_alyf/ask_alyf/toolset.py:1309
 msgid "Prepared chart display."
 msgstr "চার্ট প্রদর্শন প্রস্তুত করা হয়েছে।"
 
@@ -1205,7 +1220,7 @@ msgstr "মুছে ফেলার প্রস্তাব প্রস্ত
 msgid "Prepared method call proposal."
 msgstr "মেথড কল প্রস্তাব প্রস্তুত করা হয়েছে।"
 
-#: ask_alyf/ask_alyf/toolset.py:1161
+#: ask_alyf/ask_alyf/toolset.py:1162
 msgid "Prepared new document action."
 msgstr "নতুন ডকুমেন্ট অ্যাকশন প্রস্তুত করা হয়েছে।"
 
@@ -1213,15 +1228,15 @@ msgstr "নতুন ডকুমেন্ট অ্যাকশন প্রস
 msgid "Prepared rename proposal."
 msgstr "পুনঃনামকরণের প্রস্তাব প্রস্তুত করা হয়েছে।"
 
-#: ask_alyf/ask_alyf/toolset.py:1136
+#: ask_alyf/ask_alyf/toolset.py:1137
 msgid "Prepared route action."
 msgstr "রুট অ্যাকশন প্রস্তুত করা হয়েছে।"
 
-#: ask_alyf/ask_alyf/toolset.py:1202
+#: ask_alyf/ask_alyf/toolset.py:1203
 msgid "Prepared scroll action."
 msgstr "স্ক্রল অ্যাকশন প্রস্তুত করা হয়েছে।"
 
-#: ask_alyf/ask_alyf/toolset.py:1237
+#: ask_alyf/ask_alyf/toolset.py:1238
 msgid "Prepared set field action."
 msgstr "ফিল্ড সেট করার অ্যাকশন প্রস্তুত করা হয়েছে।"
 
@@ -1237,7 +1252,7 @@ msgstr "দক্ষতার প্রস্তাব প্রস্তুত 
 msgid "Prepared submit proposal."
 msgstr "সাবমিট প্রস্তাব প্রস্তুত করা হয়েছে।"
 
-#: ask_alyf/ask_alyf/toolset.py:1182
+#: ask_alyf/ask_alyf/toolset.py:1183
 msgid "Prepared unsaved document."
 msgstr "অসংরক্ষিত ডকুমেন্ট প্রস্তুত করা হয়েছে।"
 
@@ -1253,15 +1268,15 @@ msgstr "একটি চার্ট প্রস্তুত করা হচ�
 msgid "Projects"
 msgstr "প্রকল্পসমূহ"
 
-#: ask_alyf/ask_alyf/tools.py:1705
+#: ask_alyf/ask_alyf/tools.py:1712
 msgid "Provide at least one chart in frappe_charts."
 msgstr "frappe_charts-এ অন্তত একটি চার্ট প্রদান করুন।"
 
-#: ask_alyf/ask_alyf/tools.py:568
+#: ask_alyf/ask_alyf/tools.py:574
 msgid "Provide at least one label to translate."
 msgstr "অনুবাদ করার জন্য অন্তত একটি লেবেল প্রদান করুন।"
 
-#: ask_alyf/ask_alyf/tools.py:587 ask_alyf/ask_alyf/tools.py:726
+#: ask_alyf/ask_alyf/tools.py:593 ask_alyf/ask_alyf/tools.py:732
 msgid "Query is required."
 msgstr "ক্যোয়ারি প্রয়োজন।"
 
@@ -1287,13 +1302,13 @@ msgstr "{0} তালিকা পড়া হচ্ছে"
 msgid "Reading {0}, lines {1}-{2}"
 msgstr "{0}-এর {1}-{2} লাইন পড়া হচ্ছে"
 
-#: ask_alyf/ask_alyf/api.py:872 ask_alyf/ask_alyf/api.py:984
+#: ask_alyf/ask_alyf/api.py:878 ask_alyf/ask_alyf/api.py:990
 #, python-brace-format
 msgid "Reason: {0}"
 msgstr "কারণ: {0}"
 
 #. Label of the reasoning_effort (Select) field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:183
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
 msgid "Reasoning Effort"
 msgstr "রিজনিং প্রচেষ্টা"
 
@@ -1302,11 +1317,11 @@ msgstr "রিজনিং প্রচেষ্টা"
 msgid "Records to create ({0})"
 msgstr "তৈরি করার রেকর্ড ({0})"
 
-#: ask_alyf/ask_alyf/tools.py:829
+#: ask_alyf/ask_alyf/tools.py:835
 msgid "Reference doctype is required."
 msgstr "Reference DocType প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:833
+#: ask_alyf/ask_alyf/tools.py:839
 msgid "Reference name is required."
 msgstr "Reference Name প্রয়োজন।"
 
@@ -1336,11 +1351,11 @@ msgstr "চ্যাট উইন্ডোর আকার পরিবর্ত
 msgid "Reverted."
 msgstr "পূর্বাবস্থায় ফেরানো হয়েছে।"
 
-#: ask_alyf/ask_alyf/toolset.py:1135
+#: ask_alyf/ask_alyf/toolset.py:1136
 msgid "Route action needs correction."
 msgstr "রুট অ্যাকশন সংশোধন প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/tools.py:1737
+#: ask_alyf/ask_alyf/tools.py:1744
 #, python-brace-format
 msgid "Route part #{0} must be a non-empty string."
 msgstr "রুট অংশ #{0} অবশ্যই একটি অ-খালি স্ট্রিং হতে হবে।"
@@ -1355,7 +1370,7 @@ msgstr "একটি রিপোর্ট চালানো হচ্ছে"
 
 #. Label of the vision_model_is_chat_model (Check) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:149
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:150
 msgid "Same as Chat"
 msgstr "চ্যাট-এর অনুরূপ"
 
@@ -1363,11 +1378,11 @@ msgstr "চ্যাট-এর অনুরূপ"
 msgid "Saving instructions"
 msgstr "নির্দেশাবলী সংরক্ষণ করা হচ্ছে"
 
-#: ask_alyf/ask_alyf/toolset.py:1201
+#: ask_alyf/ask_alyf/toolset.py:1202
 msgid "Scroll action needs correction."
 msgstr "স্ক্রল অ্যাকশন সংশোধন প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/toolset.py:1199
+#: ask_alyf/ask_alyf/toolset.py:1200
 #, python-brace-format
 msgid "Scroll to field {0}"
 msgstr "{0} ফিল্ডে স্ক্রল করুন"
@@ -1402,11 +1417,11 @@ msgstr "বিক্রয়"
 msgid "Sending..."
 msgstr "পাঠানো হচ্ছে..."
 
-#: ask_alyf/ask_alyf/toolset.py:1236
+#: ask_alyf/ask_alyf/toolset.py:1237
 msgid "Set field action needs correction."
 msgstr "ফিল্ড সেট অ্যাকশন সংশোধন প্রয়োজন।"
 
-#: ask_alyf/ask_alyf/toolset.py:1234
+#: ask_alyf/ask_alyf/toolset.py:1235
 #, python-brace-format
 msgid "Set field {0} on current form"
 msgstr "বর্তমান ফর্মে {0} ফিল্ড সেট করুন"
@@ -1424,7 +1439,7 @@ msgstr "{1} {2}-এ {0} সেট করুন"
 msgid "Show all"
 msgstr "সব দেখান"
 
-#: ask_alyf/ask_alyf/toolset.py:1302
+#: ask_alyf/ask_alyf/toolset.py:1303
 msgid "Show chart"
 msgstr "চার্ট দেখান"
 
@@ -1452,7 +1467,7 @@ msgstr "এই সপ্তাহের অমীমাংসিত সমস্
 msgid "Show project progress as a chart"
 msgstr "প্রকল্পের অগ্রগতি একটি চার্ট হিসেবে দেখান"
 
-#: ask_alyf/ask_alyf/toolset.py:1302
+#: ask_alyf/ask_alyf/toolset.py:1303
 #, python-brace-format
 msgid "Show {0} charts"
 msgstr "{0} টি চার্ট দেখান"
@@ -1483,7 +1498,7 @@ msgstr "স্কিল প্রস্তাবনাটি সংশোধন 
 msgid "Skill title is required."
 msgstr "স্কিলের শিরোনাম আবশ্যক।"
 
-#: ask_alyf/ask_alyf/tools.py:1473
+#: ask_alyf/ask_alyf/tools.py:1480
 msgid "Some rows failed."
 msgstr "কিছু সারি ব্যর্থ হয়েছে।"
 
@@ -1516,11 +1531,11 @@ msgstr "একটি নতুন কথোপকথন শুরু করু�
 
 #. Description of the 'Chat Model' (Autocomplete) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:69
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:70
 msgid "Start typing to choose a model. Available models are loaded from the configured provider."
 msgstr "একটি মডেল বেছে নিতে টাইপ করা শুরু করুন। উপলব্ধ মডেলগুলি কনফিগার করা প্রোভাইডার থেকে লোড করা হয়।"
 
-#: ask_alyf/ask_alyf/api.py:915
+#: ask_alyf/ask_alyf/api.py:921
 msgid "Status must be one of success, failed, or rejected."
 msgstr "স্ট্যাটাস অবশ্যই success, failed, বা rejected এর মধ্যে একটি হতে হবে।"
 
@@ -1536,7 +1551,7 @@ msgstr "স্টক"
 msgid "Stop this run"
 msgstr "এই রানটি থামান"
 
-#: ask_alyf/ask_alyf/api.py:632
+#: ask_alyf/ask_alyf/api.py:633
 msgid "Stopped. Send a message to pick up from here."
 msgstr "থামানো হয়েছে। এখান থেকে চালিয়ে যেতে একটি বার্তা পাঠান।"
 
@@ -1553,14 +1568,18 @@ msgstr "সাবমিট প্রস্তাবনাটি সংশোধ�
 msgid "Submit {0} {1}"
 msgstr "{0} {1} সাবমিট করুন"
 
+#: ask_alyf/public/js/ask_alyf.bundle.js:1757
+msgid "Support"
+msgstr ""
+
 #. Label of the support_phone_number (Phone) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:96
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:97
 msgid "Support Phone Number"
 msgstr "সাপোর্ট ফোন নম্বর"
 
 #. Label of the system_prompt (Code) field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:84
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:85
 msgid "System Prompt"
 msgstr "সিস্টেম প্রম্পট"
 
@@ -1582,7 +1601,7 @@ msgstr "টাস্ক পাথ"
 msgid "That confirmation did not match this operation. Propose it again on its own."
 msgstr "সেই নিশ্চিতকরণটি এই অপারেশনের সাথে মেলেনি। এটি আলাদাভাবে আবার প্রস্তাব করুন।"
 
-#: ask_alyf/ask_alyf/tools.py:1153
+#: ask_alyf/ask_alyf/tools.py:1159
 msgid "The Compendium app is not installed."
 msgstr "Compendium অ্যাপটি ইনস্টল করা নেই।"
 
@@ -1590,44 +1609,44 @@ msgstr "Compendium অ্যাপটি ইনস্টল করা নেই�
 msgid "The action could not be completed."
 msgstr "অ্যাকশনটি সম্পন্ন করা যায়নি।"
 
-#: ask_alyf/ask_alyf/api.py:535 ask_alyf/ask_alyf/api.py:565
+#: ask_alyf/ask_alyf/api.py:536 ask_alyf/ask_alyf/api.py:566
 msgid "The background job does not match this message."
 msgstr "ব্যাকগ্রাউন্ড জবটি এই মেসেজের সাথে মেলে না।"
 
-#: ask_alyf/ask_alyf/api.py:533 ask_alyf/ask_alyf/api.py:561
-#: ask_alyf/ask_alyf/api.py:587
+#: ask_alyf/ask_alyf/api.py:534 ask_alyf/ask_alyf/api.py:562
+#: ask_alyf/ask_alyf/api.py:588
 msgid "The message could not be found in this conversation."
 msgstr "এই কথোপকথনে মেসেজটি খুঁজে পাওয়া যায়নি।"
 
-#: ask_alyf/ask_alyf/agent.py:745
+#: ask_alyf/ask_alyf/agent.py:746
 msgid "The operation was completed, but the follow-up response could not be generated."
 msgstr "অপারেশনটি সম্পন্ন হয়েছে, তবে ফলো-আপ রেসপন্স তৈরি করা যায়নি।"
 
-#: ask_alyf/ask_alyf/api.py:909
+#: ask_alyf/ask_alyf/api.py:915
 msgid "The pending operation is not a frontend action."
 msgstr "মুলতুবি থাকা অপারেশনটি একটি ফ্রন্টএন্ড অ্যাকশন নয়।"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:260
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:264
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support Reasoning Effort ({1})."
 msgstr "নির্বাচিত চ্যাট মডেল ({0}) রিজনিং এফোর্ট ({1}) সমর্থন করে না।"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:257
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:261
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support Reasoning Effort ({1}). Supported values: {2}."
 msgstr "নির্বাচিত চ্যাট মডেল ({0}) রিজনিং এফোর্ট ({1}) সমর্থন করে না। সমর্থিত মান: {2}।"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:111
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:115
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support function calling."
 msgstr "নির্বাচিত চ্যাট মডেল ({0}) ফাংশন কলিং সমর্থন করে না।"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:122
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:126
 #, python-brace-format
 msgid "The selected Chat Model ({0}) does not support vision. Choose a vision-capable chat model or configure a separate vision model."
 msgstr "নির্বাচিত চ্যাট মডেল ({0}) ভিশন সমর্থন করে না। ভিশন-সক্ষম একটি চ্যাট মডেল বেছে নিন অথবা একটি পৃথক ভিশন মডেল কনফিগার করুন।"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:130
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:134
 #, python-brace-format
 msgid "The selected Vision Model ({0}) does not support vision."
 msgstr "নির্বাচিত ভিশন মডেল ({0}) ভিশন সমর্থন করে না।"
@@ -1636,11 +1655,11 @@ msgstr "নির্বাচিত ভিশন মডেল ({0}) ভিশন
 msgid "The user rejected this operation."
 msgstr "ব্যবহারকারী এই অপারেশনটি প্রত্যাখ্যান করেছেন।"
 
-#: ask_alyf/ask_alyf/api.py:903
+#: ask_alyf/ask_alyf/api.py:909
 msgid "There is no pending frontend action to resolve."
 msgstr "সমাধান করার জন্য কোনো মুলতুবি ফ্রন্টএন্ড অ্যাকশন নেই।"
 
-#: ask_alyf/ask_alyf/api.py:734
+#: ask_alyf/ask_alyf/api.py:735
 msgid "There is no pending operation to confirm."
 msgstr "নিশ্চিত করার জন্য কোনো মুলতুবি অপারেশন নেই।"
 
@@ -1659,20 +1678,20 @@ msgstr "এটি একটু সময় নিচ্ছে..."
 msgid "Thread ID"
 msgstr "থ্রেড আইডি"
 
-#: ask_alyf/ask_alyf/tools.py:1581
+#: ask_alyf/ask_alyf/tools.py:1588
 msgid "Too many chart datasets."
 msgstr "অনেক বেশি চার্ট ডেটাসেট।"
 
-#: ask_alyf/ask_alyf/tools.py:1562
+#: ask_alyf/ask_alyf/tools.py:1569
 msgid "Too many chart labels."
 msgstr "অনেক বেশি চার্ট লেবেল।"
 
-#: ask_alyf/ask_alyf/tools.py:1708
+#: ask_alyf/ask_alyf/tools.py:1715
 msgid "Too many charts in one request."
 msgstr "একটি অনুরোধে অনেক বেশি চার্ট।"
 
 #. Label of the tracing_tab (Tab Break) field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:189
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:190
 msgid "Tracing"
 msgstr "ট্রেসিং"
 
@@ -1680,21 +1699,21 @@ msgstr "ট্রেসিং"
 msgid "Translating labels"
 msgstr "লেবেল অনুবাদ করা হচ্ছে"
 
-#: ask_alyf/ask_alyf/tools.py:1311
+#: ask_alyf/ask_alyf/tools.py:1317
 msgid "Unknown error."
 msgstr "অজানা ত্রুটি।"
 
-#: ask_alyf/ask_alyf/tools.py:1412
+#: ask_alyf/ask_alyf/tools.py:1419
 #, python-brace-format
 msgid "Unsupported action '{0}'."
 msgstr "অসমর্থিত অ্যাকশন '{0}'।"
 
-#: ask_alyf/ask_alyf/tools.py:988
+#: ask_alyf/ask_alyf/tools.py:994
 #, python-brace-format
 msgid "Unsupported file type '{0}'. Supported types: PDF, PNG, JPG, GIF, WebP."
 msgstr "অসমর্থিত ফাইল প্রকার '{0}'। সমর্থিত প্রকার: PDF, PNG, JPG, GIF, WebP।"
 
-#: ask_alyf/ask_alyf/tools.py:1723 ask_alyf/ask_alyf/tools.py:1797
+#: ask_alyf/ask_alyf/tools.py:1730 ask_alyf/ask_alyf/tools.py:1804
 #, python-brace-format
 msgid "Unsupported frontend action '{0}'."
 msgstr "অসমর্থিত ফ্রন্টএন্ড অ্যাকশন '{0}'।"
@@ -1704,17 +1723,17 @@ msgstr "অসমর্থিত ফ্রন্টএন্ড অ্যাক�
 msgid "Unsupported frontend action: {0}"
 msgstr "অসমর্থিত ফ্রন্টএন্ড অ্যাকশন: {0}"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:189
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:193
 #, python-brace-format
 msgid "Unsupported model configuration: {0}"
 msgstr "অসমর্থিত মডেল কনফিগারেশন: {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1253 ask_alyf/ask_alyf/tools.py:1273
+#: ask_alyf/ask_alyf/tools.py:1259 ask_alyf/ask_alyf/tools.py:1279
 #, python-brace-format
 msgid "Unsupported operation kind '{0}'."
 msgstr "অসমর্থিত অপারেশন প্রকার '{0}'।"
 
-#: ask_alyf/ask_alyf/tools.py:1622
+#: ask_alyf/ask_alyf/tools.py:1629
 msgid "Unsupported or missing chart type."
 msgstr "অসমর্থিত বা অনুপস্থিত চার্ট প্রকার।"
 
@@ -1748,30 +1767,30 @@ msgid "Value Type"
 msgstr "মানের ধরন"
 
 #. Label of the vision_api_key (Password) field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:170
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:171
 msgid "Vision API Key"
 msgstr "Vision API কী"
 
 #. Label of the vision_base_url (Data) field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:164
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:165
 msgid "Vision Base URL"
 msgstr "Vision বেস URL"
 
 #. Label of the vision_llm_provider (Autocomplete) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:155
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:156
 msgid "Vision LLM Provider"
 msgstr "Vision LLM প্রদানকারী"
 
 #. Label of the vision_model (Autocomplete) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:176
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:177
 msgid "Vision Model"
 msgstr "Vision মডেল"
 
 #. Label of the vision_provider_tab (Tab Break) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:143
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:144
 msgid "Vision Provider"
 msgstr "Vision প্রদানকারী"
 
@@ -1833,16 +1852,16 @@ msgstr "কোন প্রকল্পের কাজগুলি অতির
 msgid "Which users logged in today?"
 msgstr "আজ কোন ব্যবহারকারীরা লগ ইন করেছেন?"
 
-#: ask_alyf/ask_alyf/api.py:367 ask_alyf/ask_alyf/api.py:379
-#: ask_alyf/ask_alyf/api.py:396 ask_alyf/ask_alyf/api.py:426
-#: ask_alyf/ask_alyf/api.py:452 ask_alyf/ask_alyf/api.py:520
-#: ask_alyf/ask_alyf/api.py:544 ask_alyf/ask_alyf/api.py:724
-#: ask_alyf/ask_alyf/api.py:792 ask_alyf/ask_alyf/api.py:897
-#: ask_alyf/ask_alyf/api.py:1021 ask_alyf/ask_alyf/api.py:1059
+#: ask_alyf/ask_alyf/api.py:368 ask_alyf/ask_alyf/api.py:380
+#: ask_alyf/ask_alyf/api.py:397 ask_alyf/ask_alyf/api.py:427
+#: ask_alyf/ask_alyf/api.py:453 ask_alyf/ask_alyf/api.py:521
+#: ask_alyf/ask_alyf/api.py:545 ask_alyf/ask_alyf/api.py:725
+#: ask_alyf/ask_alyf/api.py:798 ask_alyf/ask_alyf/api.py:903
+#: ask_alyf/ask_alyf/api.py:1027 ask_alyf/ask_alyf/api.py:1065
 msgid "You do not have access to Ask ALYF."
 msgstr "Ask ALYF-এ আপনার অ্যাক্সেস নেই।"
 
-#: ask_alyf/ask_alyf/api.py:1028
+#: ask_alyf/ask_alyf/api.py:1034
 #, python-brace-format
 msgid "You do not have read permission on {0}."
 msgstr "{0}-এ আপনার পড়ার অনুমতি নেই।"
@@ -1855,6 +1874,10 @@ msgstr "আপনার ব্রাউজার ভয়েস ইনপুট
 msgid "an action"
 msgstr "একটি অ্যাকশন"
 
+#: ask_alyf/ask_alyf/agent.py:138
+msgid "assistant"
+msgstr ""
+
 #. Description of a DocType
 #: ask_alyf/ask_alyf/doctype/ask_alyf_skill/ask_alyf_skill.json:6
 msgid "debug session"
@@ -1864,50 +1887,50 @@ msgstr "ডিবাগ সেশন"
 msgid "doctype"
 msgstr "ডকটাইপ"
 
-#: ask_alyf/ask_alyf/api.py:948
+#: ask_alyf/ask_alyf/api.py:954
 msgid "frontend action"
 msgstr "ফ্রন্টএন্ড অ্যাকশন"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "high"
 msgstr "উচ্চ"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "low"
 msgstr "নিম্ন"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "max"
 msgstr "সর্বোচ্চ"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "medium"
 msgstr "মাঝারি"
 
-#: ask_alyf/ask_alyf/tools.py:1466
+#: ask_alyf/ask_alyf/tools.py:1473
 #, python-brace-format
 msgid "row {0}: {1}"
 msgstr "সারি {0}: {1}"
 
-#: ask_alyf/ask_alyf/toolset.py:1133
+#: ask_alyf/ask_alyf/toolset.py:1134
 msgid "target route"
 msgstr "টার্গেট রুট"
 
 #. Option for the 'Reasoning Effort' (Select) field in DocType 'Ask ALYF
 #. Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:185
 msgid "xhigh"
 msgstr "অতি উচ্চ"
 
-#: ask_alyf/ask_alyf/tools.py:1040
+#: ask_alyf/ask_alyf/tools.py:1046
 #, python-brace-format
 msgid "{0} '{1}' was not found."
 msgstr "{0} '{1}' পাওয়া যায়নি।"

@@ -571,6 +571,45 @@ class UnitTestAskALYFConversation(UnitTestCase):
 		messages = loads(conversation.messages_json, [])
 		self.assertIn("Could not complete the operation", messages[-1]["content"])
 
+	def test_a_pending_method_call_is_confirmed_only_while_allowed(self):
+		"""An administrator can change the setting while a proposal is pending."""
+		pending_operation = {
+			"kind": "backend_action",
+			"tool": "run_method",
+			"summary": "Call frappe.ping",
+			"requires_confirmation": True,
+			"payload": {"method": "frappe.ping", "args": {}},
+			"call_id": "call-backend-1",
+		}
+		conversation = self.make_conversation(messages=[], pending_operations=[pending_operation])
+		settings = frappe.new_doc("Ask ALYF Settings")
+
+		with (
+			patch("ask_alyf.ask_alyf.api.can_access_ask_alyf", return_value=True),
+			patch("ask_alyf.ask_alyf.tools.get_settings", return_value=settings),
+			patch(
+				"ask_alyf.ask_alyf.api.resume_operation",
+				return_value={"response": "Done", "pending_operations": []},
+			) as resume_call,
+			patch("ask_alyf.ask_alyf.api.frappe.publish_realtime"),
+		):
+			# The setting is off by default.
+			with self.assertRaisesRegex(frappe.ValidationError, "Method calls are disabled"):
+				api.confirm_pending_operation(
+					conversation=conversation.name, call_id="call-backend-1", mode=api.MODE_ASK
+				)
+			resume_call.assert_not_called()
+			conversation.reload()
+			self.assertEqual(len(loads(conversation.pending_operation_json, [])), 1)
+
+			settings.allow_method_calls = 1
+			response = api.confirm_pending_operation(
+				conversation=conversation.name, call_id="call-backend-1", mode=api.MODE_ASK
+			)
+
+		resume_call.assert_called_once()
+		self.assertEqual(response["conversation"]["pending_operations"], [])
+
 	def test_confirming_the_same_operation_twice_resumes_it_once(self):
 		"""A double-click must not execute the backend write twice.
 
