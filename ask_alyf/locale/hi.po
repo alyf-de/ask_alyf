@@ -7,11 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ask ALYF VERSION\n"
 "Report-Msgid-Bugs-To: hallo@alyf.de\n"
-<<<<<<< HEAD
-"POT-Creation-Date: 2026-12-18 00:59+0053\n"
-=======
-"POT-Creation-Date: 2026-12-29 21:39+0053\n"
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+"POT-Creation-Date: 2026-12-29 22:48+0053\n"
 "PO-Revision-Date: 2026-05-02 19:04+0053\n"
 "Last-Translator: hallo@alyf.de\n"
 "Language: hi\n"
@@ -28,7 +24,7 @@ msgstr "1 चरण"
 
 #. Label of a Tab Break field in DocType 'Ask ALYF Settings'
 #. Label of a Tab Break field in DocType 'Ask ALYF Skill'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:128
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:129
 #: ask_alyf/ask_alyf/doctype/ask_alyf_skill/ask_alyf_skill.json:34
 msgid "Access"
 msgstr "पहुँच"
@@ -41,74 +37,41 @@ msgstr "छिपे हुए पथों तक एक्सेस की अ
 msgid "Accounts"
 msgstr "अकाउंट्स"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1397
+#: ask_alyf/ask_alyf/tools.py:1404
 msgid "Action field 'args' must be an object."
 msgstr "एक्शन फ़ील्ड 'args' एक ऑब्जेक्ट होना चाहिए।"
 
-#: ask_alyf/ask_alyf/tools.py:1363 ask_alyf/ask_alyf/tools.py:1374
+#: ask_alyf/ask_alyf/tools.py:1370 ask_alyf/ask_alyf/tools.py:1381
 msgid "Action field 'doctype' is required."
 msgstr "एक्शन फ़ील्ड 'doctype' आवश्यक है।"
 
-#: ask_alyf/ask_alyf/tools.py:1392
+#: ask_alyf/ask_alyf/tools.py:1399
 msgid "Action field 'file_id' is required."
 msgstr "एक्शन फ़ील्ड 'file_id' आवश्यक है।"
 
-#: ask_alyf/ask_alyf/tools.py:1378
+#: ask_alyf/ask_alyf/tools.py:1385
 msgid "Action field 'records' must be a non-empty list."
 msgstr "एक्शन फ़ील्ड 'records' एक गैर-खाली सूची होनी चाहिए।"
 
-#: ask_alyf/ask_alyf/tools.py:1382
-=======
-#: ask_alyf/ask_alyf/tools.py:1527
-msgid "Action field 'args' must be an object."
-msgstr "एक्शन फ़ील्ड 'args' एक ऑब्जेक्ट होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1493 ask_alyf/ask_alyf/tools.py:1504
-msgid "Action field 'doctype' is required."
-msgstr "एक्शन फ़ील्ड 'doctype' आवश्यक है।"
-
-#: ask_alyf/ask_alyf/tools.py:1522
-msgid "Action field 'file_id' is required."
-msgstr "एक्शन फ़ील्ड 'file_id' आवश्यक है।"
-
-#: ask_alyf/ask_alyf/tools.py:1508
-msgid "Action field 'records' must be a non-empty list."
-msgstr "एक्शन फ़ील्ड 'records' एक गैर-खाली सूची होनी चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1512
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1389
 #, python-brace-format
 msgid "Action field 'records' row #{0} must be an object."
 msgstr "एक्शन फ़ील्ड 'records' की पंक्ति #{0} एक ऑब्जेक्ट होनी चाहिए।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1367
+#: ask_alyf/ask_alyf/tools.py:1374
 msgid "Action field 'values' must be an object."
 msgstr "एक्शन फ़ील्ड 'values' एक ऑब्जेक्ट होना चाहिए।"
 
-#: ask_alyf/ask_alyf/tools.py:1307
-=======
-#: ask_alyf/ask_alyf/tools.py:1497
-msgid "Action field 'values' must be an object."
-msgstr "एक्शन फ़ील्ड 'values' एक ऑब्जेक्ट होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1437
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1314
 #, python-brace-format
 msgid "Action field '{0}' must be an object."
 msgstr "एक्शन फ़ील्ड '{0}' एक ऑब्जेक्ट होना चाहिए।"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1242
-=======
-#: ask_alyf/ask_alyf/toolset.py:1270
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 #, python-brace-format
 msgid "Add a row to {0} on current form"
 msgstr "वर्तमान फ़ॉर्म पर {0} में एक पंक्ति जोड़ें"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1244
 msgid "Add child row action needs correction."
 msgstr "चाइल्ड पंक्ति जोड़ने की क्रिया में सुधार की आवश्यकता है।"
@@ -118,84 +81,47 @@ msgstr "चाइल्ड पंक्ति जोड़ने की क्�
 msgid "Agent"
 msgstr "एजेंट"
 
-#: ask_alyf/ask_alyf/api.py:157
-msgid "Agent mode is disabled or not available for your user."
-msgstr "एजेंट मोड अक्षम है या आपके उपयोगकर्ता के लिए उपलब्ध नहीं है।"
-
-#. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:91
-msgid "Allow Agent Mode"
-msgstr "एजेंट मोड की अनुमति दें"
-
-#. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:106
-msgid "Allow Code Search"
-msgstr "कोड खोज की अनुमति दें"
-
-#. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:118
-msgid "Allow Conversation Deletion"
-msgstr "वार्तालाप हटाने की अनुमति दें"
-
-#. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:134
-msgid "Allow Field Agent"
-msgstr "फ़ील्ड एजेंट की अनुमति दें"
-
-#. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:112
-msgid "Allow File Upload"
-msgstr "फ़ाइल अपलोड की अनुमति दें"
-
-#: ask_alyf/ask_alyf/toolset.py:973
-=======
-#: ask_alyf/ask_alyf/toolset.py:1272
-msgid "Add child row action needs correction."
-msgstr "चाइल्ड पंक्ति जोड़ने की क्रिया में सुधार की आवश्यकता है।"
-
 #. Description of the 'Allow Method Calls' (Check) field in DocType 'Ask ALYF
 #. Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:219
 msgid "Agent mode can call whitelisted methods after confirmation. These methods can also change Excluded DocTypes."
 msgstr ""
 
-#: ask_alyf/ask_alyf/api.py:159
+#: ask_alyf/ask_alyf/api.py:158
 msgid "Agent mode is disabled or not available for your user."
 msgstr "एजेंट मोड अक्षम है या आपके उपयोगकर्ता के लिए उपलब्ध नहीं है।"
 
-#. Label of the allow_agent_mode (Check) field in DocType 'Ask ALYF Settings'
+#. Label of a Check field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:92
 msgid "Allow Agent Mode"
 msgstr "एजेंट मोड की अनुमति दें"
 
-#. Label of the allow_code_search (Check) field in DocType 'Ask ALYF Settings'
+#. Label of a Check field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:107
 msgid "Allow Code Search"
 msgstr "कोड खोज की अनुमति दें"
 
-#. Label of the allow_conversation_deletion (Check) field in DocType 'Ask ALYF
-#. Settings'
+#. Label of a Check field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:119
 msgid "Allow Conversation Deletion"
 msgstr "वार्तालाप हटाने की अनुमति दें"
 
-#. Label of the allow_field_agent (Check) field in DocType 'Ask ALYF Settings'
+#. Label of a Check field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:135
 msgid "Allow Field Agent"
 msgstr "फ़ील्ड एजेंट की अनुमति दें"
 
-#. Label of the allow_file_upload (Check) field in DocType 'Ask ALYF Settings'
+#. Label of a Check field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:113
 msgid "Allow File Upload"
 msgstr "फ़ाइल अपलोड की अनुमति दें"
 
-#. Label of the allow_method_calls (Check) field in DocType 'Ask ALYF Settings'
+#. Label of a Check field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:222
 msgid "Allow Method Calls"
 msgstr ""
 
-#: ask_alyf/ask_alyf/toolset.py:1001
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/toolset.py:973
 msgid "Amend proposal needs correction."
 msgstr "संशोधन प्रस्ताव में सुधार की आवश्यकता है।"
 
@@ -209,27 +135,18 @@ msgstr "{0} {1} संशोधित करें"
 msgid "Amending {0}"
 msgstr "{0} में संशोधन किया जा रहा है"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1355
-=======
-#: ask_alyf/ask_alyf/tools.py:1485
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1362
 #, python-brace-format
 msgid "And {0} more."
 msgstr "और {0} अधिक।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/deep_agent_backend.py:100 ask_alyf/ask_alyf/tools.py:152
-#: ask_alyf/ask_alyf/tools.py:975
-=======
-#: ask_alyf/ask_alyf/deep_agent_backend.py:100 ask_alyf/ask_alyf/tools.py:157
-#: ask_alyf/ask_alyf/tools.py:1104
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/deep_agent_backend.py:100 ask_alyf/ask_alyf/tools.py:158
+#: ask_alyf/ask_alyf/tools.py:981
 #, python-brace-format
 msgid "App '{0}' is not installed."
 msgstr "ऐप '{0}' संस्थापित नहीं है।"
 
-#: ask_alyf/ask_alyf/tools.py:148 ask_alyf/ask_alyf/tools.py:972
+#: ask_alyf/ask_alyf/tools.py:154 ask_alyf/ask_alyf/tools.py:978
 msgid "App name is required."
 msgstr "ऐप का नाम आवश्यक है।"
 
@@ -277,15 +194,9 @@ msgid "Ask ALYF Onboarding"
 msgstr "Ask ALYF ऑनबोर्डिंग"
 
 #. Name of a DocType
-<<<<<<< HEAD
 #. Label of a Link in the Ask ALYF Workspace
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:223
-#: ask_alyf/ask_alyf/workspace/ask_alyf/ask_alyf.json:27
-=======
-#. Label of a Workspace Sidebar Item
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:232
-#: ask_alyf/workspace_sidebar/ask_alyf.json:14
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/workspace/ask_alyf/ask_alyf.json:27
 msgid "Ask ALYF Settings"
 msgstr "Ask ALYF सेटिंग्स"
 
@@ -305,19 +216,11 @@ msgstr "Ask ALYF उपयोगकर्ता"
 msgid "Ask ALYF could not finish processing this message. Please try again."
 msgstr "Ask ALYF इस संदेश का प्रसंस्करण पूरा नहीं कर सका। कृपया पुनः प्रयास करें।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:435
+#: ask_alyf/ask_alyf/api.py:436
 msgid "Ask ALYF is still working on a message in this conversation. Stop it or wait for it to finish before deleting."
 msgstr "Ask ALYF अभी भी इस वार्तालाप में एक संदेश पर काम कर रहा है। हटाने से पहले इसे रोकें या पूरा होने की प्रतीक्षा करें।"
 
-#: ask_alyf/ask_alyf/api.py:465
-=======
-#: ask_alyf/ask_alyf/api.py:437
-msgid "Ask ALYF is still working on a message in this conversation. Stop it or wait for it to finish before deleting."
-msgstr "Ask ALYF अभी भी इस वार्तालाप में एक संदेश पर काम कर रहा है। हटाने से पहले इसे रोकें या पूरा होने की प्रतीक्षा करें।"
-
-#: ask_alyf/ask_alyf/api.py:467
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:466
 msgid "Ask ALYF is still working on the previous message in this conversation."
 msgstr "Ask ALYF अभी भी इस वार्तालाप के पिछले संदेश पर काम कर रहा है।"
 
@@ -410,29 +313,17 @@ msgstr "रद्द करने के प्रस्ताव में स�
 msgid "Cancel {0} {1}"
 msgstr "{0} {1} रद्द करें"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:979
-=======
-#: ask_alyf/ask_alyf/api.py:986
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:985
 #, python-brace-format
 msgid "Cancelled frontend action: {0}"
 msgstr "फ्रंटएंड क्रिया रद्द की गई: {0}"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:867
-=======
-#: ask_alyf/ask_alyf/api.py:874
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:873
 #, python-brace-format
 msgid "Cancelled showing chart: {0}."
 msgstr "चार्ट दिखाना रद्द किया गया: {0}।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:828
-=======
-#: ask_alyf/ask_alyf/api.py:835
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:834
 #, python-brace-format
 msgid "Cancelled the pending operation: {0}."
 msgstr "लंबित ऑपरेशन रद्द किया गया: {0}।"
@@ -441,51 +332,27 @@ msgstr "लंबित ऑपरेशन रद्द किया गया: 
 msgid "Changes preview"
 msgstr "परिवर्तनों का पूर्वावलोकन"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1280
 msgid "Chart action needs correction."
 msgstr "चार्ट क्रिया में सुधार आवश्यक है।"
 
-#: ask_alyf/ask_alyf/tools.py:1529
+#: ask_alyf/ask_alyf/tools.py:1536
 msgid "Chart data must be an object."
 msgstr "चार्ट डेटा एक ऑब्जेक्ट होना चाहिए।"
 
-#: ask_alyf/ask_alyf/tools.py:1455
+#: ask_alyf/ask_alyf/tools.py:1462
 msgid "Chart data requires a non-empty datasets array."
 msgstr "चार्ट डेटा के लिए एक गैर-खाली डेटासेट सरणी आवश्यक है।"
 
-#: ask_alyf/ask_alyf/tools.py:1436
+#: ask_alyf/ask_alyf/tools.py:1443
 msgid "Chart data requires a non-empty labels array."
 msgstr "चार्ट डेटा के लिए एक गैर-खाली लेबल सरणी आवश्यक है।"
 
-#: ask_alyf/ask_alyf/tools.py:1515
+#: ask_alyf/ask_alyf/tools.py:1522
 msgid "Chart height is out of range."
 msgstr "चार्ट की ऊंचाई सीमा से बाहर है।"
 
-#: ask_alyf/ask_alyf/tools.py:1445
-=======
-#: ask_alyf/ask_alyf/toolset.py:1308
-msgid "Chart action needs correction."
-msgstr "चार्ट क्रिया में सुधार आवश्यक है।"
-
-#: ask_alyf/ask_alyf/tools.py:1659
-msgid "Chart data must be an object."
-msgstr "चार्ट डेटा एक ऑब्जेक्ट होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1585
-msgid "Chart data requires a non-empty datasets array."
-msgstr "चार्ट डेटा के लिए एक गैर-खाली डेटासेट सरणी आवश्यक है।"
-
-#: ask_alyf/ask_alyf/tools.py:1566
-msgid "Chart data requires a non-empty labels array."
-msgstr "चार्ट डेटा के लिए एक गैर-खाली लेबल सरणी आवश्यक है।"
-
-#: ask_alyf/ask_alyf/tools.py:1645
-msgid "Chart height is out of range."
-msgstr "चार्ट की ऊंचाई सीमा से बाहर है।"
-
-#: ask_alyf/ask_alyf/tools.py:1575
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1452
 msgid "Chart labels must be numbers or strings."
 msgstr "चार्ट लेबल संख्याएँ या स्ट्रिंग होने चाहिए।"
 
@@ -513,24 +380,13 @@ msgstr "इस तिमाही में आपूर्तिकर्ता
 msgid "Chart stock value by warehouse"
 msgstr "गोदाम के अनुसार स्टॉक मूल्य का चार्ट बनाएं"
 
-<<<<<<< HEAD
 #. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:72
-msgid "Chat Model"
-msgstr "चैट मॉडल"
-
-#. Label of a Tab Break field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:123
-=======
-#. Label of the model (Autocomplete) field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:73
 msgid "Chat Model"
 msgstr "चैट मॉडल"
 
-#. Label of the chat_provider_tab (Tab Break) field in DocType 'Ask ALYF
-#. Settings'
+#. Label of a Tab Break field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:124
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "Chat Provider"
 msgstr "चैट प्रदाता"
 
@@ -568,11 +424,7 @@ msgstr "चेकपॉइंट नेमस्पेस"
 msgid "Checkpoint Type"
 msgstr "चेकपॉइंट प्रकार"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/deep_agent_backend.py:104 ask_alyf/ask_alyf/tools.py:181
-=======
-#: ask_alyf/ask_alyf/deep_agent_backend.py:104 ask_alyf/ask_alyf/tools.py:186
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/deep_agent_backend.py:104 ask_alyf/ask_alyf/tools.py:187
 msgid "Code access is restricted to installed app directories."
 msgstr "कोड एक्सेस इंस्टॉल किए गए ऐप डायरेक्टरी तक सीमित है।"
 
@@ -580,15 +432,11 @@ msgstr "कोड एक्सेस इंस्टॉल किए गए ऐ�
 msgid "Code search is disabled in Ask ALYF Settings."
 msgstr "Ask ALYF सेटिंग्स में कोड खोज अक्षम है।"
 
-#: ask_alyf/ask_alyf/agent.py:324
+#: ask_alyf/ask_alyf/agent.py:337
 msgid "Configure a model in Ask ALYF Settings before sending messages."
 msgstr "संदेश भेजने से पहले Ask ALYF सेटिंग्स में एक मॉडल कॉन्फ़िगर करें।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:748
-=======
-#: ask_alyf/ask_alyf/tools.py:877
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:754
 msgid "Configure a vision model in Ask ALYF Settings."
 msgstr "Ask ALYF सेटिंग्स में एक विज़न मॉडल कॉन्फ़िगर करें।"
 
@@ -600,27 +448,15 @@ msgstr "संदेश भेजने से पहले Ask ALYF सेट�
 msgid "Confirm all"
 msgstr "सभी की पुष्टि करें"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:745 ask_alyf/public/js/ask_alyf.bundle.js:2730
+#: ask_alyf/ask_alyf/api.py:751 ask_alyf/public/js/ask_alyf.bundle.js:2730
 msgid "Confirming action..."
 msgstr "क्रिया की पुष्टि की जा रही है..."
 
-#: ask_alyf/ask_alyf/api.py:428
+#: ask_alyf/ask_alyf/api.py:429
 msgid "Conversation deletion is not allowed."
 msgstr "वार्तालाप हटाने की अनुमति नहीं है।"
 
-#: ask_alyf/ask_alyf/tools.py:915
-=======
-#: ask_alyf/ask_alyf/api.py:752 ask_alyf/public/js/ask_alyf.bundle.js:2743
-msgid "Confirming action..."
-msgstr "क्रिया की पुष्टि की जा रही है..."
-
-#: ask_alyf/ask_alyf/api.py:430
-msgid "Conversation deletion is not allowed."
-msgstr "वार्तालाप हटाने की अनुमति नहीं है।"
-
-#: ask_alyf/ask_alyf/tools.py:1044
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:921
 msgid "Conversation name is required."
 msgstr "वार्तालाप का नाम आवश्यक है।"
 
@@ -632,28 +468,16 @@ msgstr "बातचीत नहीं मिली। कृपया एक �
 msgid "Copy as Markdown"
 msgstr "Markdown के रूप में कॉपी करें"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:861
+#: ask_alyf/ask_alyf/api.py:867
 msgid "Could not attach charts to the assistant message."
 msgstr "सहायक संदेश में चार्ट संलग्न नहीं किए जा सके।"
 
-#: ask_alyf/ask_alyf/api.py:775
-=======
-#: ask_alyf/ask_alyf/api.py:868
-msgid "Could not attach charts to the assistant message."
-msgstr "सहायक संदेश में चार्ट संलग्न नहीं किए जा सके।"
-
-#: ask_alyf/ask_alyf/api.py:782
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:781
 #, python-brace-format
 msgid "Could not complete the operation: {0}."
 msgstr "ऑपरेशन पूरा नहीं किया जा सका: {0}।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:869
-=======
-#: ask_alyf/ask_alyf/api.py:876
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:875
 msgid "Could not display chart."
 msgstr "चार्ट प्रदर्शित नहीं किया जा सका।"
 
@@ -661,11 +485,7 @@ msgstr "चार्ट प्रदर्शित नहीं किया �
 msgid "Could not download chart."
 msgstr "चार्ट डाउनलोड नहीं किया जा सका।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:662
-=======
-#: ask_alyf/ask_alyf/tools.py:791
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:668
 msgid "Could not extract visual content from the file."
 msgstr "फ़ाइल से दृश्य सामग्री निकाली नहीं जा सकी।"
 
@@ -705,11 +525,7 @@ msgstr "{0} बनाएं"
 msgid "Create {0} {1} records"
 msgstr "{0} {1} रिकॉर्ड बनाएं"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1319
-=======
-#: ask_alyf/ask_alyf/tools.py:1449
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1326
 #, python-brace-format
 msgid "Created {0} of {1} {2} records."
 msgstr "{1} में से {0} {2} रिकॉर्ड बनाए गए।"
@@ -729,21 +545,12 @@ msgstr "वर्तमान दस्तावेज़ {0} है, अपे�
 msgid "Current form is {0}, expected {1}."
 msgstr "वर्तमान फ़ॉर्म {0} है, अपेक्षित {1}।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1473 ask_alyf/ask_alyf/tools.py:1476
-#: ask_alyf/ask_alyf/tools.py:1479
+#: ask_alyf/ask_alyf/tools.py:1480 ask_alyf/ask_alyf/tools.py:1483
+#: ask_alyf/ask_alyf/tools.py:1486
 msgid "Dataset values must be numeric."
 msgstr "डेटासेट के मान संख्यात्मक होने चाहिए।"
 
-#: ask_alyf/ask_alyf/tools.py:1468
-=======
-#: ask_alyf/ask_alyf/tools.py:1603 ask_alyf/ask_alyf/tools.py:1606
-#: ask_alyf/ask_alyf/tools.py:1609
-msgid "Dataset values must be numeric."
-msgstr "डेटासेट के मान संख्यात्मक होने चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1598
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1475
 msgid "Dataset values must match labels length."
 msgstr "डेटासेट के मान लेबल की लंबाई से मेल खाने चाहिए।"
 
@@ -766,11 +573,7 @@ msgstr "हटाने के प्रस्ताव में सुधा�
 msgid "Delete {0} {1}"
 msgstr "{0} {1} हटाएं"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1253
-=======
-#: ask_alyf/ask_alyf/tools.py:1382
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1259
 #, python-brace-format
 msgid "Deleted {0} {1}"
 msgstr "{0} {1} हटा दिया गया"
@@ -779,11 +582,7 @@ msgstr "{0} {1} हटा दिया गया"
 msgid "Describe what you want..."
 msgstr "आप जो चाहते हैं उसका वर्णन करें..."
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:300
-=======
-#: ask_alyf/ask_alyf/tools.py:305
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:306
 #, python-brace-format
 msgid "DocType '{0}' is excluded from Agent mode."
 msgstr "DocType '{0}' एजेंट मोड से बाहर रखा गया है।"
@@ -793,43 +592,23 @@ msgstr "DocType '{0}' एजेंट मोड से बाहर रखा �
 msgid "DocType is excluded"
 msgstr "DocType को बाहर रखा गया है"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:911
+#: ask_alyf/ask_alyf/tools.py:917
 msgid "DocType is required."
 msgstr "DocType आवश्यक है।"
 
-#: ask_alyf/ask_alyf/tools.py:828
+#: ask_alyf/ask_alyf/tools.py:834
 msgid "Document extraction did not return text."
 msgstr "दस्तावेज़ निष्कर्षण ने टेक्स्ट नहीं लौटाया।"
 
-#: ask_alyf/ask_alyf/tools.py:852
+#: ask_alyf/ask_alyf/tools.py:858
 msgid "Document extraction did not return valid JSON."
 msgstr "दस्तावेज़ निष्कर्षण ने वैध JSON नहीं लौटाया।"
 
-#: ask_alyf/ask_alyf/tools.py:832
+#: ask_alyf/ask_alyf/tools.py:838
 msgid "Document extraction returned an empty response."
 msgstr "दस्तावेज़ निष्कर्षण ने एक रिक्त प्रतिक्रिया लौटाई।"
 
-#: ask_alyf/ask_alyf/tools.py:913
-=======
-#: ask_alyf/ask_alyf/tools.py:1040
-msgid "DocType is required."
-msgstr "DocType आवश्यक है।"
-
-#: ask_alyf/ask_alyf/tools.py:957
-msgid "Document extraction did not return text."
-msgstr "दस्तावेज़ निष्कर्षण ने टेक्स्ट नहीं लौटाया।"
-
-#: ask_alyf/ask_alyf/tools.py:981
-msgid "Document extraction did not return valid JSON."
-msgstr "दस्तावेज़ निष्कर्षण ने वैध JSON नहीं लौटाया।"
-
-#: ask_alyf/ask_alyf/tools.py:961
-msgid "Document extraction returned an empty response."
-msgstr "दस्तावेज़ निष्कर्षण ने एक रिक्त प्रतिक्रिया लौटाई।"
-
-#: ask_alyf/ask_alyf/tools.py:1042
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:919
 msgid "Document name is required."
 msgstr "दस्तावेज़ का नाम आवश्यक है।"
 
@@ -845,53 +624,28 @@ msgstr "मसौदा तैयार किया जा रहा है..."
 msgid "ERPNext assistant"
 msgstr "ERPNext सहायक"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1495
+#: ask_alyf/ask_alyf/tools.py:1502
 msgid "Each chart must be an object."
 msgstr "प्रत्येक चार्ट एक ऑब्जेक्ट होना चाहिए।"
 
-#: ask_alyf/ask_alyf/tools.py:1463
+#: ask_alyf/ask_alyf/tools.py:1470
 msgid "Each dataset must be an object."
 msgstr "प्रत्येक डेटासेट एक ऑब्जेक्ट होना चाहिए।"
 
-#: ask_alyf/ask_alyf/tools.py:1466
+#: ask_alyf/ask_alyf/tools.py:1473
 msgid "Each dataset needs a values array."
 msgstr "प्रत्येक डेटासेट को एक मान सरणी की आवश्यकता होती है।"
 
-#: ask_alyf/ask_alyf/tools.py:439
+#: ask_alyf/ask_alyf/tools.py:445
 msgid "Each label must be a string."
 msgstr "प्रत्येक लेबल एक स्ट्रिंग होना चाहिए।"
 
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:201
-msgid "Enable Tracing"
-msgstr "ट्रेसिंग सक्षम करें"
-
-#: ask_alyf/ask_alyf/tools.py:557
-=======
-#: ask_alyf/ask_alyf/tools.py:1625
-msgid "Each chart must be an object."
-msgstr "प्रत्येक चार्ट एक ऑब्जेक्ट होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1593
-msgid "Each dataset must be an object."
-msgstr "प्रत्येक डेटासेट एक ऑब्जेक्ट होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1596
-msgid "Each dataset needs a values array."
-msgstr "प्रत्येक डेटासेट को एक मान सरणी की आवश्यकता होती है।"
-
-#: ask_alyf/ask_alyf/tools.py:568
-msgid "Each label must be a string."
-msgstr "प्रत्येक लेबल एक स्ट्रिंग होना चाहिए।"
-
-#. Label of the enable_tracing (Check) field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:202
 msgid "Enable Tracing"
 msgstr "ट्रेसिंग सक्षम करें"
 
-#: ask_alyf/ask_alyf/tools.py:686
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:563
 msgid "Entry type must be one of any, file, or directory."
 msgstr "प्रविष्टि प्रकार any, file, या directory में से एक होना चाहिए।"
 
@@ -900,31 +654,17 @@ msgstr "प्रविष्टि प्रकार any, file, या directo
 msgid "Excluded DocType"
 msgstr "बहिष्कृत DocType"
 
-<<<<<<< HEAD
 #. Label of a Table MultiSelect field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:78
-msgid "Excluded DocTypes"
-msgstr "बहिष्कृत DocTypes"
-
-#: ask_alyf/ask_alyf/api.py:972
-=======
-#. Label of the excluded_doctypes (Table MultiSelect) field in DocType 'Ask
-#. ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:79
 msgid "Excluded DocTypes"
 msgstr "बहिष्कृत DocTypes"
 
-#: ask_alyf/ask_alyf/api.py:979
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:978
 #, python-brace-format
 msgid "Executed frontend action: {0}"
 msgstr "फ्रंटएंड क्रिया निष्पादित की गई: {0}"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1352
-=======
-#: ask_alyf/ask_alyf/tools.py:1482
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1359
 #, python-brace-format
 msgid "Failed rows: {0}"
 msgstr "विफल पंक्तियाँ: {0}"
@@ -961,38 +701,22 @@ msgstr "संदेश भेजने में विफल।"
 msgid "Failed to stop the run."
 msgstr "रन को रोका नहीं जा सका।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1720
-=======
-#: ask_alyf/ask_alyf/tools.py:1850
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1727
 #, python-brace-format
 msgid "Field '{0}' does not exist in {1}."
 msgstr "{1} में फ़ील्ड '{0}' मौजूद नहीं है।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1696
-=======
-#: ask_alyf/ask_alyf/tools.py:1826
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1703
 #, python-brace-format
 msgid "Field '{0}' in {1} is a child table ({2}) and must be a list of row objects."
 msgstr "{1} में फ़ील्ड '{0}' एक चाइल्ड टेबल ({2}) है और इसे पंक्ति ऑब्जेक्ट्स की सूची होनी चाहिए।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1704
-=======
-#: ask_alyf/ask_alyf/tools.py:1834
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1711
 #, python-brace-format
 msgid "Field '{0}' row #{1} in {2} must be an object."
 msgstr "{2} में फ़ील्ड '{0}' की पंक्ति #{1} एक ऑब्जेक्ट होनी चाहिए।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:1024
-=======
-#: ask_alyf/ask_alyf/api.py:1031
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:1030
 msgid "Field Agent is not enabled."
 msgstr "फ़ील्ड Agent सक्षम नहीं है।"
 
@@ -1006,28 +730,16 @@ msgstr "फ़ील्ड अपडेट किया गया।"
 msgid "Field {0} does not exist on this form."
 msgstr "इस फ़ॉर्म पर फ़ील्ड {0} मौजूद नहीं है।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:1077 ask_alyf/ask_alyf/tools.py:688
-=======
-#: ask_alyf/ask_alyf/api.py:1084 ask_alyf/ask_alyf/tools.py:817
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:1083 ask_alyf/ask_alyf/tools.py:694
 #, python-brace-format
 msgid "File '{0}' was not found."
 msgstr "फ़ाइल '{0}' नहीं मिली।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:686
+#: ask_alyf/ask_alyf/tools.py:692
 msgid "File ID is required."
 msgstr "File ID आवश्यक है।"
 
-#: ask_alyf/ask_alyf/api.py:1062
-=======
-#: ask_alyf/ask_alyf/tools.py:815
-msgid "File ID is required."
-msgstr "File ID आवश्यक है।"
-
-#: ask_alyf/ask_alyf/api.py:1069
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:1068
 msgid "File upload is not enabled."
 msgstr "फ़ाइल अपलोड सक्षम नहीं है।"
 
@@ -1045,123 +757,63 @@ msgstr "{0} फ़ाइलें खोजी जा रही हैं"
 msgid "Finding {0} in {1}"
 msgstr "{1} में {0} फ़ाइलें खोजी जा रही हैं"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1667
+#: ask_alyf/ask_alyf/tools.py:1674
 msgid "Frontend action 'frm_add_child' field 'docname' must be a string."
 msgstr "फ्रंटएंड क्रिया 'frm_add_child' का फ़ील्ड 'docname' एक स्ट्रिंग होना चाहिए।"
+
+#: ask_alyf/ask_alyf/tools.py:1672
+msgid "Frontend action 'frm_add_child' field 'doctype' must be a string."
+msgstr "फ्रंटएंड क्रिया 'frm_add_child' का फ़ील्ड 'doctype' एक स्ट्रिंग होना चाहिए।"
+
+#: ask_alyf/ask_alyf/tools.py:1668
+msgid "Frontend action 'frm_add_child' field 'values' must be an object."
+msgstr "फ्रंटएंड क्रिया 'frm_add_child' का फ़ील्ड 'values' एक ऑब्जेक्ट होना चाहिए।"
 
 #: ask_alyf/ask_alyf/tools.py:1665
-msgid "Frontend action 'frm_add_child' field 'doctype' must be a string."
-msgstr "फ्रंटएंड क्रिया 'frm_add_child' का फ़ील्ड 'doctype' एक स्ट्रिंग होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1661
-msgid "Frontend action 'frm_add_child' field 'values' must be an object."
-msgstr "फ्रंटएंड क्रिया 'frm_add_child' का फ़ील्ड 'values' एक ऑब्जेक्ट होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1658
 msgid "Frontend action 'frm_add_child' requires a fieldname."
 msgstr "फ्रंटएंड क्रिया 'frm_add_child' के लिए एक fieldname आवश्यक है।"
 
-#: ask_alyf/ask_alyf/tools.py:1652
+#: ask_alyf/ask_alyf/tools.py:1659
 msgid "Frontend action 'frm_set_value' field 'docname' must be a string."
 msgstr "फ्रंटएंड क्रिया 'frm_set_value' का फ़ील्ड 'docname' एक स्ट्रिंग होना चाहिए।"
 
-#: ask_alyf/ask_alyf/tools.py:1650
+#: ask_alyf/ask_alyf/tools.py:1657
 msgid "Frontend action 'frm_set_value' field 'doctype' must be a string."
 msgstr "फ्रंटएंड क्रिया 'frm_set_value' का फ़ील्ड 'doctype' एक स्ट्रिंग होना चाहिए।"
 
-#: ask_alyf/ask_alyf/tools.py:1646
+#: ask_alyf/ask_alyf/tools.py:1653
 msgid "Frontend action 'frm_set_value' requires a fieldname."
 msgstr "फ्रंटएंड क्रिया 'frm_set_value' के लिए एक fieldname आवश्यक है।"
 
-#: ask_alyf/ask_alyf/tools.py:1623
+#: ask_alyf/ask_alyf/tools.py:1630
 msgid "Frontend action 'new_doc' field 'route_options' must be an object."
 msgstr "फ्रंटएंड क्रिया 'new_doc' का फ़ील्ड 'route_options' एक ऑब्जेक्ट होना चाहिए।"
 
-#: ask_alyf/ask_alyf/tools.py:1620
+#: ask_alyf/ask_alyf/tools.py:1627
 msgid "Frontend action 'new_doc' requires a DocType."
 msgstr "फ्रंटएंड क्रिया 'new_doc' के लिए एक DocType आवश्यक है।"
 
-#: ask_alyf/ask_alyf/tools.py:1634
+#: ask_alyf/ask_alyf/tools.py:1641
 msgid "Frontend action 'open_prefilled_doc' doc DocType must match."
 msgstr "फ्रंटएंड क्रिया 'open_prefilled_doc' का दस्तावेज़ DocType मेल खाना चाहिए।"
 
-#: ask_alyf/ask_alyf/tools.py:1632
+#: ask_alyf/ask_alyf/tools.py:1639
 msgid "Frontend action 'open_prefilled_doc' field 'doc' must be an object."
 msgstr "फ्रंटएंड क्रिया 'open_prefilled_doc' का फ़ील्ड 'doc' एक ऑब्जेक्ट होना चाहिए।"
 
-#: ask_alyf/ask_alyf/tools.py:1629
+#: ask_alyf/ask_alyf/tools.py:1636
 msgid "Frontend action 'open_prefilled_doc' requires a DocType."
 msgstr "फ्रंटएंड क्रिया 'open_prefilled_doc' के लिए एक DocType आवश्यक है।"
 
-#: ask_alyf/ask_alyf/tools.py:1640
+#: ask_alyf/ask_alyf/tools.py:1647
 msgid "Frontend action 'scroll_to_field' requires a fieldname."
 msgstr "फ्रंटएंड क्रिया 'scroll_to_field' के लिए एक fieldname आवश्यक है।"
 
-#: ask_alyf/ask_alyf/tools.py:1611
+#: ask_alyf/ask_alyf/tools.py:1618
 msgid "Frontend action 'set_route' requires a non-empty route list."
 msgstr "फ्रंटएंड क्रिया 'set_route' के लिए एक गैर-खाली रूट सूची आवश्यक है।"
 
-#: ask_alyf/ask_alyf/api.py:981
-=======
-#: ask_alyf/ask_alyf/tools.py:1797
-msgid "Frontend action 'frm_add_child' field 'docname' must be a string."
-msgstr "फ्रंटएंड क्रिया 'frm_add_child' का फ़ील्ड 'docname' एक स्ट्रिंग होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1795
-msgid "Frontend action 'frm_add_child' field 'doctype' must be a string."
-msgstr "फ्रंटएंड क्रिया 'frm_add_child' का फ़ील्ड 'doctype' एक स्ट्रिंग होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1791
-msgid "Frontend action 'frm_add_child' field 'values' must be an object."
-msgstr "फ्रंटएंड क्रिया 'frm_add_child' का फ़ील्ड 'values' एक ऑब्जेक्ट होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1788
-msgid "Frontend action 'frm_add_child' requires a fieldname."
-msgstr "फ्रंटएंड क्रिया 'frm_add_child' के लिए एक fieldname आवश्यक है।"
-
-#: ask_alyf/ask_alyf/tools.py:1782
-msgid "Frontend action 'frm_set_value' field 'docname' must be a string."
-msgstr "फ्रंटएंड क्रिया 'frm_set_value' का फ़ील्ड 'docname' एक स्ट्रिंग होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1780
-msgid "Frontend action 'frm_set_value' field 'doctype' must be a string."
-msgstr "फ्रंटएंड क्रिया 'frm_set_value' का फ़ील्ड 'doctype' एक स्ट्रिंग होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1776
-msgid "Frontend action 'frm_set_value' requires a fieldname."
-msgstr "फ्रंटएंड क्रिया 'frm_set_value' के लिए एक fieldname आवश्यक है।"
-
-#: ask_alyf/ask_alyf/tools.py:1753
-msgid "Frontend action 'new_doc' field 'route_options' must be an object."
-msgstr "फ्रंटएंड क्रिया 'new_doc' का फ़ील्ड 'route_options' एक ऑब्जेक्ट होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1750
-msgid "Frontend action 'new_doc' requires a DocType."
-msgstr "फ्रंटएंड क्रिया 'new_doc' के लिए एक DocType आवश्यक है।"
-
-#: ask_alyf/ask_alyf/tools.py:1764
-msgid "Frontend action 'open_prefilled_doc' doc DocType must match."
-msgstr "फ्रंटएंड क्रिया 'open_prefilled_doc' का दस्तावेज़ DocType मेल खाना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1762
-msgid "Frontend action 'open_prefilled_doc' field 'doc' must be an object."
-msgstr "फ्रंटएंड क्रिया 'open_prefilled_doc' का फ़ील्ड 'doc' एक ऑब्जेक्ट होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1759
-msgid "Frontend action 'open_prefilled_doc' requires a DocType."
-msgstr "फ्रंटएंड क्रिया 'open_prefilled_doc' के लिए एक DocType आवश्यक है।"
-
-#: ask_alyf/ask_alyf/tools.py:1770
-msgid "Frontend action 'scroll_to_field' requires a fieldname."
-msgstr "फ्रंटएंड क्रिया 'scroll_to_field' के लिए एक fieldname आवश्यक है।"
-
-#: ask_alyf/ask_alyf/tools.py:1741
-msgid "Frontend action 'set_route' requires a non-empty route list."
-msgstr "फ्रंटएंड क्रिया 'set_route' के लिए एक गैर-खाली रूट सूची आवश्यक है।"
-
-#: ask_alyf/ask_alyf/api.py:988
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:987
 #, python-brace-format
 msgid "Frontend action failed: {0}"
 msgstr "फ्रंटएंड क्रिया विफल: {0}"
@@ -1170,27 +822,15 @@ msgstr "फ्रंटएंड क्रिया विफल: {0}"
 msgid "Frontend action is missing a call ID."
 msgstr "फ्रंटएंड क्रिया में एक कॉल ID अनुपस्थित है।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1606
+#: ask_alyf/ask_alyf/tools.py:1613
 msgid "Frontend action payload contains an unsafe key."
 msgstr "फ्रंटएंड क्रिया payload में एक असुरक्षित कुंजी है।"
 
-#: ask_alyf/ask_alyf/tools.py:1603
+#: ask_alyf/ask_alyf/tools.py:1610
 msgid "Frontend action payload must be an object."
 msgstr "फ्रंटएंड क्रिया payload एक ऑब्जेक्ट होना चाहिए।"
 
-#: ask_alyf/ask_alyf/tools.py:1148
-=======
-#: ask_alyf/ask_alyf/tools.py:1736
-msgid "Frontend action payload contains an unsafe key."
-msgstr "फ्रंटएंड क्रिया payload में एक असुरक्षित कुंजी है।"
-
-#: ask_alyf/ask_alyf/tools.py:1733
-msgid "Frontend action payload must be an object."
-msgstr "फ्रंटएंड क्रिया payload एक ऑब्जेक्ट होना चाहिए।"
-
-#: ask_alyf/ask_alyf/tools.py:1277
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1154
 msgid "Frontend actions must be executed in the browser."
 msgstr "फ्रंटएंड क्रियाएँ ब्राउज़र में निष्पादित की जानी चाहिए।"
 
@@ -1208,11 +848,7 @@ msgstr "उत्पन्न करें"
 msgid "Generate with AI"
 msgstr "AI से उत्पन्न करें"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:808 ask_alyf/ask_alyf/api.py:925
-=======
-#: ask_alyf/ask_alyf/api.py:815 ask_alyf/ask_alyf/api.py:932
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:814 ask_alyf/ask_alyf/api.py:931
 msgid "Generating response..."
 msgstr "प्रतिक्रिया उत्पन्न की जा रही है..."
 
@@ -1248,52 +884,28 @@ msgstr "मेरे पास कितनी लंबित खरीद र�
 msgid "How many quotations were sent this month?"
 msgstr "इस महीने कितने उद्धरण भेजे गए?"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:646
-=======
-#: ask_alyf/ask_alyf/api.py:648
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:647
 #: ask_alyf/ask_alyf/test_tool_error_middleware.py:153
 msgid "I hit an error while processing that request. Please try again."
 msgstr "उस अनुरोध को संसाधित करते समय एक त्रुटि आई। कृपया पुनः प्रयास करें।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:212 ask_alyf/ask_alyf/api.py:633
+#: ask_alyf/ask_alyf/api.py:213 ask_alyf/ask_alyf/api.py:634
 msgid "I've prepared the operation. Please review and confirm."
 msgstr "मैंने ऑपरेशन तैयार कर लिया है। कृपया समीक्षा करें और पुष्टि करें।"
 
-#: ask_alyf/ask_alyf/tools.py:1155
+#: ask_alyf/ask_alyf/tools.py:1161
 msgid "Invalid action payload."
 msgstr "अमान्य क्रिया पेलोड।"
 
-#: ask_alyf/ask_alyf/tools.py:1533 ask_alyf/public/js/ask_alyf.bundle.js:2989
+#: ask_alyf/ask_alyf/tools.py:1540 ask_alyf/public/js/ask_alyf.bundle.js:2989
 msgid "Invalid chart data."
 msgstr "अमान्य चार्ट डेटा।"
 
-#: ask_alyf/ask_alyf/tools.py:1591
+#: ask_alyf/ask_alyf/tools.py:1598
 msgid "Invalid chart specification."
 msgstr "अमान्य चार्ट विनिर्देश।"
 
-#: ask_alyf/ask_alyf/tools.py:1135
-=======
-#: ask_alyf/ask_alyf/api.py:214 ask_alyf/ask_alyf/api.py:635
-msgid "I've prepared the operation. Please review and confirm."
-msgstr "मैंने ऑपरेशन तैयार कर लिया है। कृपया समीक्षा करें और पुष्टि करें।"
-
-#: ask_alyf/ask_alyf/tools.py:1284
-msgid "Invalid action payload."
-msgstr "अमान्य क्रिया पेलोड।"
-
-#: ask_alyf/ask_alyf/tools.py:1663 ask_alyf/public/js/ask_alyf.bundle.js:3003
-msgid "Invalid chart data."
-msgstr "अमान्य चार्ट डेटा।"
-
-#: ask_alyf/ask_alyf/tools.py:1721
-msgid "Invalid chart specification."
-msgstr "अमान्य चार्ट विनिर्देश।"
-
-#: ask_alyf/ask_alyf/tools.py:1264
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1141
 msgid "Invalid pending operation payload."
 msgstr "अमान्य लंबित ऑपरेशन पेलोड।"
 
@@ -1302,53 +914,27 @@ msgstr "अमान्य लंबित ऑपरेशन पेलोड।
 msgid "Invalid regex pattern: {0}"
 msgstr "अमान्य regex पैटर्न: {0}"
 
-<<<<<<< HEAD
 #. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:52
-msgid "LLM Provider"
-msgstr "LLM प्रदाता"
-
-#: ask_alyf/ask_alyf/tools.py:434
-msgid "Labels must be provided as a list of strings."
-msgstr "लेबल को स्ट्रिंग्स की सूची के रूप में प्रदान किया जाना चाहिए।"
-
-#. Label of a Password field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:194
-msgid "LangSmith API Key"
-msgstr "LangSmith API कुंजी"
-
-#. Label of a Data field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:206
-msgid "LangSmith Endpoint"
-msgstr "LangSmith एंडपॉइंट"
-
-#. Label of a Data field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:213
-=======
-#. Label of the llm_provider (Autocomplete) field in DocType 'Ask ALYF
-#. Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:53
 msgid "LLM Provider"
 msgstr "LLM प्रदाता"
 
-#: ask_alyf/ask_alyf/tools.py:563
+#: ask_alyf/ask_alyf/tools.py:440
 msgid "Labels must be provided as a list of strings."
 msgstr "लेबल को स्ट्रिंग्स की सूची के रूप में प्रदान किया जाना चाहिए।"
 
-#. Label of the langsmith_api_key (Password) field in DocType 'Ask ALYF
-#. Settings'
+#. Label of a Password field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:195
 msgid "LangSmith API Key"
 msgstr "LangSmith API कुंजी"
 
-#. Label of the langsmith_endpoint (Data) field in DocType 'Ask ALYF Settings'
+#. Label of a Data field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:207
 msgid "LangSmith Endpoint"
 msgstr "LangSmith एंडपॉइंट"
 
-#. Label of the langsmith_project (Data) field in DocType 'Ask ALYF Settings'
+#. Label of a Data field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:214
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "LangSmith Project"
 msgstr "LangSmith प्रोजेक्ट"
 
@@ -1408,39 +994,26 @@ msgstr "मेटाडेटा प्रकार"
 msgid "Method call proposal needs correction."
 msgstr "विधि कॉल प्रस्ताव में सुधार की आवश्यकता है।"
 
-<<<<<<< HEAD
-#: ask_alyf/public/js/ask_alyf.bundle.js:1610
-=======
-#: ask_alyf/ask_alyf/tools.py:128
+#: ask_alyf/ask_alyf/tools.py:129
 msgid "Method calls are disabled in Ask ALYF Settings."
 msgstr ""
 
-#: ask_alyf/public/js/ask_alyf.bundle.js:1626
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/public/js/ask_alyf.bundle.js:1610
 #, python-brace-format
 msgid "Mode: {0}"
 msgstr "मोड: {0}"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:424
+#: ask_alyf/ask_alyf/tools.py:430
 msgid "Multiple matching files were found. Provide reference_field, file_url, or file_name."
 msgstr "एकाधिक मिलान वाली फ़ाइलें मिलीं। reference_field, file_url, या file_name प्रदान करें।"
 
 #: ask_alyf/ask_alyf/toolset.py:1106
-=======
-#: ask_alyf/ask_alyf/tools.py:553
-msgid "Multiple matching files were found. Provide reference_field, file_url, or file_name."
-msgstr "एकाधिक मिलान वाली फ़ाइलें मिलीं। reference_field, file_url, या file_name प्रदान करें।"
-
-#: ask_alyf/ask_alyf/toolset.py:1134
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 #, python-brace-format
 msgid "Navigate to {0}"
 msgstr "{0} पर नेविगेट करें"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:295 ask_alyf/ask_alyf/api.py:399
-#: ask_alyf/ask_alyf/api.py:476
+#: ask_alyf/ask_alyf/api.py:296 ask_alyf/ask_alyf/api.py:400
+#: ask_alyf/ask_alyf/api.py:477
 msgid "New Conversation"
 msgstr "नई बातचीत"
 
@@ -1449,14 +1022,6 @@ msgid "New chat"
 msgstr "नई चैट"
 
 #: ask_alyf/ask_alyf/toolset.py:1133
-=======
-#: ask_alyf/ask_alyf/api.py:297 ask_alyf/ask_alyf/api.py:401
-#: ask_alyf/ask_alyf/api.py:478
-msgid "New Conversation"
-msgstr "नई बातचीत"
-
-#: ask_alyf/ask_alyf/toolset.py:1161
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "New document action needs correction."
 msgstr "नया दस्तावेज़ क्रिया में सुधार की आवश्यकता है।"
 
@@ -1472,11 +1037,7 @@ msgstr "कोई सक्रिय फ़ॉर्म नहीं मिल�
 msgid "No conversations yet."
 msgstr "अभी तक कोई बातचीत नहीं।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1087
-=======
-#: ask_alyf/ask_alyf/tools.py:1216
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1093
 #, python-brace-format
 msgid "No documentation URL was found for app '{0}'."
 msgstr "ऐप '{0}' के लिए कोई दस्तावेज़ URL नहीं मिला।"
@@ -1485,71 +1046,39 @@ msgstr "ऐप '{0}' के लिए कोई दस्तावेज़ URL 
 msgid "No form is currently open."
 msgstr "वर्तमान में कोई फ़ॉर्म खुला नहीं है।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:190
+#: ask_alyf/ask_alyf/tools.py:196
 msgid "No installed app code roots were found."
 msgstr "कोई स्थापित ऐप कोड रूट नहीं मिले।"
 
-#: ask_alyf/ask_alyf/tools.py:420
+#: ask_alyf/ask_alyf/tools.py:426
 msgid "No matching file was found."
 msgstr "कोई मिलान फ़ाइल नहीं मिली।"
 
-#: ask_alyf/ask_alyf/api.py:248
-=======
-#: ask_alyf/ask_alyf/tools.py:195
-msgid "No installed app code roots were found."
-msgstr "कोई स्थापित ऐप कोड रूट नहीं मिले।"
-
-#: ask_alyf/ask_alyf/tools.py:549
-msgid "No matching file was found."
-msgstr "कोई मिलान फ़ाइल नहीं मिली।"
-
-#: ask_alyf/ask_alyf/api.py:250
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:249
 #, python-brace-format
 msgid "No pending operation matches call_id '{0}'."
 msgstr "कोई लंबित ऑपरेशन call_id '{0}' से मेल नहीं खाता है।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1104
-=======
-#: ask_alyf/ask_alyf/tools.py:1233
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1110
 #, python-brace-format
 msgid "No pyproject.toml was found for app '{0}'."
 msgstr "ऐप '{0}' के लिए कोई pyproject.toml नहीं मिला।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1002
-=======
-#: ask_alyf/ask_alyf/tools.py:1131
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1008
 #, python-brace-format
 msgid "No repository URL was found for app '{0}'."
 msgstr "ऐप '{0}' के लिए कोई रिपॉजिटरी URL नहीं मिला।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:1075
+#: ask_alyf/ask_alyf/api.py:1081
 msgid "No valid file provided."
 msgstr "कोई मान्य फ़ाइल प्रदान नहीं की गई।"
 
-#: ask_alyf/ask_alyf/tools.py:992
-=======
-#: ask_alyf/ask_alyf/api.py:1082
-msgid "No valid file provided."
-msgstr "कोई मान्य फ़ाइल प्रदान नहीं की गई।"
-
-#: ask_alyf/ask_alyf/tools.py:1121
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:998
 #, python-brace-format
 msgid "No version was found for app '{0}'."
 msgstr "ऐप '{0}' के लिए कोई संस्करण नहीं मिला।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:977
-=======
-#: ask_alyf/ask_alyf/api.py:984
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:983
 #, python-brace-format
 msgid "Not set: {0}"
 msgstr "लागू नहीं किया गया: {0}"
@@ -1570,43 +1099,23 @@ msgstr "एक LangGraph चेकपॉइंट। यह FrappeCheckpointSave
 msgid "One pending write of a LangGraph checkpoint. Written by FrappeCheckpointSaver, not by users."
 msgstr "किसी LangGraph चेकपॉइंट का एक लंबित राइट। यह FrappeCheckpointSaver द्वारा लिखा जाता है, उपयोगकर्ताओं द्वारा नहीं।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:958
-msgid "Only Administrator and System Manager can run SQL queries."
-msgstr "केवल Administrator और System Manager SQL queries चला सकते हैं।"
-
-#: ask_alyf/ask_alyf/tools.py:1007
-msgid "Only GitHub repositories are supported for release lookup."
-msgstr "release lookup के लिए केवल GitHub repositories समर्थित हैं।"
-
-#: ask_alyf/ask_alyf/tools.py:961
-msgid "Only a single read-only SQL statement is allowed."
-msgstr "केवल एक एकल read-only SQL statement की अनुमति है।"
-
-#: ask_alyf/ask_alyf/api.py:741
-msgid "Only backend actions can be confirmed by this endpoint."
-msgstr "इस endpoint द्वारा केवल backend actions की पुष्टि की जा सकती है।"
-
 #: ask_alyf/ask_alyf/tools.py:964
-=======
-#: ask_alyf/ask_alyf/tools.py:1087
 msgid "Only Administrator and System Manager can run SQL queries."
 msgstr "केवल Administrator और System Manager SQL queries चला सकते हैं।"
 
-#: ask_alyf/ask_alyf/tools.py:1136
+#: ask_alyf/ask_alyf/tools.py:1013
 msgid "Only GitHub repositories are supported for release lookup."
 msgstr "release lookup के लिए केवल GitHub repositories समर्थित हैं।"
 
-#: ask_alyf/ask_alyf/tools.py:1090
+#: ask_alyf/ask_alyf/tools.py:967
 msgid "Only a single read-only SQL statement is allowed."
 msgstr "केवल एक एकल read-only SQL statement की अनुमति है।"
 
-#: ask_alyf/ask_alyf/api.py:743
+#: ask_alyf/ask_alyf/api.py:742
 msgid "Only backend actions can be confirmed by this endpoint."
 msgstr "इस endpoint द्वारा केवल backend actions की पुष्टि की जा सकती है।"
 
-#: ask_alyf/ask_alyf/tools.py:1093
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:970
 msgid "Only read-only SQL statements are allowed."
 msgstr "केवल read-only SQL statements की अनुमति है।"
 
@@ -1614,28 +1123,16 @@ msgstr "केवल read-only SQL statements की अनुमति है�
 msgid "Open Ask ALYF"
 msgstr "Ask ALYF खोलें"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1154
 msgid "Open document action needs correction."
 msgstr "दस्तावेज़ खोलने की क्रिया में सुधार की आवश्यकता है।"
 
 #: ask_alyf/ask_alyf/toolset.py:1131
-=======
-#: ask_alyf/ask_alyf/toolset.py:1182
-msgid "Open document action needs correction."
-msgstr "दस्तावेज़ खोलने की क्रिया में सुधार की आवश्यकता है।"
-
-#: ask_alyf/ask_alyf/toolset.py:1159
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 #, python-brace-format
 msgid "Open new {0}"
 msgstr "नया {0} खोलें"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1152
-=======
-#: ask_alyf/ask_alyf/toolset.py:1180
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 #, python-brace-format
 msgid "Open unsaved {0}"
 msgstr "बिना सहेजा गया {0} खोलें"
@@ -1666,20 +1163,12 @@ msgstr "वैकल्पिक। प्रदाता के डिफ़ॉ
 msgid "Parent Checkpoint ID"
 msgstr "मूल चेकपॉइंट ID"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:501
-=======
-#: ask_alyf/ask_alyf/tools.py:630
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:507
 #, python-brace-format
 msgid "Path '{0}' must point to a file inside an installed app."
 msgstr "Path '{0}' को एक स्थापित ऐप के भीतर किसी फ़ाइल की ओर इंगित करना चाहिए।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:263
-=======
-#: ask_alyf/ask_alyf/tools.py:268
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:269
 #, python-brace-format
 msgid "Path '{0}' was not found in app '{1}'."
 msgstr "ऐप '{1}' में Path '{0}' नहीं मिला।"
@@ -1689,11 +1178,7 @@ msgstr "ऐप '{1}' में Path '{0}' नहीं मिला।"
 msgid "Path is not a file: {0}"
 msgstr "पथ एक फ़ाइल नहीं है: {0}"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/deep_agent_backend.py:93 ask_alyf/ask_alyf/tools.py:212
-=======
-#: ask_alyf/ask_alyf/deep_agent_backend.py:93 ask_alyf/ask_alyf/tools.py:217
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/deep_agent_backend.py:93 ask_alyf/ask_alyf/tools.py:218
 msgid "Path must start with an installed app name."
 msgstr "Path को एक स्थापित ऐप के नाम से शुरू होना चाहिए।"
 
@@ -1714,11 +1199,7 @@ msgstr "अगले चरणों की योजना बनाई जा 
 msgid "Please configure an API key first and save the settings, then we can fetch available models."
 msgstr "कृपया पहले एक API key कॉन्फ़िगर करें और सेटिंग्स सहेजें, फिर हम उपलब्ध मॉडल प्राप्त कर सकते हैं।"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1245
-=======
-#: ask_alyf/ask_alyf/toolset.py:1273
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "Prepared add child row action."
 msgstr "चाइल्ड पंक्ति जोड़ने की कार्रवाई तैयार की गई।"
 
@@ -1738,11 +1219,7 @@ msgstr "बैच निर्माण प्रस्ताव तैयार
 msgid "Prepared cancel proposal."
 msgstr "रद्द करने का प्रस्ताव तैयार किया गया।"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1281
-=======
-#: ask_alyf/ask_alyf/toolset.py:1309
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "Prepared chart display."
 msgstr "चार्ट प्रदर्शन तैयार किया गया।"
 
@@ -1758,11 +1235,7 @@ msgstr "हटाने का प्रस्ताव तैयार कि�
 msgid "Prepared method call proposal."
 msgstr "मेथड कॉल प्रस्ताव तैयार किया गया।"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1134
-=======
-#: ask_alyf/ask_alyf/toolset.py:1162
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "Prepared new document action."
 msgstr "नया दस्तावेज़ कार्रवाई तैयार की गई।"
 
@@ -1770,7 +1243,6 @@ msgstr "नया दस्तावेज़ कार्रवाई तैय
 msgid "Prepared rename proposal."
 msgstr "नाम बदलने का प्रस्ताव तैयार किया गया।"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1109
 msgid "Prepared route action."
 msgstr "रूट कार्रवाई तैयार की गई।"
@@ -1780,17 +1252,6 @@ msgid "Prepared scroll action."
 msgstr "स्क्रॉल कार्रवाई तैयार की गई।"
 
 #: ask_alyf/ask_alyf/toolset.py:1210
-=======
-#: ask_alyf/ask_alyf/toolset.py:1137
-msgid "Prepared route action."
-msgstr "रूट कार्रवाई तैयार की गई।"
-
-#: ask_alyf/ask_alyf/toolset.py:1203
-msgid "Prepared scroll action."
-msgstr "स्क्रॉल कार्रवाई तैयार की गई।"
-
-#: ask_alyf/ask_alyf/toolset.py:1238
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "Prepared set field action."
 msgstr "फ़ील्ड सेट करने की कार्रवाई तैयार की गई।"
 
@@ -1806,11 +1267,7 @@ msgstr "स्किल प्रस्ताव तैयार किया �
 msgid "Prepared submit proposal."
 msgstr "सबमिट प्रस्ताव तैयार किया गया।"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1155
-=======
-#: ask_alyf/ask_alyf/toolset.py:1183
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "Prepared unsaved document."
 msgstr "बिना सहेजा गया दस्तावेज़ तैयार किया गया।"
 
@@ -1830,27 +1287,15 @@ msgstr "पिछला पृष्ठ"
 msgid "Projects"
 msgstr "परियोजनाएं"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1582
+#: ask_alyf/ask_alyf/tools.py:1589
 msgid "Provide at least one chart in frappe_charts."
 msgstr "frappe_charts में कम से कम एक चार्ट प्रदान करें।"
 
-#: ask_alyf/ask_alyf/tools.py:445
+#: ask_alyf/ask_alyf/tools.py:451
 msgid "Provide at least one label to translate."
 msgstr "अनुवाद करने के लिए कम से कम एक लेबल प्रदान करें।"
 
-#: ask_alyf/ask_alyf/tools.py:464 ask_alyf/ask_alyf/tools.py:603
-=======
-#: ask_alyf/ask_alyf/tools.py:1712
-msgid "Provide at least one chart in frappe_charts."
-msgstr "frappe_charts में कम से कम एक चार्ट प्रदान करें।"
-
-#: ask_alyf/ask_alyf/tools.py:574
-msgid "Provide at least one label to translate."
-msgstr "अनुवाद करने के लिए कम से कम एक लेबल प्रदान करें।"
-
-#: ask_alyf/ask_alyf/tools.py:593 ask_alyf/ask_alyf/tools.py:732
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:470 ask_alyf/ask_alyf/tools.py:609
 msgid "Query is required."
 msgstr "क्वेरी आवश्यक है।"
 
@@ -1881,22 +1326,13 @@ msgstr "{0} सूची पढ़ी जा रही है"
 msgid "Reading {0}, lines {1}-{2}"
 msgstr "{0} की पंक्तियाँ {1}-{2} पढ़ी जा रही हैं"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:871 ask_alyf/ask_alyf/api.py:983
-=======
-#: ask_alyf/ask_alyf/api.py:878 ask_alyf/ask_alyf/api.py:990
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:877 ask_alyf/ask_alyf/api.py:989
 #, python-brace-format
 msgid "Reason: {0}"
 msgstr "कारण: {0}"
 
-<<<<<<< HEAD
 #. Label of a Select field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:183
-=======
-#. Label of the reasoning_effort (Select) field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:184
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "Reasoning Effort"
 msgstr "तर्क प्रयास"
 
@@ -1905,19 +1341,11 @@ msgstr "तर्क प्रयास"
 msgid "Records to create ({0})"
 msgstr "बनाए जाने वाले रिकॉर्ड ({0})"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:706
+#: ask_alyf/ask_alyf/tools.py:712
 msgid "Reference doctype is required."
 msgstr "Reference DocType आवश्यक है।"
 
-#: ask_alyf/ask_alyf/tools.py:710
-=======
-#: ask_alyf/ask_alyf/tools.py:835
-msgid "Reference doctype is required."
-msgstr "Reference DocType आवश्यक है।"
-
-#: ask_alyf/ask_alyf/tools.py:839
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:716
 msgid "Reference name is required."
 msgstr "Reference Name आवश्यक है।"
 
@@ -1951,19 +1379,11 @@ msgstr "चैट विंडो का आकार बदलें"
 msgid "Reverted."
 msgstr "वापस लाया गया।"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1108
 msgid "Route action needs correction."
 msgstr "रूट क्रिया में सुधार की आवश्यकता है।"
 
-#: ask_alyf/ask_alyf/tools.py:1614
-=======
-#: ask_alyf/ask_alyf/toolset.py:1136
-msgid "Route action needs correction."
-msgstr "रूट क्रिया में सुधार की आवश्यकता है।"
-
-#: ask_alyf/ask_alyf/tools.py:1744
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1621
 #, python-brace-format
 msgid "Route part #{0} must be a non-empty string."
 msgstr "रूट भाग #{0} एक गैर-रिक्त स्ट्रिंग होना चाहिए।"
@@ -1977,14 +1397,8 @@ msgstr "डेटाबेस क्वेरी चलाई जा रही �
 msgid "Running {0}"
 msgstr "{0} चलाया जा रहा है"
 
-<<<<<<< HEAD
 #. Label of a Check field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:149
-=======
-#. Label of the vision_model_is_chat_model (Check) field in DocType 'Ask ALYF
-#. Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:150
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "Same as Chat"
 msgstr "चैट के समान"
 
@@ -1992,19 +1406,11 @@ msgstr "चैट के समान"
 msgid "Saving instructions"
 msgstr "निर्देश सहेजे जा रहे हैं"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1174
 msgid "Scroll action needs correction."
 msgstr "स्क्रॉल क्रिया में सुधार की आवश्यकता है।"
 
 #: ask_alyf/ask_alyf/toolset.py:1172
-=======
-#: ask_alyf/ask_alyf/toolset.py:1202
-msgid "Scroll action needs correction."
-msgstr "स्क्रॉल क्रिया में सुधार की आवश्यकता है।"
-
-#: ask_alyf/ask_alyf/toolset.py:1200
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 #, python-brace-format
 msgid "Scroll to field {0}"
 msgstr "फ़ील्ड {0} पर स्क्रॉल करें"
@@ -2035,23 +1441,11 @@ msgstr "सोर्स कोड में खोज की जा रही �
 msgid "Selling"
 msgstr "बिक्री"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1209
 msgid "Set field action needs correction."
 msgstr "फ़ील्ड सेट करने की क्रिया में सुधार की आवश्यकता है।"
 
 #: ask_alyf/ask_alyf/toolset.py:1207
-=======
-#: ask_alyf/public/js/ask_alyf.bundle.js:2264
-msgid "Sending..."
-msgstr "भेजा जा रहा है..."
-
-#: ask_alyf/ask_alyf/toolset.py:1237
-msgid "Set field action needs correction."
-msgstr "फ़ील्ड सेट करने की क्रिया में सुधार की आवश्यकता है।"
-
-#: ask_alyf/ask_alyf/toolset.py:1235
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 #, python-brace-format
 msgid "Set field {0} on current form"
 msgstr "वर्तमान फ़ॉर्म पर फ़ील्ड {0} सेट करें"
@@ -2069,11 +1463,7 @@ msgstr "{1} {2} पर {0} सेट करें"
 msgid "Show all"
 msgstr "सभी दिखाएँ"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1275
-=======
-#: ask_alyf/ask_alyf/toolset.py:1303
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "Show chart"
 msgstr "चार्ट दिखाएं"
 
@@ -2101,11 +1491,7 @@ msgstr "इस सप्ताह की अनसुलझी समस्य�
 msgid "Show project progress as a chart"
 msgstr "परियोजना की प्रगति को चार्ट के रूप में दिखाएँ"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1275
-=======
-#: ask_alyf/ask_alyf/toolset.py:1303
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 #, python-brace-format
 msgid "Show {0} charts"
 msgstr "{0} चार्ट दिखाएँ"
@@ -2136,11 +1522,7 @@ msgstr "स्किल प्रस्ताव में सुधार क�
 msgid "Skill title is required."
 msgstr "स्किल का शीर्षक आवश्यक है।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1350
-=======
-#: ask_alyf/ask_alyf/tools.py:1480
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1357
 msgid "Some rows failed."
 msgstr "कुछ पंक्तियाँ विफल हुईं।"
 
@@ -2177,11 +1559,7 @@ msgstr "नई बातचीत शुरू करें"
 msgid "Start typing to choose a model. Available models are loaded from the configured provider."
 msgstr "मॉडल चुनने के लिए टाइप करना शुरू करें। उपलब्ध मॉडल कॉन्फ़िगर किए गए प्रदाता से लोड किए जाते हैं।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:914
-=======
-#: ask_alyf/ask_alyf/api.py:921
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:920
 msgid "Status must be one of success, failed, or rejected."
 msgstr "स्थिति success, failed, या rejected में से एक होनी चाहिए।"
 
@@ -2197,11 +1575,7 @@ msgstr "स्टॉक"
 msgid "Stop this run"
 msgstr "इस रन को रोकें"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:631
-=======
-#: ask_alyf/ask_alyf/api.py:633
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:632
 msgid "Stopped. Send a message to pick up from here."
 msgstr "रोक दिया गया। यहाँ से आगे बढ़ने के लिए एक संदेश भेजें।"
 
@@ -2218,32 +1592,17 @@ msgstr "सबमिट प्रस्ताव में सुधार क�
 msgid "Submit {0} {1}"
 msgstr "{0} {1} सबमिट करें"
 
-<<<<<<< HEAD
 #: ask_alyf/public/js/ask_alyf.bundle.js:1741
 msgid "Support"
 msgstr "सहायता"
 
 #. Label of a Phone field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:96
-msgid "Support Phone Number"
-msgstr "सहायता फ़ोन नंबर"
-
-#. Label of a Code field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:84
-=======
-#: ask_alyf/public/js/ask_alyf.bundle.js:1757
-msgid "Support"
-msgstr ""
-
-#. Label of the support_phone_number (Phone) field in DocType 'Ask ALYF
-#. Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:97
 msgid "Support Phone Number"
 msgstr "सहायता फ़ोन नंबर"
 
-#. Label of the system_prompt (Code) field in DocType 'Ask ALYF Settings'
+#. Label of a Code field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:85
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "System Prompt"
 msgstr "सिस्टम प्रॉम्प्ट"
 
@@ -2265,11 +1624,7 @@ msgstr "कार्य पथ"
 msgid "That confirmation did not match this operation. Propose it again on its own."
 msgstr "वह पुष्टि इस ऑपरेशन से मेल नहीं खाई। इसे अकेले फिर से प्रस्तावित करें।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1030
-=======
-#: ask_alyf/ask_alyf/tools.py:1159
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1036
 msgid "The Compendium app is not installed."
 msgstr "Compendium ऐप इंस्टॉल नहीं है।"
 
@@ -2277,37 +1632,20 @@ msgstr "Compendium ऐप इंस्टॉल नहीं है।"
 msgid "The action could not be completed."
 msgstr "कार्रवाई पूरी नहीं की जा सकी।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:534 ask_alyf/ask_alyf/api.py:564
+#: ask_alyf/ask_alyf/api.py:535 ask_alyf/ask_alyf/api.py:565
 msgid "The background job does not match this message."
 msgstr "बैकग्राउंड जॉब इस संदेश से मेल नहीं खाता।"
 
-#: ask_alyf/ask_alyf/api.py:532 ask_alyf/ask_alyf/api.py:560
-#: ask_alyf/ask_alyf/api.py:586
+#: ask_alyf/ask_alyf/api.py:533 ask_alyf/ask_alyf/api.py:561
+#: ask_alyf/ask_alyf/api.py:587
 msgid "The message could not be found in this conversation."
 msgstr "इस वार्तालाप में संदेश नहीं मिल सका।"
 
-#: ask_alyf/ask_alyf/agent.py:738
+#: ask_alyf/ask_alyf/agent.py:752
 msgid "The operation was completed, but the follow-up response could not be generated."
 msgstr "ऑपरेशन पूरा हो गया, लेकिन फ़ॉलो-अप प्रतिक्रिया उत्पन्न नहीं की जा सकी।"
 
-#: ask_alyf/ask_alyf/api.py:908
-=======
-#: ask_alyf/ask_alyf/api.py:536 ask_alyf/ask_alyf/api.py:566
-msgid "The background job does not match this message."
-msgstr "बैकग्राउंड जॉब इस संदेश से मेल नहीं खाता।"
-
-#: ask_alyf/ask_alyf/api.py:534 ask_alyf/ask_alyf/api.py:562
-#: ask_alyf/ask_alyf/api.py:588
-msgid "The message could not be found in this conversation."
-msgstr "इस वार्तालाप में संदेश नहीं मिल सका।"
-
-#: ask_alyf/ask_alyf/agent.py:746
-msgid "The operation was completed, but the follow-up response could not be generated."
-msgstr "ऑपरेशन पूरा हो गया, लेकिन फ़ॉलो-अप प्रतिक्रिया उत्पन्न नहीं की जा सकी।"
-
-#: ask_alyf/ask_alyf/api.py:915
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:914
 msgid "The pending operation is not a frontend action."
 msgstr "लंबित ऑपरेशन एक फ्रंटएंड क्रिया नहीं है।"
 
@@ -2340,19 +1678,11 @@ msgstr "चयनित विज़न मॉडल ({0}) विज़न क�
 msgid "The user rejected this operation."
 msgstr "उपयोगकर्ता ने इस ऑपरेशन को अस्वीकार कर दिया।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:902
+#: ask_alyf/ask_alyf/api.py:908
 msgid "There is no pending frontend action to resolve."
 msgstr "हल करने के लिए कोई लंबित फ्रंटएंड क्रिया नहीं है।"
 
-#: ask_alyf/ask_alyf/api.py:733
-=======
-#: ask_alyf/ask_alyf/api.py:909
-msgid "There is no pending frontend action to resolve."
-msgstr "हल करने के लिए कोई लंबित फ्रंटएंड क्रिया नहीं है।"
-
-#: ask_alyf/ask_alyf/api.py:735
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:734
 msgid "There is no pending operation to confirm."
 msgstr "पुष्टि करने के लिए कोई लंबित ऑपरेशन नहीं है।"
 
@@ -2371,37 +1701,20 @@ msgstr "इसमें थोड़ा समय लग रहा है..."
 msgid "Thread ID"
 msgstr "थ्रेड ID"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1458
+#: ask_alyf/ask_alyf/tools.py:1465
 msgid "Too many chart datasets."
 msgstr "बहुत अधिक चार्ट डेटासेट।"
 
-#: ask_alyf/ask_alyf/tools.py:1439
+#: ask_alyf/ask_alyf/tools.py:1446
 msgid "Too many chart labels."
 msgstr "बहुत अधिक चार्ट लेबल।"
 
-#: ask_alyf/ask_alyf/tools.py:1585
+#: ask_alyf/ask_alyf/tools.py:1592
 msgid "Too many charts in one request."
 msgstr "एक अनुरोध में बहुत अधिक चार्ट।"
 
 #. Label of a Tab Break field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:189
-=======
-#: ask_alyf/ask_alyf/tools.py:1588
-msgid "Too many chart datasets."
-msgstr "बहुत अधिक चार्ट डेटासेट।"
-
-#: ask_alyf/ask_alyf/tools.py:1569
-msgid "Too many chart labels."
-msgstr "बहुत अधिक चार्ट लेबल।"
-
-#: ask_alyf/ask_alyf/tools.py:1715
-msgid "Too many charts in one request."
-msgstr "एक अनुरोध में बहुत अधिक चार्ट।"
-
-#. Label of the tracing_tab (Tab Break) field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:190
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "Tracing"
 msgstr "ट्रेसिंग"
 
@@ -2409,37 +1722,21 @@ msgstr "ट्रेसिंग"
 msgid "Translating labels"
 msgstr "लेबल का अनुवाद किया जा रहा है"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1188
+#: ask_alyf/ask_alyf/tools.py:1194
 msgid "Unknown error."
 msgstr "अज्ञात त्रुटि।"
 
-#: ask_alyf/ask_alyf/tools.py:1289
-=======
-#: ask_alyf/ask_alyf/tools.py:1317
-msgid "Unknown error."
-msgstr "अज्ञात त्रुटि।"
-
-#: ask_alyf/ask_alyf/tools.py:1419
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1296
 #, python-brace-format
 msgid "Unsupported action '{0}'."
 msgstr "असमर्थित क्रिया '{0}'।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:865
-=======
-#: ask_alyf/ask_alyf/tools.py:994
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:871
 #, python-brace-format
 msgid "Unsupported file type '{0}'. Supported types: PDF, PNG, JPG, GIF, WebP."
 msgstr "असमर्थित फ़ाइल प्रकार '{0}'। समर्थित प्रकार: PDF, PNG, JPG, GIF, WebP।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1600 ask_alyf/ask_alyf/tools.py:1674
-=======
-#: ask_alyf/ask_alyf/tools.py:1730 ask_alyf/ask_alyf/tools.py:1804
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1607 ask_alyf/ask_alyf/tools.py:1681
 #, python-brace-format
 msgid "Unsupported frontend action '{0}'."
 msgstr "असमर्थित फ्रंटएंड क्रिया '{0}'।"
@@ -2454,24 +1751,16 @@ msgstr "असमर्थित फ्रंटएंड क्रिया: {0
 msgid "Unsupported model configuration: {0}"
 msgstr "असमर्थित मॉडल कॉन्फ़िगरेशन: {0}"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1130 ask_alyf/ask_alyf/tools.py:1150
-=======
-#: ask_alyf/ask_alyf/tools.py:1259 ask_alyf/ask_alyf/tools.py:1279
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1136 ask_alyf/ask_alyf/tools.py:1156
 #, python-brace-format
 msgid "Unsupported operation kind '{0}'."
 msgstr "असमर्थित ऑपरेशन प्रकार '{0}'।"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1499
-=======
-#: ask_alyf/ask_alyf/tools.py:1629
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1506
 msgid "Unsupported or missing chart type."
 msgstr "असमर्थित या अनुपलब्ध चार्ट प्रकार।"
 
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:142
+#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.py:146
 #, python-brace-format
 msgid "Unsupported {0}: {1}"
 msgstr "असमर्थित {0}: {1}"
@@ -2504,56 +1793,28 @@ msgstr "मान डेटा (base64)"
 msgid "Value Type"
 msgstr "मान का प्रकार"
 
-<<<<<<< HEAD
 #. Label of a Password field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:170
-msgid "Vision API Key"
-msgstr "Vision API कुंजी"
-
-#. Label of a Data field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:164
-msgid "Vision Base URL"
-msgstr "Vision बेस URL"
-
-#. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:155
-msgid "Vision LLM Provider"
-msgstr "Vision LLM प्रदाता"
-
-#. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:176
-msgid "Vision Model"
-msgstr "Vision मॉडल"
-
-#. Label of a Tab Break field in DocType 'Ask ALYF Settings'
-#: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:143
-=======
-#. Label of the vision_api_key (Password) field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:171
 msgid "Vision API Key"
 msgstr "Vision API कुंजी"
 
-#. Label of the vision_base_url (Data) field in DocType 'Ask ALYF Settings'
+#. Label of a Data field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:165
 msgid "Vision Base URL"
 msgstr "Vision बेस URL"
 
-#. Label of the vision_llm_provider (Autocomplete) field in DocType 'Ask ALYF
-#. Settings'
+#. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:156
 msgid "Vision LLM Provider"
 msgstr "Vision LLM प्रदाता"
 
-#. Label of the vision_model (Autocomplete) field in DocType 'Ask ALYF
-#. Settings'
+#. Label of a Autocomplete field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:177
 msgid "Vision Model"
 msgstr "Vision मॉडल"
 
-#. Label of the vision_provider_tab (Tab Break) field in DocType 'Ask ALYF
-#. Settings'
+#. Label of a Tab Break field in DocType 'Ask ALYF Settings'
 #: ask_alyf/ask_alyf/doctype/ask_alyf_settings/ask_alyf_settings.json:144
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "Vision Provider"
 msgstr "Vision प्रदाता"
 
@@ -2615,29 +1876,16 @@ msgstr "कौन से परियोजना कार्य अतिद�
 msgid "Which users logged in today?"
 msgstr "आज किन उपयोगकर्ताओं ने लॉग इन किया?"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:366 ask_alyf/ask_alyf/api.py:378
-#: ask_alyf/ask_alyf/api.py:395 ask_alyf/ask_alyf/api.py:425
-#: ask_alyf/ask_alyf/api.py:451 ask_alyf/ask_alyf/api.py:519
-#: ask_alyf/ask_alyf/api.py:543 ask_alyf/ask_alyf/api.py:723
-#: ask_alyf/ask_alyf/api.py:791 ask_alyf/ask_alyf/api.py:896
-#: ask_alyf/ask_alyf/api.py:1020 ask_alyf/ask_alyf/api.py:1058
+#: ask_alyf/ask_alyf/api.py:367 ask_alyf/ask_alyf/api.py:379
+#: ask_alyf/ask_alyf/api.py:396 ask_alyf/ask_alyf/api.py:426
+#: ask_alyf/ask_alyf/api.py:452 ask_alyf/ask_alyf/api.py:520
+#: ask_alyf/ask_alyf/api.py:544 ask_alyf/ask_alyf/api.py:724
+#: ask_alyf/ask_alyf/api.py:797 ask_alyf/ask_alyf/api.py:902
+#: ask_alyf/ask_alyf/api.py:1026 ask_alyf/ask_alyf/api.py:1064
 msgid "You do not have access to Ask ALYF."
 msgstr "आपके पास Ask ALYF तक पहुँच नहीं है।"
 
-#: ask_alyf/ask_alyf/api.py:1027
-=======
-#: ask_alyf/ask_alyf/api.py:368 ask_alyf/ask_alyf/api.py:380
-#: ask_alyf/ask_alyf/api.py:397 ask_alyf/ask_alyf/api.py:427
-#: ask_alyf/ask_alyf/api.py:453 ask_alyf/ask_alyf/api.py:521
-#: ask_alyf/ask_alyf/api.py:545 ask_alyf/ask_alyf/api.py:725
-#: ask_alyf/ask_alyf/api.py:798 ask_alyf/ask_alyf/api.py:903
-#: ask_alyf/ask_alyf/api.py:1027 ask_alyf/ask_alyf/api.py:1065
-msgid "You do not have access to Ask ALYF."
-msgstr "आपके पास Ask ALYF तक पहुँच नहीं है।"
-
-#: ask_alyf/ask_alyf/api.py:1034
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:1033
 #, python-brace-format
 msgid "You do not have read permission on {0}."
 msgstr "आपके पास {0} पर पढ़ने की अनुमति नहीं है।"
@@ -2650,19 +1898,13 @@ msgstr "आपका ब्राउज़र वॉइस इनपुट क�
 msgid "an action"
 msgstr "एक कार्रवाई"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/agent.py:136
 msgid "assistant"
 msgstr "सहायक"
 
-#: ask_alyf/ask_alyf/api.py:867
+#: ask_alyf/ask_alyf/api.py:873
 msgid "chart"
 msgstr "चार्ट"
-=======
-#: ask_alyf/ask_alyf/agent.py:138
-msgid "assistant"
-msgstr ""
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 
 #. Description of a DocType
 #: ask_alyf/ask_alyf/doctype/ask_alyf_skill/ask_alyf_skill.json:6
@@ -2673,11 +1915,7 @@ msgstr "डिबग सत्र"
 msgid "doctype"
 msgstr "डॉकटाइप"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/api.py:947
-=======
-#: ask_alyf/ask_alyf/api.py:954
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/api.py:953
 msgid "frontend action"
 msgstr "फ्रंटएंड क्रिया"
 
@@ -2705,25 +1943,17 @@ msgstr "अधिकतम"
 msgid "medium"
 msgstr "मध्यम"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:1345
+#: ask_alyf/ask_alyf/tools.py:1352
 #, python-brace-format
 msgid "row {0}"
 msgstr "पंक्ति {0}"
 
-#: ask_alyf/ask_alyf/tools.py:1343
-=======
-#: ask_alyf/ask_alyf/tools.py:1473
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:1350
 #, python-brace-format
 msgid "row {0}: {1}"
 msgstr "पंक्ति {0}: {1}"
 
-<<<<<<< HEAD
 #: ask_alyf/ask_alyf/toolset.py:1106
-=======
-#: ask_alyf/ask_alyf/toolset.py:1134
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
 msgid "target route"
 msgstr "लक्षित मार्ग"
 
@@ -2733,11 +1963,7 @@ msgstr "लक्षित मार्ग"
 msgid "xhigh"
 msgstr "अति उच्च"
 
-<<<<<<< HEAD
-#: ask_alyf/ask_alyf/tools.py:917
-=======
-#: ask_alyf/ask_alyf/tools.py:1046
->>>>>>> 58d9437 (feat: add a setting to allow or disallow method calls (#216))
+#: ask_alyf/ask_alyf/tools.py:923
 #, python-brace-format
 msgid "{0} '{1}' was not found."
 msgstr "{0} '{1}' नहीं मिला।"
